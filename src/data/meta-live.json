@@ -1,5 +1,5 @@
 {
-  "readAt": "2026-12-03",
+  "readAt": "2026-12-04",
   "model": "claude-haiku-5-5",
   "patch": {
     "name": "Atualização 2.1.2.5",
@@ -8,49 +8,49 @@
   "picks": [
     {
       "weapon": "b36a4",
-      "reason": "Primeiro no ranking de força geral e no de fuzis, e tier S no ranking de uso com 2,6% de escolha; a 10 m mata em 4 tiros (250 ms) e a 30 m em 5 tiros (333 ms), com bala a 740 m/s. A lista de mudanças da 2.1.2.5 não citou arma.",
+      "reason": "Primeira no ranking de força geral e na classe de fuzis, com tier S e 8,2% de escolha no ranking de uso; nos números do jogo elimina em 250 ms a 10 m e 333 ms a 30 m, mantendo os tiros do vão curto até 21 m.",
       "sources": [
         0
       ]
     },
     {
       "weapon": "drs-iar",
-      "reason": "Primeira metralhadora no ranking de força e 5º geral, e tier S no ranking de uso, onde lidera a classe com 5,1% de escolha; os números do jogo dão 4 tiros a 10 m (233 ms) e 5 a 30 m (311 ms).",
-      "sources": [
-        0
-      ]
-    },
-    {
-      "weapon": "m16a4",
-      "reason": "2º geral e 2º no ranking de fuzis de assalto, com tier S no ranking de uso; pelos números do jogo mata em 4 tiros a 10 m (233 ms), 57 ms mais rápido que a B36A4 nessa distância.",
-      "sources": [
-        0
-      ]
-    },
-    {
-      "weapon": "sgx",
-      "reason": "6º geral e 2º na classe de submetralhadoras no ranking de força, com tier S no ranking de uso; 831 RPM e 5 tiros a 10 m em 289 ms, com bala de 378 m/s.",
-      "sources": [
-        0
-      ]
-    },
-    {
-      "weapon": "kord-6p67",
-      "reason": "4º geral e 3º no ranking de fuzis de assalto, tier A no ranking de uso; com 900 RPM é o fuzil de maior cadência da lista, e mata a 10 m em 5 tiros (267 ms).",
+      "reason": "Primeira metralhadora no ranking de força e tier S no ranking de uso; nos números do jogo elimina em 233 ms a 10 m, contra 350 ms da KTS100 MK8.",
       "sources": [
         0
       ]
     },
     {
       "weapon": "mk-24",
-      "reason": "Pelos números do jogo, mata em 4 tiros a 10, 30 e 50 m (283 ms em todas as distâncias), enquanto a B36A4 precisa de 5 tiros a 30 m; tier S e 11,2% de escolha, 1º do fuzil no ranking de uso. Ainda não está no ranking de força e os números não foram conferidos em jogo.",
+      "reason": "Tier S e primeira em taxa de escolha no ranking de uso (12,4%); nos números do jogo elimina em 283 ms a 10, 30 e 50 m, com quatro tiros em todas as distâncias. É arma nova da temporada, ainda fora do ranking de força e com números não conferidos em jogo.",
       "sources": [
         1
       ]
     },
     {
-      "weapon": "rpk-74m",
-      "reason": "2º na classe de metralhadoras e 10º geral no ranking de força, tier A no ranking de uso com 3% de escolha; carregador de 45 e bala a 808 m/s.",
+      "weapon": "sgx",
+      "reason": "Segunda submetralhadora no ranking de força e tier S no ranking de uso; nos números do jogo elimina em 289 ms a 10 m, contra 333 ms da PP-19, primeira da classe no ranking de força.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "weapon": "m16a4",
+      "reason": "Segunda no ranking de força geral e tier S no ranking de uso, mas com só 0,4% de escolha, discordância que os números sustentam: 233 ms a 10 m e 311 ms a 30 m, melhor que a B36A4 nos dois alcances.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "weapon": "m433",
+      "reason": "Fora do topo do ranking de força (29º), mas nos números do jogo é o fuzil com menor tempo de eliminação a 10 m, 217 ms, contra 233 ms da M16A4 e 250 ms da B36A4; tier A e 3,6% de escolha no ranking de uso.",
+      "sources": [
+        2
+      ]
+    },
+    {
+      "weapon": "kord-6p67",
+      "reason": "Quarta no ranking de força geral e terceira entre os fuzis; nos números do jogo tem 900 RPM, elimina em 267 ms a 10 m e exige seis tiros a 30 m, com tier A e 0,5% de escolha no ranking de uso.",
       "sources": [
         0
       ]
@@ -61,16 +61,25 @@
     {
       "name": "wzstats.gg — ranking do multiplayer",
       "url": "https://wzstats.gg/battlefield-6/multiplayer/meta",
-      "date": "2026-12-03",
+      "date": "2026-12-04",
       "country": "INT",
       "mode": "multiplayer",
       "scope": "Tem página só de multiplayer, separada das de REDSEC e de REDSEC Ranqueado, e ordena arma por arma dentro de cada classe.",
       "timeframe": "season-5"
     },
     {
+      "name": "battlefinity.gg — meta do multiplayer",
+      "url": "https://battlefinity.gg/battlefield",
+      "date": "2026-12-04",
+      "country": "INT",
+      "mode": "multiplayer",
+      "scope": "Meta do multiplayer do battlefinity: tier da melhor montagem de cada arma (julgamento de força) e ordem pela taxa de escolha entre os jogadores que o site acompanha.",
+      "timeframe": "season-5"
+    },
+    {
       "name": "Arsenal BF6 — números do catálogo",
       "url": "https://bf6-loadouts.vercel.app/armas",
-      "date": "2026-12-03",
+      "date": "2026-12-04",
       "country": "INT",
       "mode": "multiplayer",
       "scope": "Números do próprio site, dos arquivos do jogo e da curadoria: dano por distância, cadência, tiros e tempo para eliminar. Medição, não opinião.",
@@ -99,7 +108,7 @@
     "multiplayer": {
       "name": "wzstats.gg — ranking do multiplayer",
       "url": "https://wzstats.gg/battlefield-6/multiplayer/meta",
-      "date": "2026-12-03",
+      "date": "2026-12-04",
       "entries": [
         {
           "weapon": "b36a4",
@@ -490,7 +499,7 @@
     "redsec": {
       "name": "wzstats.gg — ranking do REDSEC",
       "url": "https://wzstats.gg/battlefield-6/meta",
-      "date": "2026-12-03",
+      "date": "2026-12-04",
       "entries": [
         {
           "weapon": "kts100-mk8",
@@ -882,7 +891,7 @@
       "name": "battlefinity.gg — meta do multiplayer",
       "url": "https://battlefinity.gg/battlefield",
       "scope": "Meta do multiplayer (a raiz do site é o REDSEC): tier da melhor montagem de cada arma e ordem pela taxa de escolha entre os jogadores que o site acompanha.",
-      "date": "2026-12-03",
+      "date": "2026-12-04",
       "entries": [
         {
           "weapon": "mk-24",
@@ -890,525 +899,533 @@
           "categoryRank": 1,
           "overall": 1,
           "tier": "S",
-          "pickRate": 11.2
+          "pickRate": 12.4
         },
         {
-          "weapon": "cz3a1",
-          "category": "smg",
-          "categoryRank": 1,
+          "weapon": "b36a4",
+          "category": "ar",
+          "categoryRank": 2,
           "overall": 2,
-          "tier": "A",
-          "pickRate": 7.1
-        },
-        {
-          "weapon": "drs-iar",
-          "category": "lmg",
-          "categoryRank": 1,
-          "overall": 3,
           "tier": "S",
-          "pickRate": 5.1
+          "pickRate": 8.2
         },
         {
           "weapon": "nsw4",
           "category": "carbine",
           "categoryRank": 1,
-          "overall": 4,
+          "overall": 3,
           "tier": "A",
-          "pickRate": 4.5
-        },
-        {
-          "weapon": "elr-40",
-          "category": "sniper",
-          "categoryRank": 1,
-          "overall": 5,
-          "tier": "A",
-          "pickRate": 3.9
-        },
-        {
-          "weapon": "sgx",
-          "category": "smg",
-          "categoryRank": 2,
-          "overall": 6,
-          "tier": "S",
-          "pickRate": 3.5
-        },
-        {
-          "weapon": "rspr",
-          "category": "smg",
-          "categoryRank": 3,
-          "overall": 7,
-          "tier": "A",
-          "pickRate": 3.5
-        },
-        {
-          "weapon": "tr-7",
-          "category": "ar",
-          "categoryRank": 2,
-          "overall": 8,
-          "tier": "C",
-          "pickRate": 3.3
-        },
-        {
-          "weapon": "rpk-74m",
-          "category": "lmg",
-          "categoryRank": 2,
-          "overall": 9,
-          "tier": "A",
-          "pickRate": 3
-        },
-        {
-          "weapon": "sor-556-mk2",
-          "category": "ar",
-          "categoryRank": 3,
-          "overall": 10,
-          "tier": "B",
-          "pickRate": 2.8
-        },
-        {
-          "weapon": "b36a4",
-          "category": "ar",
-          "categoryRank": 4,
-          "overall": 11,
-          "tier": "S",
-          "pickRate": 2.6
-        },
-        {
-          "weapon": "m433",
-          "category": "ar",
-          "categoryRank": 5,
-          "overall": 12,
-          "tier": "A",
-          "pickRate": 2.6
+          "pickRate": 6
         },
         {
           "weapon": "kts100-mk8",
           "category": "lmg",
-          "categoryRank": 3,
-          "overall": 13,
+          "categoryRank": 1,
+          "overall": 4,
           "tier": "A",
-          "pickRate": 2.4
+          "pickRate": 5.6
         },
         {
-          "weapon": "m277",
-          "category": "carbine",
+          "weapon": "drs-iar",
+          "category": "lmg",
           "categoryRank": 2,
-          "overall": 14,
-          "tier": "B",
-          "pickRate": 2.2
+          "overall": 5,
+          "tier": "S",
+          "pickRate": 5.1
+        },
+        {
+          "weapon": "sgx",
+          "category": "smg",
+          "categoryRank": 1,
+          "overall": 6,
+          "tier": "S",
+          "pickRate": 4.4
+        },
+        {
+          "weapon": "m433",
+          "category": "ar",
+          "categoryRank": 3,
+          "overall": 7,
+          "tier": "A",
+          "pickRate": 3.6
+        },
+        {
+          "weapon": "rspr",
+          "category": "smg",
+          "categoryRank": 2,
+          "overall": 8,
+          "tier": "A",
+          "pickRate": 3.3
         },
         {
           "weapon": "m87a1",
           "category": "shotgun",
           "categoryRank": 1,
+          "overall": 9,
+          "tier": "B",
+          "pickRate": 3.1
+        },
+        {
+          "weapon": "kv9",
+          "category": "smg",
+          "categoryRank": 3,
+          "overall": 10,
+          "tier": "A",
+          "pickRate": 3.1
+        },
+        {
+          "weapon": "cz3a1",
+          "category": "smg",
+          "categoryRank": 4,
+          "overall": 11,
+          "tier": "A",
+          "pickRate": 2.7
+        },
+        {
+          "weapon": "m4a1",
+          "category": "carbine",
+          "categoryRank": 2,
+          "overall": 12,
+          "tier": "B",
+          "pickRate": 2.6
+        },
+        {
+          "weapon": "m277",
+          "category": "carbine",
+          "categoryRank": 3,
+          "overall": 13,
+          "tier": "B",
+          "pickRate": 2.4
+        },
+        {
+          "weapon": "brod-3",
+          "category": "carbine",
+          "categoryRank": 4,
+          "overall": 14,
+          "tier": "B",
+          "pickRate": 2.4
+        },
+        {
+          "weapon": "sor-556-mk2",
+          "category": "ar",
+          "categoryRank": 4,
           "overall": 15,
           "tier": "B",
           "pickRate": 2
         },
         {
-          "weapon": "m2010-esr",
-          "category": "sniper",
-          "categoryRank": 2,
+          "weapon": "sg-553r",
+          "category": "carbine",
+          "categoryRank": 5,
           "overall": 16,
-          "tier": "A",
-          "pickRate": 1.8
+          "tier": "C",
+          "pickRate": 2
         },
         {
-          "weapon": "l85a3",
+          "weapon": "vcr-2",
           "category": "ar",
-          "categoryRank": 6,
+          "categoryRank": 5,
           "overall": 17,
           "tier": "A",
+          "pickRate": 2
+        },
+        {
+          "weapon": "rpk-74m",
+          "category": "lmg",
+          "categoryRank": 3,
+          "overall": 18,
+          "tier": "A",
+          "pickRate": 2
+        },
+        {
+          "weapon": "ak-205",
+          "category": "carbine",
+          "categoryRank": 6,
+          "overall": 19,
+          "tier": "C",
           "pickRate": 1.8
         },
         {
-          "weapon": "scw-10",
-          "category": "smg",
-          "categoryRank": 4,
-          "overall": 18,
-          "tier": "B",
+          "weapon": "m2010-esr",
+          "category": "sniper",
+          "categoryRank": 1,
+          "overall": 20,
+          "tier": "A",
           "pickRate": 1.8
+        },
+        {
+          "weapon": "z84m",
+          "category": "lmg",
+          "categoryRank": 4,
+          "overall": 21,
+          "tier": "A",
+          "pickRate": 1.8
+        },
+        {
+          "weapon": "m39-emr",
+          "category": "dmr",
+          "categoryRank": 1,
+          "overall": 22,
+          "tier": "B",
+          "pickRate": 1.5
+        },
+        {
+          "weapon": "tr-7",
+          "category": "ar",
+          "categoryRank": 6,
+          "overall": 23,
+          "tier": "C",
+          "pickRate": 1.5
+        },
+        {
+          "weapon": "qbz-192",
+          "category": "carbine",
+          "categoryRank": 7,
+          "overall": 24,
+          "tier": "A",
+          "pickRate": 1.1
         },
         {
           "weapon": "ak4d",
           "category": "ar",
           "categoryRank": 7,
-          "overall": 19,
-          "tier": "B",
-          "pickRate": 1.6
-        },
-        {
-          "weapon": "kord-6p67",
-          "category": "ar",
-          "categoryRank": 8,
-          "overall": 20,
-          "tier": "A",
-          "pickRate": 1.6
-        },
-        {
-          "weapon": "usg-90",
-          "category": "smg",
-          "categoryRank": 5,
-          "overall": 21,
-          "tier": "B",
-          "pickRate": 1.6
-        },
-        {
-          "weapon": "kv9",
-          "category": "smg",
-          "categoryRank": 6,
-          "overall": 22,
-          "tier": "A",
-          "pickRate": 1.6
-        },
-        {
-          "weapon": "interdictor",
-          "category": "sniper",
-          "categoryRank": 3,
-          "overall": 23,
-          "tier": "C",
-          "pickRate": 1.6
-        },
-        {
-          "weapon": "ef88",
-          "category": "ar",
-          "categoryRank": 9,
-          "overall": 24,
-          "tier": "C",
-          "pickRate": 1.6
-        },
-        {
-          "weapon": "nvo-228e",
-          "category": "ar",
-          "categoryRank": 10,
           "overall": 25,
           "tier": "B",
-          "pickRate": 1.4
+          "pickRate": 0.9
         },
         {
-          "weapon": "pw7a2",
+          "weapon": "scw-10",
           "category": "smg",
-          "categoryRank": 7,
+          "categoryRank": 5,
           "overall": 26,
-          "tier": "A",
-          "pickRate": 1.4
-        },
-        {
-          "weapon": "m240l",
-          "category": "lmg",
-          "categoryRank": 4,
-          "overall": 27,
-          "tier": "C",
-          "pickRate": 1.4
-        },
-        {
-          "weapon": "db-12",
-          "category": "shotgun",
-          "categoryRank": 2,
-          "overall": 28,
-          "tier": "C",
-          "pickRate": 1.4
-        },
-        {
-          "weapon": "vcr-2",
-          "category": "ar",
-          "categoryRank": 11,
-          "overall": 29,
-          "tier": "A",
-          "pickRate": 1.4
-        },
-        {
-          "weapon": "sg-553r",
-          "category": "carbine",
-          "categoryRank": 3,
-          "overall": 30,
-          "tier": "C",
-          "pickRate": 1.2
-        },
-        {
-          "weapon": "m250",
-          "category": "lmg",
-          "categoryRank": 5,
-          "overall": 31,
-          "tier": "A",
-          "pickRate": 1.2
-        },
-        {
-          "weapon": "m121-a2",
-          "category": "lmg",
-          "categoryRank": 6,
-          "overall": 32,
-          "tier": "C",
-          "pickRate": 1.2
-        },
-        {
-          "weapon": "m16a4",
-          "category": "ar",
-          "categoryRank": 12,
-          "overall": 33,
-          "tier": "S",
-          "pickRate": 1.2
-        },
-        {
-          "weapon": "z84m",
-          "category": "lmg",
-          "categoryRank": 7,
-          "overall": 34,
-          "tier": "A",
-          "pickRate": 1.2
-        },
-        {
-          "weapon": "m4a1",
-          "category": "carbine",
-          "categoryRank": 4,
-          "overall": 35,
           "tier": "B",
-          "pickRate": 1
-        },
-        {
-          "weapon": "m417-a2",
-          "category": "carbine",
-          "categoryRank": 5,
-          "overall": 36,
-          "tier": "C",
-          "pickRate": 1
-        },
-        {
-          "weapon": "lmr27",
-          "category": "dmr",
-          "categoryRank": 1,
-          "overall": 37,
-          "tier": "C",
-          "pickRate": 1
-        },
-        {
-          "weapon": "qbz-192",
-          "category": "carbine",
-          "categoryRank": 6,
-          "overall": 38,
-          "tier": "A",
-          "pickRate": 0.8
+          "pickRate": 0.9
         },
         {
           "weapon": "m123k",
           "category": "lmg",
-          "categoryRank": 8,
-          "overall": 39,
+          "categoryRank": 5,
+          "overall": 27,
           "tier": "C",
-          "pickRate": 0.8
+          "pickRate": 0.9
         },
         {
-          "weapon": "m44",
+          "weapon": "psr",
+          "category": "sniper",
+          "categoryRank": 2,
+          "overall": 28,
+          "tier": "C",
+          "pickRate": 0.9
+        },
+        {
+          "weapon": "m45a1",
           "category": "pistol",
           "categoryRank": 1,
-          "overall": 40,
+          "overall": 29,
+          "tier": "C",
+          "pickRate": 0.9
+        },
+        {
+          "weapon": "m357-trait",
+          "category": "pistol",
+          "categoryRank": 2,
+          "overall": 30,
           "tier": "D",
-          "pickRate": 0.8
+          "pickRate": 0.9
+        },
+        {
+          "weapon": "ef88",
+          "category": "ar",
+          "categoryRank": 8,
+          "overall": 31,
+          "tier": "C",
+          "pickRate": 0.9
+        },
+        {
+          "weapon": "pw7a2",
+          "category": "smg",
+          "categoryRank": 6,
+          "overall": 32,
+          "tier": "A",
+          "pickRate": 0.7
+        },
+        {
+          "weapon": "m250",
+          "category": "lmg",
+          "categoryRank": 6,
+          "overall": 33,
+          "tier": "A",
+          "pickRate": 0.7
+        },
+        {
+          "weapon": "m240l",
+          "category": "lmg",
+          "categoryRank": 7,
+          "overall": 34,
+          "tier": "C",
+          "pickRate": 0.7
         },
         {
           "weapon": "ggh-22",
           "category": "pistol",
-          "categoryRank": 2,
-          "overall": 41,
+          "categoryRank": 3,
+          "overall": 35,
           "tier": "D",
-          "pickRate": 0.8
+          "pickRate": 0.7
         },
         {
-          "weapon": "ak-205",
-          "category": "carbine",
-          "categoryRank": 7,
-          "overall": 42,
+          "weapon": "l115",
+          "category": "sniper",
+          "categoryRank": 3,
+          "overall": 36,
           "tier": "C",
-          "pickRate": 0.6
+          "pickRate": 0.7
+        },
+        {
+          "weapon": "interdictor",
+          "category": "sniper",
+          "categoryRank": 4,
+          "overall": 37,
+          "tier": "C",
+          "pickRate": 0.7
+        },
+        {
+          "weapon": "elr-40",
+          "category": "sniper",
+          "categoryRank": 5,
+          "overall": 38,
+          "tier": "A",
+          "pickRate": 0.7
+        },
+        {
+          "weapon": "kord-6p67",
+          "category": "ar",
+          "categoryRank": 9,
+          "overall": 39,
+          "tier": "A",
+          "pickRate": 0.5
         },
         {
           "weapon": "sl9",
           "category": "smg",
-          "categoryRank": 8,
-          "overall": 43,
+          "categoryRank": 7,
+          "overall": 40,
           "tier": "C",
-          "pickRate": 0.6
+          "pickRate": 0.5
         },
         {
-          "weapon": "18-5ks-k",
+          "weapon": "m1014",
           "category": "shotgun",
-          "categoryRank": 3,
-          "overall": 44,
+          "categoryRank": 2,
+          "overall": 41,
           "tier": "C",
-          "pickRate": 0.6
+          "pickRate": 0.5
         },
         {
-          "weapon": "m39-emr",
-          "category": "dmr",
-          "categoryRank": 2,
-          "overall": 45,
-          "tier": "B",
+          "weapon": "p18",
+          "category": "pistol",
+          "categoryRank": 4,
+          "overall": 42,
+          "tier": "D",
+          "pickRate": 0.4
+        },
+        {
+          "weapon": "l85a3",
+          "category": "ar",
+          "categoryRank": 10,
+          "overall": 43,
+          "tier": "A",
           "pickRate": 0.4
         },
         {
           "weapon": "grt-bc",
           "category": "carbine",
           "categoryRank": 8,
-          "overall": 46,
+          "overall": 44,
           "tier": "B",
           "pickRate": 0.4
         },
         {
           "weapon": "pw5a3",
           "category": "smg",
-          "categoryRank": 9,
-          "overall": 47,
+          "categoryRank": 8,
+          "overall": 45,
           "tier": "B",
           "pickRate": 0.4
         },
         {
-          "weapon": "umg-40",
-          "category": "smg",
-          "categoryRank": 10,
-          "overall": 48,
+          "weapon": "rpkm",
+          "category": "lmg",
+          "categoryRank": 8,
+          "overall": 46,
+          "tier": "B",
+          "pickRate": 0.4
+        },
+        {
+          "weapon": "sv-98",
+          "category": "sniper",
+          "categoryRank": 6,
+          "overall": 47,
           "tier": "C",
           "pickRate": 0.4
         },
         {
-          "weapon": "m1014",
-          "category": "shotgun",
-          "categoryRank": 4,
-          "overall": 49,
-          "tier": "C",
-          "pickRate": 0.4
-        },
-        {
-          "weapon": "m357-trait",
+          "weapon": "es-57",
           "category": "pistol",
-          "categoryRank": 3,
-          "overall": 50,
+          "categoryRank": 5,
+          "overall": 48,
           "tier": "D",
           "pickRate": 0.4
         },
         {
-          "weapon": "l115",
+          "weapon": "m44",
+          "category": "pistol",
+          "categoryRank": 6,
+          "overall": 49,
+          "tier": "D",
+          "pickRate": 0.4
+        },
+        {
+          "weapon": "mini-scout",
           "category": "sniper",
-          "categoryRank": 4,
+          "categoryRank": 7,
+          "overall": 50,
+          "tier": "B",
+          "pickRate": 0.4
+        },
+        {
+          "weapon": "m121-a2",
+          "category": "lmg",
+          "categoryRank": 9,
           "overall": 51,
           "tier": "C",
           "pickRate": 0.4
         },
         {
-          "weapon": "pp-19",
-          "category": "smg",
+          "weapon": "m16a4",
+          "category": "ar",
           "categoryRank": 11,
           "overall": 52,
-          "tier": "C",
+          "tier": "S",
           "pickRate": 0.4
         },
         {
           "weapon": "l110",
           "category": "lmg",
-          "categoryRank": 9,
+          "categoryRank": 10,
           "overall": 53,
           "tier": "A",
           "pickRate": 0.2
         },
         {
-          "weapon": "rpkm",
-          "category": "lmg",
-          "categoryRank": 10,
+          "weapon": "grt-cps",
+          "category": "dmr",
+          "categoryRank": 2,
           "overall": 54,
-          "tier": "B",
+          "tier": "C",
           "pickRate": 0.2
+        },
+        {
+          "weapon": "vz-61",
+          "category": "pistol",
+          "categoryRank": 7,
+          "overall": 55,
+          "tier": "C",
+          "pickRate": 0.2
+        },
+        {
+          "weapon": "nvo-228e",
+          "category": "ar",
+          "categoryRank": 12,
+          "overall": 56,
+          "tier": "B",
+          "pickRate": 0
+        },
+        {
+          "weapon": "m417-a2",
+          "category": "carbine",
+          "categoryRank": 9,
+          "overall": 57,
+          "tier": "C",
+          "pickRate": 0
         },
         {
           "weapon": "svk-86",
           "category": "dmr",
           "categoryRank": 3,
-          "overall": 55,
+          "overall": 58,
           "tier": "C",
           "pickRate": 0
         },
         {
-          "weapon": "p18",
-          "category": "pistol",
-          "categoryRank": 4,
-          "overall": 56,
-          "tier": "D",
+          "weapon": "umg-40",
+          "category": "smg",
+          "categoryRank": 9,
+          "overall": 59,
+          "tier": "C",
+          "pickRate": 0
+        },
+        {
+          "weapon": "usg-90",
+          "category": "smg",
+          "categoryRank": 10,
+          "overall": 60,
+          "tier": "B",
           "pickRate": 0
         },
         {
           "weapon": "m60",
           "category": "lmg",
           "categoryRank": 11,
-          "overall": 57,
+          "overall": 61,
           "tier": "C",
           "pickRate": 0
         },
         {
-          "weapon": "sv-98",
-          "category": "sniper",
-          "categoryRank": 5,
-          "overall": 58,
+          "weapon": "lmr27",
+          "category": "dmr",
+          "categoryRank": 4,
+          "overall": 62,
           "tier": "C",
           "pickRate": 0
         },
         {
-          "weapon": "psr",
-          "category": "sniper",
-          "categoryRank": 6,
-          "overall": 59,
+          "weapon": "18-5ks-k",
+          "category": "shotgun",
+          "categoryRank": 3,
+          "overall": 63,
           "tier": "C",
           "pickRate": 0
         },
         {
           "weapon": "svdm",
           "category": "dmr",
-          "categoryRank": 4,
-          "overall": 60,
-          "tier": "C",
-          "pickRate": 0
-        },
-        {
-          "weapon": "es-57",
-          "category": "pistol",
           "categoryRank": 5,
-          "overall": 61,
-          "tier": "D",
-          "pickRate": 0
-        },
-        {
-          "weapon": "m45a1",
-          "category": "pistol",
-          "categoryRank": 6,
-          "overall": 62,
+          "overall": 64,
           "tier": "C",
           "pickRate": 0
         },
         {
           "weapon": "sor-300sc",
           "category": "carbine",
-          "categoryRank": 9,
-          "overall": 63,
-          "tier": "C",
-          "pickRate": 0
-        },
-        {
-          "weapon": "mini-scout",
-          "category": "sniper",
-          "categoryRank": 7,
-          "overall": 64,
-          "tier": "B",
-          "pickRate": 0
-        },
-        {
-          "weapon": "grt-cps",
-          "category": "dmr",
-          "categoryRank": 5,
+          "categoryRank": 10,
           "overall": 65,
           "tier": "C",
           "pickRate": 0
         },
         {
-          "weapon": "vz-61",
-          "category": "pistol",
-          "categoryRank": 7,
+          "weapon": "db-12",
+          "category": "shotgun",
+          "categoryRank": 4,
           "overall": 66,
+          "tier": "C",
+          "pickRate": 0
+        },
+        {
+          "weapon": "pp-19",
+          "category": "smg",
+          "categoryRank": 11,
+          "overall": 67,
           "tier": "C",
           "pickRate": 0
         },
@@ -1416,14 +1433,6 @@
           "weapon": "vssm",
           "category": "dmr",
           "categoryRank": 6,
-          "overall": 67,
-          "tier": "B",
-          "pickRate": 0
-        },
-        {
-          "weapon": "brod-3",
-          "category": "carbine",
-          "categoryRank": 10,
           "overall": 68,
           "tier": "B",
           "pickRate": 0
