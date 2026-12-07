@@ -1,407 +1,407 @@
 {
-  "readAt": "2026-12-04",
+  "readAt": "2026-12-07",
   "builds": [
     {
       "weapon": "ak4d",
-      "advice": "As montagens usam cano longo de 600 mm, supressor híbrido na boca, munição FMJ, carregador de 20 tiros e mira 1,75x, iguais nos mapas grandes e pequenos. A combinação reforça o alcance e a precisão em distância, que é onde a arma é classificada como Tier A.",
+      "advice": "Mapas grande e pequeno usam a mesma montagem: cano longo, empunhadura curta, supressor híbrido na boca, munição FMJ, carregador de 20 tiros e mira 1,75x. O texto classifica a arma como de longo alcance, e a combinação de cano longo com supressor reforça esse papel.",
       "source": "https://wzstats.gg/battlefield-6/best-loadouts/ak4d"
     },
     {
       "weapon": "tr-7",
-      "advice": "No mapa grande, a montagem usa cano de 17 polegadas, empunhadura vertical, munição FMJ, supressor híbrido, carregador rápido de 20 tiros e mira 1x. No mapa pequeno, muda para cano de 20 polegadas, empunhadura curta de perfil baixo, munição de estojo polímero, compensador de flash, ergonomia de trava de carregador, carregador de 20 tiros e mira 1,25x, o que privilegia a distância com mais controle ",
+      "advice": "No mapa grande, a montagem usa cano de 17 polegadas, empunhadura vertical, supressor híbrido, munição FMJ, carregador de 20 tiros e mira 1x. No mapa pequeno muda para cano de 20 polegadas, empunhadura curta, munição de estojo polimérico, compensador de flash, ergonomia de trava de carregador e mira 1,25x.",
       "source": "https://wzstats.gg/battlefield-6/best-loadouts/tr-7"
     },
     {
       "weapon": "sor-556-mk2",
-      "advice": "Nos dois mapas a montagem é a mesma: cano criogênico, empunhadura angulada, munição de ponta oca, supressor longo na boca, carregador de 30 tiros e mira 1,25x. Ela combina um cano de desempenho com munição mais letal e um supressor longo, reforçando o alcance da arma.",
+      "advice": "Igual nos dois mapas: cano criogênico, empunhadura angulada completa, munição de ponta oca, supressor longo na boca, carregador de 30 tiros e mira 1,25x. A arma aparece como de longo alcance na lista.",
       "source": "https://wzstats.gg/battlefield-6/best-loadouts/sor-556-mk2"
     },
     {
       "weapon": "m433",
-      "advice": "Nos dois mapas a montagem é a mesma: cano de 18,9 polegadas, empunhadura curta de perfil baixo, munição FMJ, compensador de flash, carregador de 36 tiros e mira 1,25x. A combinação prioriza mobilidade e controle de flash, com carregador maior para sustentar o combate.",
+      "advice": "Igual nos dois mapas: cano de 18,9 polegadas, empunhadura curta, munição FMJ, compensador de flash, carregador de 36 tiros e mira 1,25x.",
       "source": "https://wzstats.gg/battlefield-6/best-loadouts/m433"
     },
     {
       "weapon": "kord-6p67",
-      "advice": "No mapa grande, a montagem usa cano criogênico, empunhadura estreita, munição de polímero, supressor leve, carregador de 36 tiros e mira 1,75x. No mapa pequeno, troca para cano de protótipo, empunhadura vertical, munição FMJ e supressor longo, mantendo o carregador de 36 tiros e a mira 1,75x.",
+      "advice": "Em mapas grandes, a montagem usa supressor leve na boca, cano criogênico, apoio de mão fino, munição de estojo polimérico, carregador de 36 tiros e mira 1,75x. Em mapas pequenos, troca o cano por um de 415 mm, usa empunhadura vertical, munição FMJ e supressor longo, mantendo o carregador de 36 tiros e a mira 1,75x.",
       "source": "https://wzstats.gg/battlefield-6/best-loadouts/kord-6p67"
     },
     {
       "weapon": "nvo-228e",
-      "advice": "A mesma montagem vale para os dois mapas: cano criogênico, empunhadura vertical, munição de polímero, compensador de flash, carregador de 30 tiros e mira 1,75x. A arma fica estável e controlada, com a empunhadura vertical e o carregador de 30 tiros.",
+      "advice": "As montagens de mapa grande e pequeno são iguais: cano criogênico, empunhadura vertical, munição de estojo polimérico, compensador de flash, carregador de 30 tiros e mira 1,75x. A arma é tratada como opção de alcance longo, com ranking #4.",
       "source": "https://wzstats.gg/battlefield-6/best-loadouts/nvo-228e"
     },
     {
       "weapon": "ef88",
-      "advice": "Nos dois mapas a arma recebe cano criogênico de 16\", empunhadura curta, munição FMJ e supressor leve, com carregador de 30 tiros. A única diferença é a mira: 1,75x no mapa grande e 1x no mapa pequeno.",
+      "advice": "A montagem usa cano criogênico de 16 polegadas, empunhadura curta com estrias, munição FMJ, supressor leve e carregador de 30 tiros. Em mapas grandes a mira é a 1,75x; em mapas pequenos, a mira muda para uma de 1,00x.",
       "source": "https://wzstats.gg/battlefield-6/best-loadouts/ef88"
     },
     {
       "weapon": "vcr-2",
-      "advice": "Os dois mapas usam a mesma montagem: cano de 20\" de precisão, empunhadura vertical, munição FMJ, supressor híbrido, carregador de 30 tiros e mira 1x. Essas peças reforçam a precisão e o controle da arma à distância.",
+      "advice": "As duas montagens são iguais: cano de 20 polegadas tipo marksman, empunhadura vertical, munição FMJ, supressor híbrido, carregador de 30 tiros e mira 1,00x. A escolha foca em uma arma de alcance médio, com ranking #7 em combate de curta distância.",
       "source": "https://wzstats.gg/battlefield-6/best-loadouts/vcr-2"
     },
     {
       "weapon": "m16a4",
-      "advice": "Nas duas montagens, a arma recebe cano pesado de 20\", empunhadura estreita, munição FMJ, supressor leve, peça de ergonomia e carregador de 30 tiros. A diferença está na mira: 1,75x no mapa grande e 1x no mapa pequeno.",
+      "advice": "A montagem usa cano HBAR de 20 polegadas, apoio de mão fino, munição FMJ, supressor leve, receptor A3 na ergonomia e carregador de 30 tiros. A diferença entre mapa grande e pequeno está só na mira: 1,75x nos grandes e 1,00x nos pequenos.",
       "source": "https://wzstats.gg/battlefield-6/best-loadouts/m16a4"
     },
     {
       "weapon": "m4a1",
-      "advice": "No mapa grande, a arma usa cano de carabina de 14,5\", empunhadura vertical, munição FMJ, supressor híbrido, carregador de 30 tiros e mira 1x. No mapa pequeno, a empunhadura passa a ser curta de perfil baixo, o acessório da boca vira compensador de flash, o carregador sobe para 36 tiros e a mira vai para 1,75x.",
+      "advice": "Em mapas grandes, a montagem usa cano de carabina de 14,5 polegadas, empunhadura vertical, munição FMJ, supressor híbrido, carregador de 30 tiros e mira 1,00x. Em mapas pequenos, troca para empunhadura curta de perfil baixo, compensador de flash, carregador de 36 tiros e mira 1,75x.",
       "source": "https://wzstats.gg/battlefield-6/best-loadouts/m4a1"
     },
     {
       "weapon": "ak-205",
-      "advice": "Nos mapas grande e pequeno a montagem é a mesma: cano criogênico, munição de ponta sintética, supressor, carregador de 40 tiros e mira 1,75x. O texto lista precisão 72 e controle 63, o que indica que a montagem reforça a precisão e o controle da arma.",
+      "advice": "A montagem usa boca com supressor, cano de temporada 3, munição de ponta sintética, carregador de 40 tiros e mira 1,75x, igual nos mapas grande e pequeno. Não há empunhadura nem acessório lateral na lista.",
       "source": "https://wzstats.gg/battlefield-6/best-loadouts/ak-205"
     },
     {
       "weapon": "m417-a2",
-      "advice": "A montagem é igual nos dois mapas: cano criogênico, empunhadura angulada, munição de estojo de polímero, compensador linear, carregador de 25 tiros, acessório superior e mira 1,75x. Ela busca controle e estabilidade para uma arma com precisão 35 e controle 33, e a mobilidade listada é 65.",
+      "advice": "A montagem é a mesma nos mapas grande e pequeno: empunhadura angulada fina, munição de cartucho polimérico, compensador linear, carregador de 25 tiros, acessório superior de luz e mira 1,75x, além de cano de temporada 3 e supressor na boca. A combinação reúne controle de recuo com a empunhadura e o compensador, e a mira 1,75x para distância.",
       "source": "https://wzstats.gg/battlefield-6/best-loadouts/m417-a2"
     },
     {
       "weapon": "qbz-192",
-      "advice": "No mapa grande, a montagem usa cano comum de 14,5 polegadas, empunhadura vertical, munição FMJ, supressor híbrido, carregador de 36 tiros e mira 1,75x, sem peça de ergonomia. No mapa pequeno, muda o cano para um criogênico, a empunhadura para uma curta, o compensador para linear, e acrescenta cobertura de trilho na ergonomia. A arma aparece como #1 em longo alcance (META).",
+      "advice": "No mapa grande a montagem usa cano padrão de 14,5 polegadas, empunhadura vertical, munição FMJ, supressor híbrido na boca e carregador de 36 tiros. No mapa pequeno, o cano muda para o de temporada 3, a empunhadura passa a ser curta texturizada, a boca vira compensador linear e entra cobertura de trilho, mantendo munição FMJ, carregador de 36 e mira 1,75x. A diferença é que o mapa grande pede empun",
       "source": "https://wzstats.gg/battlefield-6/best-loadouts/qbz-192"
     },
     {
       "weapon": "sg-553r",
-      "advice": "A montagem é igual nos dois mapas: cano de 303 mm, empunhadura curta de perfil baixo, munição FMJ, supressor híbrido, carregador de 30 tiros e mira 2,5x. Ela aparece como #2 em longo alcance (META), com a mira de 2,5x como maior diferença em relação às outras montagens.",
+      "advice": "A montagem é a mesma nos mapas grande e pequeno: cano longo de 303 mm, empunhadura curta de perfil baixo, munição FMJ, supressor híbrido na boca, carregador de 30 tiros e mira 2,5x. O cano longo e a mira mais potente combinam com a arma nos dois tipos de mapa.",
       "source": "https://wzstats.gg/battlefield-6/best-loadouts/sg-553r"
     },
     {
       "weapon": "sor-300sc",
-      "advice": "No mapa grande, a montagem usa cano customizado de 10,5 polegadas, empunhadura curta, munição FMJ, supressor padrão, carregador de 36 tiros, cobertura de trilho na ergonomia, acessório superior e mira 1,75x. No mapa pequeno, troca a empunhadura por uma vertical, o supressor por um híbrido e remove a ergonomia e o acessório superior. A arma está em #5 em longo alcance, nível A.",
+      "advice": "No mapa grande a montagem usa cano customizado de 10,5 polegadas, empunhadura curta estriada, munição FMJ, supressor padrão na boca, carregador de 36 tiros, cobertura de trilho, acessório superior de luz e mira 1,75x. No mapa pequeno, o cano é o mesmo, mas a empunhadura passa a ser vertical, o supressor vira híbrido e não há cobertura de trilho nem acessório superior, mantendo carregador de 36 e m",
       "source": "https://wzstats.gg/battlefield-6/best-loadouts/sor-300sc"
     },
     {
       "weapon": "m277",
-      "advice": "As montagens de mapa grande e pequeno são idênticas: cano criogênico, empunhadura curta, munição FMJ, compensador linear, carregador de 25 tiros e mira 1,75x, com o estilo supressor como base. Essas peças reforçam o controle de recuo e o alcance, o que combina com o ranking de longa distância da arma.",
+      "advice": "Nos mapas grande e pequeno a montagem é a mesma: cano pesado, empunhadura inferior de pegada curta, munição FMJ, compensador, carregador de 25 tiros e mira 1.75x. A combinação busca controle de recuo e uso à média distância, e a mira 1.75x dá alcance para a arma.",
       "source": "https://wzstats.gg/battlefield-6/best-loadouts/m277"
     },
     {
       "weapon": "brod-3",
-      "advice": "Nos dois tipos de mapa a montagem é a mesma: cano de carabina de 14,5 polegadas, empunhadura vertical, munição FMJ, supressor híbrido, carregador de 30 tiros e mira 1x. A combinação mantém a arma de curta distância ágil e com boa estabilidade, conforme o ranking de combate próximo.",
+      "advice": "Nos dois tipos de mapa a montagem é igual: cano de 14,5 polegadas, empunhadura vertical, munição FMJ, supressor híbrido, carregador de 30 tiros e mira 1x. O cano médio e o supressor são as escolhas principais, e a mira 1x mantém a arma para combate de perto.",
       "source": "https://wzstats.gg/battlefield-6/best-loadouts/brod-3"
     },
     {
       "weapon": "scw-10",
-      "advice": "No mapa grande a montagem usa cano estendido, empunhadura angulada estreita, munição FMJ, supressor leve, carregador de 20 tiros, acessório superior e mira 1x. No mapa pequeno trocam-se o supressor por compensador linear, o carregador por um de 25 tiros e entra uma trava de carregador aprimorada, mantendo o cano estendido e a empunhadura angulada.",
+      "advice": "Nos mapas grande, a montagem usa cano estendido, empunhadura angulada fina, munição FMJ, supressor leve, carregador de 20 tiros, acessório superior e mira 1x. Nos mapas pequenos, troca o supressor por compensador, sobe o carregador para 25 tiros e coloca uma ergonomia que melhora a trava do carregador, sem acessório superior.",
       "source": "https://wzstats.gg/battlefield-6/best-loadouts/scw-10"
     },
     {
       "weapon": "kv9",
-      "advice": "As montagens dos dois tipos de mapa são iguais: cano estendido de 6,5 polegadas, empunhadura vertical, munição FMJ, supressor leve, carregador de 23 tiros e mira 1,25x. Essas peças dão à arma um alcance um pouco maior em combate próximo, de acordo com o seu ranking.",
+      "advice": "Nos dois tipos de mapa a montagem é igual: cano de 6,5 polegadas estendido, empunhadura vertical, munição FMJ, supressor leve, carregador de 23 tiros e mira 1.25x. O cano longo e o supressor reforçam a arma com alcance e discrição, e a mira 1.25x cobre distâncias médias.",
       "source": "https://wzstats.gg/battlefield-6/best-loadouts/kv9"
     },
     {
       "weapon": "pw7a2",
-      "advice": "Nos dois tipos de mapa a montagem é a mesma: cano protótipo de 180 mm, empunhadura vertical de liga, munição FMJ, supressor leve, carregador de 40 tiros e mira 1x. A combinação segue o foco em combate próximo, com mobilidade alta e cano curto.",
+      "advice": "Nos dois tipos de mapa a montagem é igual: cano de 180 mm, empunhadura vertical, munição FMJ, supressor leve, carregador de 40 tiros e mira 1x. O cano curto e a empunhadura vertical são usados para manter a arma ágil, e o carregador grande evita recargas frequentes.",
       "source": "https://wzstats.gg/battlefield-6/best-loadouts/pw7a2"
     },
     {
       "weapon": "pw5a3",
-      "advice": "No mapa grande a montagem usa cano personalizado de 245 mm, empunhadura vertical clássica, munição FMJ, supressor padrão, carregador de 40 tiros, trava de carregador aprimorada e mira de ferro. No mapa pequeno, o supressor vira compensador antiflash, a empunhadura passa a ser angulada estreita e entra um acessório lateral direito, o que a deixa mais adequada a combate próximo.",
+      "advice": "No mapa grande, a montagem usa cano de 245 mm, empunhadura vertical, munição FMJ, supressor padrão, carregador de 40 tiros, ergonomia que melhora a trava do carregador e mira de ferro. No mapa pequeno, a empunhadura passa a ser angulada fina, entra compensador de flash e um acessório lateral direito, e o supressor e a ergonomia saem.",
       "source": "https://wzstats.gg/battlefield-6/best-loadouts/pw5a3"
     },
     {
       "weapon": "sgx",
-      "advice": "Nos mapas grandes, a montagem usa cano de 8 polegadas, empunhadura vertical clássica, munição FMJ, boca supressora leve, carregador de 36 tiros e mira 1.00x. Nos mapas pequenos, o cano, a munição e o carregador são os mesmos, mas a empunhadura passa a ser curta de perfil baixo, a boca vira compensador e a mira sobe para 1.25x. A arma já tem mobilidade alta (73) e precisão baixa (31), e essas escol",
+      "advice": "Nos mapas grandes, a montagem usa cano longo, empunhadura vertical, munição FMJ, supressor leve, carregador de 36 tiros e mira 1x. Nos mapas pequenos, troca a empunhadura por uma curta de perfil baixo, põe compensador no lugar do supressor e usa mira 1.25x. A arma tem mobilidade 73 e controle 49 no texto, e essas escolhas mudam o perfil de combate entre os dois tipos de mapa.",
       "source": "https://wzstats.gg/battlefield-6/best-loadouts/sgx"
     },
     {
       "weapon": "sl9",
-      "advice": "A mesma montagem vale para mapas grandes e pequenos: cano longo de 11 polegadas, empunhadura angulada de fábrica, munição de ponta sintética, boca supressora leve, laser verde, carregador de 30 tiros e mira 1.75x. Esse conjunto dá alcance e controle para a arma, que o ranking coloca como SMG de curta distância de nível A.",
+      "advice": "A montagem é a mesma nos mapas grandes e pequenos: cano longo, empunhadura angulada, munição de ponta sintética, supressor leve, acessório lateral com laser, carregador de 30 tiros e mira 1.75x. O conjunto favorece um padrão de combate contido e de precisão, com cano e mira mais longos.",
       "source": "https://wzstats.gg/battlefield-6/best-loadouts/sl9"
     },
     {
       "weapon": "umg-40",
-      "advice": "A montagem é igual nos mapas grandes e pequenos: cano longo customizado de 305 mm, empunhadura angulada fina, munição de ponta sintética, boca supressora leve, carregador de 30 tiros e mira 1.75x. Ela combina cano longo com munição de ponta sintética e boca supressora para deixar a arma mais controlável a distância média, sem mudar o perfil de curta distância.",
+      "advice": "A montagem é a mesma nos mapas grandes e pequenos: cano customizado de 305 mm, empunhadura angulada fina, munição de ponta sintética, supressor leve, carregador de 30 tiros e mira 1.75x. As peças são iguais nos dois tipos de mapa, então a arma não muda de configuração entre eles.",
       "source": "https://wzstats.gg/battlefield-6/best-loadouts/umg-40"
     },
     {
       "weapon": "usg-90",
-      "advice": "A montagem é igual nos mapas grandes e pequenos: cano de tipo cryogenic, boca supressora híbrida, munição FMJ, carregador de 50 tiros, laser azul e mira 1.00x. Ela aposta no carregador grande e na boca supressora para manter a arma firme e silenciosa em combate de curta distância.",
+      "advice": "A montagem é a mesma nos mapas grandes e pequenos: cano de tipo especial, munição FMJ, supressor híbrido, carregador de 50 tiros, acessório lateral e mira 1x. O carregador de alta capacidade e o supressor híbrido são o núcleo da configuração, e o texto não distingue os dois tipos de mapa.",
       "source": "https://wzstats.gg/battlefield-6/best-loadouts/usg-90"
     },
     {
       "weapon": "cz3a1",
-      "advice": "A montagem é igual nos mapas grandes e pequenos: cano longo, empunhadura angulada fina, munição FMJ, boca supressora longa, carregador de 35 tiros, laser verde e mira 1.00x. A boca supressora longa e o cano longo reforçam o alcance da arma, e a empunhadura angulada melhora o manejo para o combate de curta distância.",
+      "advice": "A montagem é a mesma nos mapas grandes e pequenos: cano cortado de 16,2 polegadas, empunhadura angulada fina, munição FMJ, supressor longo, carregador de 35 tiros, acessório lateral com laser e mira 1x. O cano longo com supressor longo e o carregador de alta capacidade formam o núcleo da arma.",
       "source": "https://wzstats.gg/battlefield-6/best-loadouts/cz3a1"
     },
     {
       "weapon": "pp-19",
-      "advice": "Nos dois mapas, a montagem usa cano de 367 mm, empunhadura angulada fina, munição FMJ, boca supressora de combate, mira 1.00x e laser. Nos mapas grandes, a ergonomia é um amortecedor de pós-venda, o laser é violeta e o carregador é rápido de 30 tiros. Nos mapas pequenos, a ergonomia é uma trava de carregador aprimorada, o laser é azul e o carregador é o padrão de 30 tiros. A arma é a primeira no r",
+      "advice": "Nos mapas grandes, a montagem usa cano civil de 367 mm, empunhadura angulada fina, munição FMJ, supressor de curta distância, peça de ergonomia de recarga, acessório lateral com laser, carregador rápido de 30 tiros e mira 1x. Nos mapas pequenos, o cano, a empunhadura, a munição, o supressor e a mira são iguais, mas a ergonomia vira trava de carregador melhorada, o acessório lateral passa a ser out",
       "source": "https://wzstats.gg/battlefield-6/best-loadouts/pp-19"
     },
     {
       "weapon": "m123k",
-      "advice": "A montagem é igual nos dois mapas: cano de 612 mm, empunhadura angulada cheia, munição FMJ, supressor híbrido, cinto de 100 tiros e mira 1.75x. O cano longo e a mira ampliada atendem o combate de longo alcance, e a munição FMJ aumenta a penetração.",
+      "advice": "Nos dois tipos de mapa a montagem é a mesma: cano de 612 mm, empunhadura angulada completa, munição FMJ, supressor híbrido, carregador de cinta de 100 tiros e mira 1,75x. Ela foca em longa distância e em sustentar fogo com a alta capacidade de munição, com pontuação de tier B.",
       "source": "https://wzstats.gg/battlefield-6/best-loadouts/m123k"
     },
     {
       "weapon": "m250",
-      "advice": "Nos dois mapas a montagem é a mesma: cano de 556 mm, empunhadura angulada cheia, munição FMJ, supressor híbrido, cinto de 50 tiros e mira 1.75x. Ela busca alcance e controle com cano longo e mira ampliada, mas com munição menor do que a do M123K.",
+      "advice": "Nos dois tipos de mapa a montagem é a mesma: cano de 556 mm, empunhadura angulada completa, munição FMJ, supressor híbrido, carregador de cinta de 50 tiros e mira 1,75x. É uma montagem de longa distância com cano longo e mira de média potência, de tier B.",
       "source": "https://wzstats.gg/battlefield-6/best-loadouts/m250"
     },
     {
       "weapon": "svdm",
-      "advice": "A montagem usa cano longo de 620 mm, empunhadura curta de perfil baixo, munição de ponta oca, compensador linear, acessório de ergonomia que melhora o manejo do carregador, carregador de 10 tiros e mira 3x, igual nos dois mapas. A proposta é reforçar o dano e a precisão a longa distância, com carregador pequeno e ênfase no tiro certeiro.",
+      "advice": "Nos mapas grande e pequeno a montagem é a mesma: cano de 620 mm, empunhadura baixa e compacta, munição de ponta oca, compensador linear, peça de ergonomia, carregador de 10 tiros e mira 3x. O conjunto favorece precisão a distância, com cano longo e munição de ponta oca, e a mira 3x para o alcance.",
       "source": "https://wzstats.gg/battlefield-6/best-loadouts/svdm"
     },
     {
       "weapon": "svk-86",
-      "advice": "As montagens escolhem cano estendido, empunhadura angulada, munição FMJ, supressor híbrido, acessório de mira inclinado, carregador de 10 tiros e mira 5x, iguais nos mapas grande e pequeno. A arma já tem controle baixo (9), então a empunhadura angulada e o supressor buscam estabilizar a mira, e a mira 5x privilegia o alcance.",
+      "advice": "Nos mapas grande e pequeno a montagem é a mesma: cano estendido, empunhadura angulada, munição FMJ, supressor híbrido, acessório de mira reflex inclinado, carregador de 10 tiros e mira 5x. A combinação aposta em mira de maior ampliação (5x) e em um acessório de mira extra, numa arma com precisão 38 e controle 9.",
       "source": "https://wzstats.gg/battlefield-6/best-loadouts/svk-86"
     },
     {
       "weapon": "vssm",
-      "advice": "A montagem usa cano curto de 200 mm, empunhadura curta dobrável, munição de núcleo de tungstênio, coronha dobrável, carregador de 20 tiros e mira 1x, igual nos dois mapas. A arma é voltada para combate a curta distância, e essas peças deixam o conjunto mais compacto e rápido para manejar, com mira de ampliação baixa para ver o alvo perto.",
+      "advice": "Nos mapas grande e pequeno a montagem é a mesma: cano de 200 mm, empunhadura dobrável compacta, munição de núcleo de tungstênio, coronha dobrável, carregador de 20 tiros e mira 1x. Ela é de curta distância (ranking #1, tier A), com a coronha dobrável e a mira 1x priorizando manejo rápido em vez de alcance.",
       "source": "https://wzstats.gg/battlefield-6/best-loadouts/vssm"
     },
     {
       "weapon": "grt-cps",
-      "advice": "No mapa grande, a montagem usa cano de 20 polegadas, empunhadura angulada fina, munição FMJ, supressor híbrido, acessório superior com ponto violeta, carregador de 20 tiros e mira 3x. No mapa pequeno, muda para supressor híbrido na versão L, compensador com valor diferente, acessório superior verde e mira 1x, o que favorece a leveza e a resposta rápida em distâncias curtas.",
+      "advice": "No mapa grande a montagem usa cano de 20 polegadas, empunhadura angulada fina, munição FMJ, supressor híbrido curto, acessório superior de laser violeta, carregador de 20 tiros e mira 3x. No mapa pequeno o supressor é o longo, o laser é verde e a mira é 1x, o que mostra que a arma muda de configuração conforme a distância do mapa (ranking #6, tier C de longo alcance).",
       "source": "https://wzstats.gg/battlefield-6/best-loadouts/grt-cps"
     },
     {
       "weapon": "psr",
-      "advice": "A montagem usa supressor, cano de 27 polegadas, empunhadura angulada inferior, munição de precisão, peça de ergonomia, acessório de mira anti-reflexo, telêmetro, acessório superior, carregador de 7 tiros e mira 6x. Mapa grande e pequeno são iguais.",
+      "advice": "A montagem é a mesma nos dois mapas: supressor na boca, cano de 27 polegadas, empunhadura angulada, munição de alta precisão, ergonomia de ferrolho, telêmetro, acessório de cano pesado no topo, carregador de 7 tiros e mira 6x. O cano longo e a munição de precisão reforçam o alcance e a precisão, e a ergonomia de ferrolho ajuda na estabilidade ao mirar.",
       "source": "https://wzstats.gg/battlefield-6/best-loadouts/psr"
     },
     {
       "weapon": "mini-scout",
-      "advice": "A montagem usa cano estendido de 18 polegadas, munição FMJ, supressor padrão na boca, acessório de mira anti-reflexo, telêmetro, carregador de 15 tiros e mira 6x. Mapa grande e pequeno são iguais.",
+      "advice": "A montagem é a mesma nos dois mapas: cano estendido de 18 polegadas, munição FMJ, supressor padrão na boca, telêmetro, carregador de 15 tiros e mira 6x. O cano estendido e a munição FMJ dão mais alcance e penetração, e o carregador maior compensa a baixa capacidade típica de um rifle de precisão.",
       "source": "https://wzstats.gg/battlefield-6/best-loadouts/mini-scout"
     },
     {
       "weapon": "l115",
-      "advice": "A montagem usa cano customizado de 32 polegadas, empunhadura angulada slim, munição de precisão, supressor padrão na boca, acessório de mira anti-reflexo, telêmetro, acessório lateral direito, carregador de 5 tiros e mira 6x. Mapa grande e pequeno são iguais.",
+      "advice": "A montagem é a mesma nos dois mapas: cano customizado de 32 polegadas, empunhadura angulada estreita, munição de alta precisão, supressor padrão, telêmetro, acessório direito de cor verde, carregador de 5 tiros e mira 6x. O cano longo e a munição de precisão reforçam o alcance, e o supressor ajuda a manter a posição sem denunciar o tiro.",
       "source": "https://wzstats.gg/battlefield-6/best-loadouts/l115"
     },
     {
       "weapon": "interdictor",
-      "advice": "A montagem usa cano customizado de 32 polegadas, empunhadura angulada slim, munição de precisão, supressor longo na boca, acessório de mira anti-reflexo, telêmetro, carregador de 5 tiros e mira 8x. Mapa grande e pequeno são iguais.",
+      "advice": "A montagem é a mesma nos dois mapas: cano customizado de 32 polegadas, empunhadura angulada estreita, munição de alta precisão, supressor longo na boca, telêmetro, carregador de 5 tiros e mira 8x. O supressor longo e a mira de maior ampliação reforçam a mobilidade e o controle a distância, que são os pontos fortes do rifle.",
       "source": "https://wzstats.gg/battlefield-6/best-loadouts/interdictor"
     },
     {
       "weapon": "m1014",
-      "advice": "A montagem usa cano de 18,5 polegadas, apoio frontal slim, munição de chumbo grosso (buckshot), supressor de curta distância na boca, acessório lateral direito e mira 1x. Mapa grande e pequeno são iguais.",
+      "advice": "A montagem é a mesma nos dois mapas: cano padrão de 18,5 polegadas, guarda-mão estreito, munição de chumbo grosso, supressor de combate próximo na boca, acessório direito de cor verde e mira 1x. A munição de chumbo grosso e o supressor de combate próximo reforçam o dano e a discrição no combate a curta distância, e a mira 1x dá uma linha de visão rápida.",
       "source": "https://wzstats.gg/battlefield-6/best-loadouts/m1014"
     },
     {
       "weapon": "18-5ks-k",
-      "advice": "As montagens de mapa grande e de mapa pequeno são iguais. Usam cano de 430 mm de fábrica, empunhadura fina, munição buckshot, compensador de combate, carregador de 4 tiros, laser verde e mira de ampliação variável, uma configuração para combate de curta distância (Close Range, nível B).",
+      "advice": "As montagens usam supressor de CQB na boca, cano de fábrica de 430 mm, empunhadura de apoio fina embaixo, munição buckshot, carregador de 4 tiros, acessório lateral verde e mira de ponto junto com mira de ampliação. Mapas grandes e pequenos recebem a mesma montagem, então a arma não muda de configuração entre os dois.",
       "source": "https://wzstats.gg/battlefield-6/best-loadouts/185ks-k"
     },
     {
       "weapon": "m87a1",
-      "advice": "As montagens de mapa grande e de mapa pequeno são iguais. Usam cano de fábrica de 20 polegadas, empunhadura fina, munição buckshot, compensador de combate, tubo de 7 cartuchos, laser verde e mira de ferro. A arma fica como a mais bem colocada da categoria de curta distância (nível META, ranking nº 1).",
+      "advice": "As montagens usam cano de fábrica de 20 polegadas, empunhadura de apoio fina, munição buckshot, supressor de CQB na boca, tubo de 7 cartuchos, acessório lateral verde e mira de ferro. A configuração é a mesma para mapas grandes e pequenos.",
       "source": "https://wzstats.gg/battlefield-6/best-loadouts/m87a1"
     },
     {
       "weapon": "db-12",
-      "advice": "As montagens de mapa grande e de mapa pequeno são iguais. Usam cano de 18,9 polegadas de fábrica, empunhadura angulada, munição buckshot, compensador de combate, tubo duplo de 7 cartuchos, laser verde no acessório superior e mira 1x. A arma aparece em nível C de curta distância (ranking nº 4).",
+      "advice": "As montagens usam cano de fábrica de 18,9 polegadas, empunhadura angulada embaixo, munição buckshot, supressor de CQB na boca, carregador de tubo duplo com 7 cartuchos, acessório superior verde e mira de 1x. Mapas grandes e pequenos têm a mesma montagem.",
       "source": "https://wzstats.gg/battlefield-6/best-loadouts/db-12"
     },
     {
       "weapon": "m45a1",
-      "advice": "As montagens de mapa grande e de mapa pequeno são iguais. Usam cano curto de 5 polegadas de fábrica, laser verde no acessório inferior, munição FMJ, trava de carregador aprimorada, carregador de 11 tiros e mira de ferro. É uma montagem de pistola em nível D de curta distância (ranking nº 7).",
+      "advice": "As montagens usam cano de fábrica de 5 polegadas, acessório inferior verde, munição FMJ, peça de ergonomia de recarga, carregador de 11 tiros e mira de ferro. Mapas grandes e pequenos recebem a mesma montagem, sem peça na boca.",
       "source": "https://wzstats.gg/battlefield-6/best-loadouts/m45a1"
     },
     {
       "weapon": "es-57",
-      "advice": "As montagens de mapa grande e de mapa pequeno são iguais. Usam cano de 122 mm de fábrica, laser verde no acessório inferior, munição FMJ, supressor padrão, trava de carregador aprimorada, carregador de 20 tiros e mira de ferro. É uma montagem de pistola em nível D de curta distância (ranking nº 6).",
+      "advice": "As montagens usam cano de fábrica de 122 mm, acessório inferior verde, munição FMJ, supressor padrão na boca, peça de ergonomia de recarga, carregador de 20 tiros e mira de ferro. Mapas grandes e pequenos têm a mesma montagem.",
       "source": "https://wzstats.gg/battlefield-6/best-loadouts/es57"
     },
     {
       "weapon": "m44",
-      "advice": "As montagens de mapa grande e de mapa pequeno são iguais. Usam cano longo de 8,37 polegadas, munição de ponta oca, carregador rápido de 6 tiros e mira de ferro. Isso dá à revólver um cano mais comprido e munição de impacto específica, em nível C de curta distância (ranking nº 3).",
+      "advice": "As montagens usam cano longo de 8,37 polegadas, munição de ponta oca, carregador rápido de 6 tiros e mira de ferro. Mapas grandes e pequenos recebem a mesma montagem.",
       "source": "https://wzstats.gg/battlefield-6/best-loadouts/m44"
     },
     {
       "weapon": "p18",
-      "advice": "Nos mapas grande e pequeno, a montagem usa supressor, cano de fábrica, munição FMJ, carregador de 21 tiros com trava de carregador aprimorada e mira de ferro. É a mesma nos dois modos, e a arma aparece como #2 em curta distância, tier C, com mobilidade 77 e controle 23.",
+      "advice": "Nos mapas grandes e pequenos a montagem é a mesma: compensador supressor, cano padrão, munição FMJ, carregador de maior capacidade com trava aprimorada e mira de ferro. Ela reforça o controle com supressor e carregador maior, já que a arma tem controle baixo (23) e mobilidade alta (77).",
       "source": "https://wzstats.gg/battlefield-6/best-loadouts/p18"
     },
     {
       "weapon": "ggh-22",
-      "advice": "A montagem combina cano de fábrica de 114 mm, munição FMJ, supressor, carregador de 20 tiros e mira de ferro, igual em mapa grande e pequeno. A pistola fica em #4 em curta distância, tier C.",
+      "advice": "A montagem é igual nos mapas grandes e pequenos: cano de 114 mm, compensador supressor, munição FMJ, carregador de 20 tiros e mira de ferro. A combinação privilegia o cano mais longo e o carregador maior, sem acessórios extras.",
       "source": "https://wzstats.gg/battlefield-6/best-loadouts/ggh-22"
     },
     {
       "weapon": "vz-61",
-      "advice": "A montagem é igual em mapa grande e pequeno: cano de 115 mm de fábrica, munição FMJ, carregador de 20 tiros, mira de ferro e supressor. É a pistola #1 em curta distância, com tier A.",
+      "advice": "A montagem é igual nos mapas grandes e pequenos: cano de 115 mm, munição FMJ, carregador de 20 tiros e mira de ferro. Ela mantém o cano mais longo e o carregador de maior capacidade, o que reforça a arma que ocupa o primeiro lugar no ranking de curta distância (tier A).",
       "source": "https://wzstats.gg/battlefield-6/best-loadouts/vz-61"
     },
     {
       "weapon": "b36a4",
-      "advice": "Nos mapas grandes e pequenos a montagem é idêntica: cano de 510 mm do tipo DMR, empunhadura vertical clássica, munição FMJ, supressor híbrido, amortecedor de coronha alternativo, carregador de 30 tiros e mira 1x. A configuração é de arma de precisão e controle, o que explica o primeiro lugar no ranking e a classificação como META.",
+      "advice": "Igual nos dois mapas, e é a arma de maior ranking da lista: cano de 510 mm, empunhadura vertical clássica, munição FMJ, supressor híbrido, ergonomia com amortecedor de coronha, carregador de 30 tiros e mira 1x.",
       "source": "https://wzstats.gg/battlefield-6/best-loadouts/b36a4"
     },
     {
       "weapon": "l85a3",
-      "advice": "No mapa grande, a montagem usa cano longo de 646 mm, empunhadura angulada fina, munição de ponta sintética, supressor leve na boca, carregador de 30 tiros e mira 1,75x. No mapa pequeno, troca para cano criogênico, empunhadura curta de perfil baixo, munição FMJ, freio de boca de porta única, carregador de 36 tiros e a mesma mira 1,75x, reforçando a mobilidade e o volume de fogo em ambientes fechado",
+      "advice": "No mapa grande: cano de 646 mm, empunhadura angulada fina, munição de ponta sintética, supressor leve, carregador de 30 tiros e mira 1,75x. No mapa pequeno: cano criogênico, empunhadura curta, munição FMJ, compensador de porta única e carregador de 36 tiros, mantendo a mira 1,75x.",
       "source": "https://wzstats.gg/battlefield-6/best-loadouts/l85a3"
     },
     {
       "weapon": "drs-iar",
-      "advice": "Os dois mapas mantêm o cano de 20 polegadas, a munição FMJ, o carregador de 36 tiros e a prioridade ao supressor. No mapa grande entram empunhadura curta pontilhada, supressor padrão, cobertura de trilho na ergonomia e mira 1.75x, para longo alcance. No mapa pequeno a empunhadura vira vertical canelada, o supressor passa a ser híbrido, a mira cai para 1x e some a peça de ergonomia.",
+      "advice": "Nos mapas grande, o cano é de 20 polegadas, a empunhadura é curta pontilhada, a munição é FMJ, o supressor é padrão, o carregador tem 36 tiros, há cobertura de trilho e mira 1,75x. Nos mapas pequenos, o cano e o carregador continuam os mesmos, mas a empunhadura passa a ser vertical nervurada, o supressor passa a ser híbrido e a mira cai para 1x, sem a cobertura de trilho. A arma é listada como met",
       "source": "https://wzstats.gg/battlefield-6/best-loadouts/drs-iar"
     },
     {
       "weapon": "kts100-mk8",
-      "advice": "Mapas grande e pequeno usam a mesma montagem: cano de 508 mm, empunhadura angulada cheia, munição de cápsula polimérica, supressor híbrido, tambor de 60 tiros e mira 1.75x. A combinação aposta em precisão e controle para alcance longo, com um tambor que dá volume de fogo.",
+      "advice": "Nos dois tipos de mapa a montagem é idêntica: cano de 508 mm, empunhadura angulada completa, munição de cápsula de polímero, supressor híbrido, tambor de 60 tiros e mira 1,75x. Ela é voltada para longa distância, com mira de média potência e carregador de alta capacidade para sustentar o fogo.",
       "source": "https://wzstats.gg/battlefield-6/best-loadouts/kts100-mk8"
     },
     {
       "weapon": "rpkm",
-      "advice": "Mapas grande e pequeno recebem a mesma montagem: cano longo de 600 mm, empunhadura angulada cheia, munição de ponta sintética, supressor longo, carregador de 40 tiros e mira 1.75x. Ela reforça o alcance e a precisão da metralhadora leve nas distâncias longas.",
+      "advice": "Nos dois tipos de mapa a montagem é a mesma: cano Tabuk de 600 mm, empunhadura angulada completa, munição de ponta sintética, supressor longo, carregador de 40 tiros e mira 1,75x. A arma é voltada para longa distância, com cano bem longo e mira de média potência para manter precisão a distância.",
       "source": "https://wzstats.gg/battlefield-6/best-loadouts/rpkm"
     },
     {
       "weapon": "l110",
-      "advice": "As montagens de mapa grande e de mapa pequeno são iguais: supressor, cano curto, empunhadura angulada completa, munição FMJ, carregador de cinto de 100 tiros e mira 1.75x. O supressor e a munição FMJ reforçam o controle, e o cano curto e a empunhadura angulada melhoram a mobilidade, pontos em que a arma aparece com resultados mais fracos no texto.",
+      "advice": "Nos mapas grande e pequeno a montagem é a mesma: supressor híbrido na boca, cano fresado de 349 mm, empunhadura angulada e munição FMJ, com carregador de fita de 100 cartuchos e mira 1.75x. Ela combina controle de recuo com carregador de alta capacidade.",
       "source": "https://wzstats.gg/battlefield-6/best-loadouts/l110"
     },
     {
       "weapon": "m60",
-      "advice": "Nos mapas grande e pequeno a montagem é a mesma: cano longo, empunhadura angulada completa, supressor, munição FMJ, carregador de 50 tiros e mira 1.75x. O cano longo busca precisão a distância, e o carregador menor compensa o peso da arma.",
+      "advice": "Nos dois mapas a montagem é igual: cano longo de 22 polegadas, empunhadura angulada, munição FMJ, supressor híbrido na boca, carregador de 50 cartuchos e mira 1.75x.",
       "source": "https://wzstats.gg/battlefield-6/best-loadouts/m60"
     },
     {
       "weapon": "m240l",
-      "advice": "Nos dois tipos de mapa a montagem é igual: cano longo, empunhadura curta e baixa, compensador, munição FMJ, carregador de cinto de caixa com 75 tiros e mira 1.75x. A empunhadura curta e o compensador deixam a arma mais controlável no disparo sustentado, o que corrige a mobilidade baixa.",
+      "advice": "Nos dois mapas a montagem é igual: cano longo de 24 polegadas, empunhadura curta, munição FMJ, compensador na boca, carregador de fita de 75 cartuchos e mira 1.75x. O compensador e a empunhadura curta são as escolhas que mais se destacam nela.",
       "source": "https://wzstats.gg/battlefield-6/best-loadouts/m240l"
     },
     {
       "weapon": "m121-a2",
-      "advice": "A montagem é a mesma nos mapas grande e pequeno: cano pesado, empunhadura angulada fina, supressor leve, munição FMJ, carregador de cinto de 50 tiros, acessório lateral direito e mira 1.00x. O cano pesado e o supressor leve reforçam a precisão, e a mira de pouco aumento serve para combate de média distância.",
+      "advice": "Nos dois mapas a montagem é igual: cano longo de 660 mm, empunhadura angulada fina, munição FMJ, supressor leve na boca, carregador de fita de 50 cartuchos, acessório lateral e mira 1x. A mira de baixa ampliação e o cano longo são o diferencial.",
       "source": "https://wzstats.gg/battlefield-6/best-loadouts/m121-a2"
     },
     {
       "weapon": "rpk-74m",
-      "advice": "No mapa grande a arma leva cano de fábrica, supressor leve, peça de ergonomia de coronha de reposição, carregador de 45 tiros, acessório superior com laser e mira 1.75x. No mapa pequeno o cano passa a ser estendido, o supressor é híbrido, não há peça de ergonomia e a mira cai para 1.00x com acessório de laser verde. A diferença está no cano e na mira: o cano mais longo do mapa grande reforça a pre",
+      "advice": "No mapa grande a montagem usa cano de fábrica de 590 mm, supressor leve, peça de ergonomia, carregador de 45 cartuchos, acessório superior e mira 1.75x. No mapa pequeno, ela troca para cano estendido, supressor híbrido, sem peça de ergonomia, acessório superior diferente e mira 1x, mantendo a empunhadura angulada fina e a munição FMJ.",
       "source": "https://wzstats.gg/battlefield-6/best-loadouts/rpk-74m"
     },
     {
       "weapon": "lmr27",
-      "advice": "As montagens dos mapas grande e pequeno são iguais: cano longo estendido, empunhadura curta e baixa, munição FMJ, compensador antichama, acessório de mira inclinado, carregador de 10 tiros e mira 5x. O cano longo e a mira de 5x reforçam o alcance, e a empunhadura curta ajuda a controlar a arma em uma semiautomática de tiro preciso.",
+      "advice": "Nos dois mapas a montagem é igual: cano estendido de 24 polegadas, empunhadura curta, munição FMJ, compensador antiflash na boca, mira reflex inclinada no acessório de mira, carregador de 10 cartuchos e mira 5x. Ela foca em uma mira de longo alcance com cano longo.",
       "source": "https://wzstats.gg/battlefield-6/best-loadouts/lmr27"
     },
     {
       "weapon": "m39-emr",
-      "advice": "As montagens escolhem cano estendido, empunhadura vertical, compensador/supressor híbrido, munição FMJ, carregador de 20 tiros e mira 3x, iguais nos mapas grande e pequeno. A combinação busca firmeza no recuo e precisão a média distância, que são os pontos fracos da arma (controle 14), e a mira 3x mantém o alcance útil.",
+      "advice": "Nos mapas grande e pequeno a montagem é a mesma: cano estendido, empunhadura vertical, munição FMJ, supressor híbrido, carregador de 20 tiros e mira 3x. Ela é voltada ao longo alcance (ranking #2, tier A), e a mira 3x cobre a distância enquanto a arma mostra controle baixo (14) e precisão 55.",
       "source": "https://wzstats.gg/battlefield-6/best-loadouts/m39-emr"
     },
     {
       "weapon": "m2010-esr",
-      "advice": "A montagem usa cano de 26 polegadas de carbono, munição de alta precisão, supressor padrão, telêmetro no lado esquerdo, revestimento antirreflexo na mira, carregador de 8 tiros e mira 8x, igual nos dois mapas. Ela reforça a precisão máxima (100) e o controle, com foco em tiros longos e na leitura de distância.",
+      "advice": "Nos mapas grande e pequeno a montagem é a mesma: cano de 26 polegadas em carbono, munição de competição, supressor padrão, telêmetro no acessório esquerdo, revestimento antirreflexo na mira, carregador de 8 tiros e mira 8x. É um fuzil de precisão (ranking #1, tier META), e o cano longo com a mira 8x reforçam a precisão 100 da arma.",
       "source": "https://wzstats.gg/battlefield-6/best-loadouts/m2010-esr"
     },
     {
       "weapon": "sv-98",
-      "advice": "As montagens põem supressor na boca, cano longo de 730 mm, empunhadura angulada inferior, munição de precisão, carregador de 10 tiros, mira 6x com acessório anti-reflexo e telêmetro, além de peça de ergonomia e acessório lateral direito. Mapa grande e pequeno recebem a mesma montagem.",
+      "advice": "Nos mapas grande e pequeno a montagem é a mesma: supressor na boca, cano longo, empunhadura angulada, munição de alta precisão, acessório de telêmetro no lado esquerdo, carregador de 10 tiros e mira 6x. A combinação reforça a precisão e o alcance do ferrolho, que é o foco da arma.",
       "source": "https://wzstats.gg/battlefield-6/best-loadouts/sv-98"
     },
     {
       "weapon": "m357-trait",
-      "advice": "Nos dois tamanhos de mapa, a montagem usa cano básico, um acessório inferior, munição de ponta oca, carregador rápido de 8 tiros e mira 1x de ponto vermelho. Ela fica em #5 em curta distância, tier C.",
+      "advice": "A montagem é igual nos mapas grandes e pequenos: cano básico, laser verde por baixo do cano, munição de ponta oca, tambor de 8 tiros e mira 1x. O laser ajuda a apontar e a munição de ponta oca aumenta o dano, enquanto a mira 1x dá uma visão mais rápida para combate de curta distância.",
       "source": "https://wzstats.gg/battlefield-6/best-loadouts/m357-trait"
     },
     {
       "weapon": "grt-bc",
-      "advice": "A montagem é igual nos dois mapas: cano de 10 polegadas, empunhadura curta, munição FMJ, compensador linear, carregador de 36 tiros, acessório lateral direito e mira 1,25x. O texto não traz os atributos da arma, apenas a posição de ranking (#9, nível B).",
+      "advice": "A montagem é a mesma nos mapas grande e pequeno: cano de 10 polegadas, empunhadura curta estriada, munição FMJ, compensador linear, carregador de 36 tiros, acessório lateral de luz e mira 1,25x. Ela privilegia um cano curto com empunhadura curta para manuseio, com mira de pouco aumento.",
       "source": "https://wzstats.gg/battlefield-6/best-loadouts/grt-bc"
     },
     {
       "weapon": "rspr",
-      "advice": "Nos mapas grande e pequeno a montagem é a mesma: cano longo de 11 polegadas, supressor longo, empunhadura angulada fina, munição FMJ, carregador de 28 tiros e mira 1x. Isso dá alcance à SMG e a torna estável para o combate de curta distância, que é onde o texto a classifica.",
+      "advice": "Nos mapas grande e pequeno a montagem é a mesma: cano de fuzil de 11 polegadas, empunhadura angulada fina, munição FMJ, supressor longo na boca, carregador de 28 tiros e mira 1x. O texto classifica a arma como de curta distância, e essa combinação de cano mais longo com mira simples e supressão reforça esse papel.",
       "source": "https://wzstats.gg/battlefield-6/best-loadouts/rspr"
     },
     {
       "weapon": "mk-24",
-      "advice": "A comunidade monta supressor leve na boca, cano de 18 polegadas, empunhadura vertical, munição de ponta oca e mira de ampliação média. O carregador de 30 tiros, que só libera no nível 40, corrige a principal fraqueza da arma, que é o carregador de 20 tiros. A empunhadura vertical ajuda a controlar o recuo nas rajadas, e a munição de ponta oca aumenta o dano por tiro.",
+      "advice": "Para alcance médio e longo, a comunidade monta o Mk 24 com supressor leve na boca, cano intermediário de 18 polegadas, empunhadura vertical embaixo do cano, munição de ponta oca e mira de 3x ou 1,75x, para dar alcance a um fuzil que é tratado como atirador de meia distância. O carregador de 30 tiros só destrava no nível 40, então até lá muitos usam o carregador rápido de 25. Um guia de outubro sug",
       "source": "https://www.scenegamers.com/en/artikel/mk-24-das-beste-loadout-fur-battlefield-6-im-multiplayer.html"
     },
     {
       "weapon": "z84m",
-      "advice": "A comunidade prefere supressor longo ou leve na boca, cano leve de 605 mm, empunhadura angulada, laser violeta de 50 mW e carregador de 100 tiros. A recarga longa e o controle fraco da metralhadora são os pontos que essa montagem corrige, já que a caixa de 100 tiros reduz recargas e o cano mais leve com a empunhadura angulada deixam a arma mais manejável em ambientes fechados.",
+      "advice": "A comunidade monta o Z84M para deixá-lo controlável, já que ele sofre com manuseio pesado: cano leve de cerca de 603 a 605 mm, supressor longo ou leve, empunhadura angulada e laser violeta. Para combate curto, a receita mais citada usa supressor longo, cano de 605 mm, empunhadura angulada, carregador de 100 tiros e mira de ferro, e para distância troca-se a empunhadura por uma vertical e o supress",
       "source": "https://www.scenegamers.com/en/artikel/z84m-das-beste-loadout-fur-battlefield-6-im-multiplayer.html"
     },
     {
       "weapon": "elr-40",
-      "advice": "A montagem mais citada usa supressor de combate fechado na boca, cano de 29 polegadas, empunhadura angulada, carregador de tiro único, munição FMJ, acessório antirreflexo na mira e mira de 6x ou mais. O carregador de tiro único troca a cadência por dano, elevando o dano base de 100 para 120, o que compensa a perda de munição e garante a eliminação com um tiro no peito a média distância.",
+      "advice": "Quase toda build de ELR-40 começa pelo carregador de tiro único, que aumenta o dano base de 100 para 120 e permite abate com um tiro no tronco superior entre 30 e 60 metros, ao custo de um tiro por carregada. Completam a montagem uma empunhadura angulada para estabilidade, munição FMJ e uma mira de longo alcance com revestimento antirreflexo. O supressor divide opiniões: uma build usa o longo, enq",
       "source": "https://www.bftactics.com/weapons-database"
     },
     {
       "weapon": "nsw4",
-      "advice": "A comunidade prefere supressor leve ou longo na boca, cano de 10,5 polegadas do tipo Cryo, empunhadura angulada ou vertical nervurada, carregador de 30 tiros e munição supersônica FMJ. A munição supersônica dá projéteis mais rápidos e melhor desempenho em médio alcance, e o carregador de 30 tiros mantém a arma estável sem recargas frequentes.",
-      "source": "https://www.scenegamers.com/en/artikel/nsw4-das-beste-loadout-fur-battlefield-6-im-multiplayer.html"
+      "advice": "Para o NSW4, a comunidade troca a munição subsônica padrão por munição supersônica FMJ, porque a carabina perde força além de cerca de 20 metros até destravar essa munição no nível 20. Nas montagens de alcance usa-se cano de 10,5 polegadas, supressor, empunhadura vertical e mira de 1,75x ou 3x; na montagem de curta distância, a munição de ponta oca substitui a supersônica.",
+      "source": "https://timesaver.gg/blog/battlefield-6-nsw4-loadout-unlock-vs-sor-300sc"
     }
   ],
   "sources": [
     {
       "name": "wzstats.gg — montagens da AK4D",
       "url": "https://wzstats.gg/battlefield-6/best-loadouts/ak4d",
-      "date": "2026-12-04"
+      "date": "2026-12-07"
     },
     {
       "name": "wzstats.gg — montagens da TR-7",
       "url": "https://wzstats.gg/battlefield-6/best-loadouts/tr-7",
-      "date": "2026-12-04"
+      "date": "2026-12-07"
     },
     {
       "name": "wzstats.gg — montagens da SOR-556 Mk2",
       "url": "https://wzstats.gg/battlefield-6/best-loadouts/sor-556-mk2",
-      "date": "2026-12-04"
+      "date": "2026-12-07"
     },
     {
       "name": "wzstats.gg — montagens da B36A4",
       "url": "https://wzstats.gg/battlefield-6/best-loadouts/b36a4",
-      "date": "2026-12-04"
+      "date": "2026-12-07"
     },
     {
       "name": "wzstats.gg — montagens da L85A3",
       "url": "https://wzstats.gg/battlefield-6/best-loadouts/l85a3",
-      "date": "2026-12-04"
+      "date": "2026-12-07"
     },
     {
       "name": "wzstats.gg — montagens da M433",
       "url": "https://wzstats.gg/battlefield-6/best-loadouts/m433",
-      "date": "2026-12-04"
+      "date": "2026-12-07"
     },
     {
       "name": "wzstats.gg — montagens da KORD 6P67",
       "url": "https://wzstats.gg/battlefield-6/best-loadouts/kord-6p67",
-      "date": "2026-12-04"
+      "date": "2026-12-07"
     },
     {
       "name": "wzstats.gg — montagens da NVO-228E",
       "url": "https://wzstats.gg/battlefield-6/best-loadouts/nvo-228e",
-      "date": "2026-12-04"
+      "date": "2026-12-07"
     },
     {
       "name": "wzstats.gg — montagens da EF88",
       "url": "https://wzstats.gg/battlefield-6/best-loadouts/ef88",
-      "date": "2026-12-04"
+      "date": "2026-12-07"
     },
     {
       "name": "wzstats.gg — montagens da VCR-2",
       "url": "https://wzstats.gg/battlefield-6/best-loadouts/vcr-2",
-      "date": "2026-12-04"
+      "date": "2026-12-07"
     },
     {
       "name": "wzstats.gg — montagens da M16A4",
       "url": "https://wzstats.gg/battlefield-6/best-loadouts/m16a4",
-      "date": "2026-12-04"
+      "date": "2026-12-07"
     },
     {
       "name": "wzstats.gg — montagens da M4A1",
       "url": "https://wzstats.gg/battlefield-6/best-loadouts/m4a1",
-      "date": "2026-12-04"
+      "date": "2026-12-07"
     }
   ],
   "withoutEvidence": []
