@@ -1,5 +1,5 @@
 {
-  "current": "2.1.2.5",
+  "current": "2.1.3.0",
   "versions": [
     {
       "version": "1.3.3.0",
@@ -69,6 +69,13 @@
       "label": "BATTLEFIELD 6 GAME UPDATE 2.1.2.5",
       "releasedAt": "2026-11-25",
       "importedAt": "2026-11-25",
+      "status": "historical"
+    },
+    {
+      "version": "2.1.3.0",
+      "label": "BATTLEFIELD 6 GAME UPDATE 2.1.3.0",
+      "releasedAt": "2026-12-07",
+      "importedAt": "2026-12-08",
       "status": "current"
     }
   ]

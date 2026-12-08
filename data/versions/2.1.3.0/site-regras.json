@@ -1,0 +1,19 @@
+{
+  "version": "2.1.3.0",
+  "aplicadas": [],
+  "jaEstavam": [],
+  "recusadas": [
+    {
+      "linha": "Increased the attachment point cost of Synthetic Tip ammunition on the GGH-22 from 20 to 25 points.",
+      "motivo": "nenhuma peça única do site corresponde a ggh22"
+    },
+    {
+      "linha": "Increased the attachment point cost of the 8-Shell Tube Magazine on the M1014 from 35 to 40 points, and restored its attachment icon.",
+      "motivo": "o site mostra 6, não os 35 de antes do patch"
+    },
+    {
+      "linha": "Increased the attachment point cost of Hollow Point ammunition from 15 to 20 points.",
+      "motivo": "nenhuma peça única do site corresponde a ammo:hollow_pt"
+    }
+  ]
+}

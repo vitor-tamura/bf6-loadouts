@@ -3716,6 +3716,19 @@ export const ATTACHMENTS_CURADOS: Attachment[] = [
     provenance: 'game',
   },
   {
+    id: 'ammo-synthetic-tip-ggh-22',
+    name: 'Ponta Sintética',
+    originalName: 'Synthetic Tip',
+    slot: 'ammo',
+    // Atualização 2.1.3.0: "Increased the attachment point cost of Synthetic Tip ammunition on the GGH-22 from 20 to 25 points."
+    cost: 25,
+    description: 'Trajetória mais reta e mais dano em acerto na cabeça.',
+    mods: { velocity: { mult: 1.1 }, range: { mult: 1.06 } },
+    headshotOverride: 1.75,
+    compat: { weapons: ['ggh-22'] },
+    provenance: 'game',
+  },
+  {
     id: 'ammo-tungsten-core',
     name: 'Penetração',
     originalName: 'Tungsten Core',

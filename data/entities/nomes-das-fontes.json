@@ -2,7 +2,7 @@
   "fonte": {
     "provider": "bf6balancelog",
     "url": "https://bf6balancelog.com/",
-    "retrievedAt": "2026-11-25T21:43:08.108Z"
+    "retrievedAt": "2026-12-08T02:01:25.274Z"
   },
   "provados": [],
   "emAberto": [
@@ -59,6 +59,7 @@
     {
       "item": "barrels",
       "versoes": [
+        "2.1.2.0",
         "1.4.2.0",
         "1.3.3.0",
         "1.3.2.0",
@@ -67,9 +68,9 @@
         "1.1.2.0"
       ],
       "linhas": [
+        "The SGX Extended Barrel now displays the correct description.",
         "An unintended recoil modifier has been removed from VSSM barrel attachments.",
-        "The VSSM 200mm Barrel now displays the correct weight value.",
-        "Updated the description of the L115 32” Custom Extended Barrel to display the correct weight value."
+        "The VSSM 200mm Barrel now displays the correct weight value."
       ]
     },
     {
@@ -168,6 +169,7 @@
     {
       "item": "magazines",
       "versoes": [
+        "2.1.2.0",
         "1.3.3.0",
         "1.3.2.0",
         "1.3.1.0",
@@ -176,9 +178,9 @@
         "1.1.2.0"
       ],
       "linhas": [
-        "M2010 5-round magazine now sits correctly in third-person view.",
-        "M87A1 magazine tubes no longer become invisible in third-person view.",
-        "The Extended Fast Magazine on the L115 now uses the correct 3D asset."
+        "Magazines and sights no longer clip during weapon inspections when an underbarrel attachment is equipped.",
+        "The 30-Round Fast Magazine for the PW7A2 now displays a consistent description.",
+        "Updated the layer icon for the 5-Round Fast Magazine on the Interdictor."
       ]
     },
     {
@@ -224,6 +226,7 @@
     {
       "item": "scopes",
       "versoes": [
+        "2.1.2.0",
         "1.4.3.5",
         "1.4.3.0",
         "1.4.2.0",
@@ -239,9 +242,9 @@
         "1.1.1.0"
       ],
       "linhas": [
-        "Scope edges now display at the intended thickness on PS5 for the following optics: SU-123, CCO, Ro-M, 2PRO, 3VZR, R4T, 1P86 Variable, 1p88 variable, NFX, and SSDS.",
-        "There is a new option allowing players to turn off the Picture-in-Picture zoom functionality on optics, which will change zoom to only use full-screen FOV rather than combine FOV and additional zoom inside the optic. Changing this does not change the total magnification scale but ensures the total zoom is only changing FOV.",
-        "Mini Scout 50 mW Violet attachments now correctly adjust to the lower rail when used alongside larger optics."
+        "Iron sights no longer clip into the 2.50x optic on the VCR-2.",
+        "Corrected in-game descriptions across Low-Power Variable Optics and Thermal Sights (excluding the SU-230 and 1P86) to indicate that aiming down sights reduces movement speed",
+        "Scope edges now display at the intended thickness on PS5 for the following optics: SU-123, CCO, Ro-M, 2PRO, 3VZR, R4T, 1P86 Variable, 1p88 variable, NFX, and SSDS."
       ]
     },
     {
@@ -297,9 +300,11 @@
     {
       "item": "su-230-lpvo",
       "versoes": [
+        "2.1.2.0",
         "1.1.2.0"
       ],
       "linhas": [
+        "Corrected in-game descriptions across Low-Power Variable Optics and Thermal Sights (excluding the SU-230 and 1P86) to indicate that aiming down sights reduces movement speed",
         "Fixed the issue where the SU-230 LPVO 4x variable scope lacked a smooth transition and audible zoom toggle when aiming down sights."
       ]
     },
@@ -328,11 +333,23 @@
     {
       "item": "th-rds-100x",
       "versoes": [
+        "2.1.2.0",
         "1.2.3.0"
       ],
       "linhas": [
+        "Applied the intended aim-down-sights movement speed penalty to the TH-RDS 1.00x Thermal Hybrid.",
         "Fixed camera recoil being lower than intended on the TH-RDS 1.00x optic attachment.",
         "The TH-RDS optic now appears correctly on the B36A4 and SVDM."
+      ]
+    },
+    {
+      "item": "tungsten-core",
+      "versoes": [
+        "2.1.2.0"
+      ],
+      "linhas": [
+        "Corrected the penetration multipliers for Hollow Point, Frangible, and Tungsten Core ammunition attachments on the M121 A2.",
+        "Tungsten Core penetration ammunition on the L115 and Interdictor now applies the intended recoil values."
       ]
     }
   ]

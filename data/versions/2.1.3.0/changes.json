@@ -1,0 +1,397 @@
+{
+  "gameVersion": "2.1.3.0",
+  "events": [
+    {
+      "id": "evt-2.1.3.0-review-0",
+      "gameVersion": "2.1.3.0",
+      "timestamp": "2026-12-08",
+      "type": "weapon_added",
+      "entityType": "catalog",
+      "entityId": null,
+      "changes": {
+        "field": null,
+        "operation": "none",
+        "value": null,
+        "before": null,
+        "after": null,
+        "mentioned": "Karambit melee weapon",
+        "line": "Battlefield 6 Game Update 2.1.3.0 launches Season 5: Frozen Aces, bringing a deadly winter to Battlefield 6 and REDSEC. Take on Operation: High Roller, brave the storm in the Freezeout Collection Event, unlock the Mk 1 Mod 0 DMR and Karambit melee weapon, and drop into updated versions of Blackwell Fields and New Sobek City alongside a snow-covered Vegas Strip and Rapid Royale on Area 51."
+      },
+      "sources": [
+        {
+          "provider": "EA",
+          "type": "official",
+          "url": "https://www.ea.com/games/battlefield/battlefield-6/news/battlefield-6-game-update-2-1-3-0",
+          "version": "2.1.3.0",
+          "retrievedAt": "2026-12-08T02:01:22.210Z"
+        }
+      ],
+      "automation": "review",
+      "resolution": {
+        "status": "open",
+        "reason": "Adição anunciada de \"Karambit melee weapon\", que o catálogo não tem: falta id, categoria e compatibilidade, que o patch note não publica."
+      }
+    },
+    {
+      "id": "evt-2.1.3.0-review-1",
+      "gameVersion": "2.1.3.0",
+      "timestamp": "2026-12-08",
+      "type": "weapon_added",
+      "entityType": "catalog",
+      "entityId": null,
+      "changes": {
+        "field": null,
+        "operation": "none",
+        "value": null,
+        "before": null,
+        "after": null,
+        "mentioned": "Karambit melee weapon",
+        "line": "A deadly Freezeout hits Las Vegas, kicking off an intense winter storm across Battlefield 6 and REDSEC that rewards squads who can adapt and survive. Fight across snowy landscapes, including a limited-time winterised version of Vegas Strip, and complete event challenges to earn winter-themed rewards, weapon packages, customisation items, and the new Karambit melee weapon."
+      },
+      "sources": [
+        {
+          "provider": "EA",
+          "type": "official",
+          "url": "https://www.ea.com/games/battlefield/battlefield-6/news/battlefield-6-game-update-2-1-3-0",
+          "version": "2.1.3.0",
+          "retrievedAt": "2026-12-08T02:01:22.210Z"
+        }
+      ],
+      "automation": "review",
+      "resolution": {
+        "status": "open",
+        "reason": "Adição anunciada de \"Karambit melee weapon\", que o catálogo não tem: falta id, categoria e compatibilidade, que o patch note não publica."
+      }
+    },
+    {
+      "id": "evt-2.1.3.0-review-2",
+      "gameVersion": "2.1.3.0",
+      "timestamp": "2026-12-08",
+      "type": "stat_changed",
+      "entityType": "attachment",
+      "entityId": "bipod_sr",
+      "changes": {
+        "field": "recoil",
+        "operation": "none",
+        "value": null,
+        "before": null,
+        "after": null,
+        "mentioned": "Weapon",
+        "line": "Weapon & Attachment Updates: Updated multiple weapons and attachments, including restoring Bipod functionality across five weapons, adjusting recoil and mobility modifiers on several grips, improving optic and sight alignment, and updating ammunition weight and cost values."
+      },
+      "sources": [
+        {
+          "provider": "EA",
+          "type": "official",
+          "url": "https://www.ea.com/games/battlefield/battlefield-6/news/battlefield-6-game-update-2-1-3-0",
+          "version": "2.1.3.0",
+          "retrievedAt": "2026-12-08T02:01:22.210Z"
+        }
+      ],
+      "automation": "review",
+      "resolution": {
+        "status": "open",
+        "reason": "Mudança descrita sem número: precisa de medição de outra fonte."
+      }
+    },
+    {
+      "id": "evt-2.1.3.0-review-3",
+      "gameVersion": "2.1.3.0",
+      "timestamp": "2026-12-08",
+      "type": "stat_changed",
+      "entityType": "catalog",
+      "entityId": null,
+      "changes": {
+        "field": "damage",
+        "operation": "none",
+        "value": null,
+        "before": null,
+        "after": null,
+        "mentioned": "LWCMS Portable Mortar",
+        "line": "Increased damage taken from launchers and the LWCMS Portable Mortar, reducing the hits required to destroy the emplacement from 7 to 2."
+      },
+      "sources": [
+        {
+          "provider": "EA",
+          "type": "official",
+          "url": "https://www.ea.com/games/battlefield/battlefield-6/news/battlefield-6-game-update-2-1-3-0",
+          "version": "2.1.3.0",
+          "retrievedAt": "2026-12-08T02:01:22.210Z"
+        }
+      ],
+      "automation": "review",
+      "resolution": {
+        "status": "open",
+        "reason": "Mudança descrita sem número, e a entidade citada não existe no catálogo."
+      }
+    },
+    {
+      "id": "evt-2.1.3.0-review-4",
+      "gameVersion": "2.1.3.0",
+      "timestamp": "2026-12-08",
+      "type": "stat_changed",
+      "entityType": "catalog",
+      "entityId": null,
+      "changes": {
+        "field": "damage",
+        "operation": "none",
+        "value": null,
+        "before": null,
+        "after": null,
+        "mentioned": "M320A1 HE",
+        "line": "Increased damage taken from the M320A1 HE, reducing the hits required to destroy the emplacement from 8 to 3."
+      },
+      "sources": [
+        {
+          "provider": "EA",
+          "type": "official",
+          "url": "https://www.ea.com/games/battlefield/battlefield-6/news/battlefield-6-game-update-2-1-3-0",
+          "version": "2.1.3.0",
+          "retrievedAt": "2026-12-08T02:01:22.210Z"
+        }
+      ],
+      "automation": "review",
+      "resolution": {
+        "status": "open",
+        "reason": "Mudança descrita sem número, e a entidade citada não existe no catálogo."
+      }
+    },
+    {
+      "id": "evt-2.1.3.0-review-5",
+      "gameVersion": "2.1.3.0",
+      "timestamp": "2026-12-08",
+      "type": "stat_changed",
+      "entityType": "catalog",
+      "entityId": null,
+      "changes": {
+        "field": "damage",
+        "operation": "none",
+        "value": null,
+        "before": null,
+        "after": null,
+        "mentioned": "Guided Missiles",
+        "line": "Increased damage taken from vehicle-mounted Guided Missiles so it can be destroyed in 2 hits."
+      },
+      "sources": [
+        {
+          "provider": "EA",
+          "type": "official",
+          "url": "https://www.ea.com/games/battlefield/battlefield-6/news/battlefield-6-game-update-2-1-3-0",
+          "version": "2.1.3.0",
+          "retrievedAt": "2026-12-08T02:01:22.210Z"
+        }
+      ],
+      "automation": "review",
+      "resolution": {
+        "status": "open",
+        "reason": "Mudança descrita sem número, e a entidade citada não existe no catálogo."
+      }
+    },
+    {
+      "id": "evt-2.1.3.0-review-6",
+      "gameVersion": "2.1.3.0",
+      "timestamp": "2026-12-08",
+      "type": "stat_changed",
+      "entityType": "attachment",
+      "entityId": "adj_angled",
+      "changes": {
+        "field": "recoil",
+        "operation": "none",
+        "value": null,
+        "before": null,
+        "after": null,
+        "mentioned": "Adjusted the",
+        "line": "Adjusted the Adjustable Angled, Full Angled, and QD Grip Pod attachments on the Mk 24 and Z84M so they no longer provide higher recoil reduction than intended."
+      },
+      "sources": [
+        {
+          "provider": "EA",
+          "type": "official",
+          "url": "https://www.ea.com/games/battlefield/battlefield-6/news/battlefield-6-game-update-2-1-3-0",
+          "version": "2.1.3.0",
+          "retrievedAt": "2026-12-08T02:01:22.210Z"
+        }
+      ],
+      "automation": "review",
+      "resolution": {
+        "status": "open",
+        "reason": "Mudança descrita sem número: precisa de medição de outra fonte."
+      }
+    },
+    {
+      "id": "evt-2.1.3.0-review-7",
+      "gameVersion": "2.1.3.0",
+      "timestamp": "2026-12-08",
+      "type": "cost_changed",
+      "entityType": "weapon",
+      "entityId": "ggh22",
+      "changes": {
+        "field": "cost",
+        "operation": "set",
+        "value": 25,
+        "before": 20,
+        "after": 25,
+        "mentioned": "Increased the",
+        "line": "Increased the attachment point cost of Synthetic Tip ammunition on the GGH-22 from 20 to 25 points."
+      },
+      "sources": [
+        {
+          "provider": "EA",
+          "type": "official",
+          "url": "https://www.ea.com/games/battlefield/battlefield-6/news/battlefield-6-game-update-2-1-3-0",
+          "version": "2.1.3.0",
+          "retrievedAt": "2026-12-08T02:01:22.210Z"
+        }
+      ],
+      "automation": "review",
+      "resolution": {
+        "status": "open",
+        "reason": "Precisa de confirmação humana."
+      }
+    },
+    {
+      "id": "evt-2.1.3.0-stat-8",
+      "gameVersion": "2.1.3.0",
+      "timestamp": "2026-12-08",
+      "type": "stat_changed",
+      "entityType": "weapon",
+      "entityId": "m1014",
+      "changes": {
+        "field": "magazineCapacity",
+        "from": 35,
+        "to": 40,
+        "operation": "set"
+      },
+      "sources": [
+        {
+          "provider": "EA",
+          "type": "official",
+          "url": "https://www.ea.com/games/battlefield/battlefield-6/news/battlefield-6-game-update-2-1-3-0",
+          "version": "2.1.3.0",
+          "retrievedAt": "2026-12-08T02:01:22.210Z"
+        }
+      ],
+      "automation": "auto",
+      "resolution": null
+    },
+    {
+      "id": "evt-2.1.3.0-review-9",
+      "gameVersion": "2.1.3.0",
+      "timestamp": "2026-12-08",
+      "type": "stat_changed",
+      "entityType": "weapon",
+      "entityId": "pp19",
+      "changes": {
+        "field": "recoil",
+        "operation": "none",
+        "value": null,
+        "before": null,
+        "after": null,
+        "mentioned": "Updated the",
+        "line": "Updated the Flash Compensator muzzle attachment on the PP-19 so it now applies its intended recoil smoothing benefit."
+      },
+      "sources": [
+        {
+          "provider": "EA",
+          "type": "official",
+          "url": "https://www.ea.com/games/battlefield/battlefield-6/news/battlefield-6-game-update-2-1-3-0",
+          "version": "2.1.3.0",
+          "retrievedAt": "2026-12-08T02:01:22.210Z"
+        }
+      ],
+      "automation": "review",
+      "resolution": {
+        "status": "open",
+        "reason": "Mudança descrita sem número: precisa de medição de outra fonte."
+      }
+    },
+    {
+      "id": "evt-2.1.3.0-review-10",
+      "gameVersion": "2.1.3.0",
+      "timestamp": "2026-12-08",
+      "type": "cost_changed",
+      "entityType": "attachment",
+      "entityId": "ammo:hollow_pt",
+      "changes": {
+        "field": "cost",
+        "operation": "set",
+        "value": 20,
+        "before": 15,
+        "after": 20,
+        "mentioned": "Increased the",
+        "line": "Increased the attachment point cost of Hollow Point ammunition from 15 to 20 points."
+      },
+      "sources": [
+        {
+          "provider": "EA",
+          "type": "official",
+          "url": "https://www.ea.com/games/battlefield/battlefield-6/news/battlefield-6-game-update-2-1-3-0",
+          "version": "2.1.3.0",
+          "retrievedAt": "2026-12-08T02:01:22.210Z"
+        }
+      ],
+      "automation": "review",
+      "resolution": {
+        "status": "open",
+        "reason": "Precisa de confirmação humana."
+      }
+    },
+    {
+      "id": "evt-2.1.3.0-review-11",
+      "gameVersion": "2.1.3.0",
+      "timestamp": "2026-12-08",
+      "type": "stat_changed",
+      "entityType": "catalog",
+      "entityId": null,
+      "changes": {
+        "field": "reload",
+        "operation": "none",
+        "value": null,
+        "before": null,
+        "after": null,
+        "mentioned": "Hardware Suppression System",
+        "line": "Updated the Hardware Suppression System in Battle Royale and Rapid Royale so it refreshes ammunition counts and displays reload states accurately."
+      },
+      "sources": [
+        {
+          "provider": "EA",
+          "type": "official",
+          "url": "https://www.ea.com/games/battlefield/battlefield-6/news/battlefield-6-game-update-2-1-3-0",
+          "version": "2.1.3.0",
+          "retrievedAt": "2026-12-08T02:01:22.210Z"
+        }
+      ],
+      "automation": "review",
+      "resolution": {
+        "status": "open",
+        "reason": "Mudança descrita sem número, e a entidade citada não existe no catálogo."
+      }
+    },
+    {
+      "id": "evt-2.1.3.0-compatibility-carried-0",
+      "gameVersion": "2.1.3.0",
+      "timestamp": "2026-12-08",
+      "type": "source_conflict",
+      "entityType": "compatibility",
+      "entityId": null,
+      "changes": {
+        "carried": 2877,
+        "closed": 0
+      },
+      "sources": [
+        {
+          "provider": "EA",
+          "type": "official",
+          "url": "https://www.ea.com/games/battlefield/battlefield-6/news/battlefield-6-game-update-2-1-3-0",
+          "version": "2.1.3.0",
+          "retrievedAt": "2026-12-08T02:01:22.210Z"
+        }
+      ],
+      "automation": "review",
+      "resolution": {
+        "status": "open",
+        "reason": "A matriz veio da versão anterior sem confirmação do estado atual. Rode catalog:fetch-loadouts e confirme antes de publicar."
+      }
+    }
+  ]
+}

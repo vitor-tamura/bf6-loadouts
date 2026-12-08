@@ -3,9 +3,216 @@
     "provider": "bf6balancelog",
     "type": "community",
     "url": "https://bf6balancelog.com/",
-    "retrievedAt": "2026-11-25T21:43:08.108Z"
+    "retrievedAt": "2026-12-08T02:01:25.274Z"
   },
   "patches": [
+    {
+      "version": "2.1.2.5",
+      "publishedAt": "2026-11-25",
+      "url": "https://www.ea.com/games/battlefield/battlefield-6/news/battlefield-6-game-update-2-1-2-5",
+      "categories": [
+        "player",
+        "gadgets",
+        "maps",
+        "redsec",
+        "ui",
+        "ai"
+      ],
+      "weaponLines": []
+    },
+    {
+      "version": "2.1.2.0",
+      "publishedAt": "2026-11-09",
+      "url": "https://www.ea.com/games/battlefield/battlefield-6/news/battlefield-6-game-update-2-1-2-0",
+      "categories": [
+        "player",
+        "weapons",
+        "vehicles",
+        "gadgets",
+        "maps",
+        "redsec",
+        "progression",
+        "ui",
+        "audio",
+        "portal",
+        "misc"
+      ],
+      "weaponLines": [
+        {
+          "text": "Iron sights no longer clip into the 2.50x optic on the VCR-2.",
+          "group": "WEAPONS",
+          "items": [
+            "iron-sights",
+            "scopes",
+            "vcr-2"
+          ]
+        },
+        {
+          "text": "The “To the Grave” weapon package no longer causes the soldier’s fingers to clip through its attachment.",
+          "group": "WEAPONS",
+          "items": []
+        },
+        {
+          "text": "Z84M The pull tab now displays correctly during reload animations.",
+          "group": "WEAPONS",
+          "items": []
+        },
+        {
+          "text": "Magazines and sights no longer clip during weapon inspections when an underbarrel attachment is equipped.",
+          "group": "WEAPONS",
+          "items": [
+            "magazines"
+          ]
+        },
+        {
+          "text": "The 30-Round Fast Magazine for the PW7A2 now displays a consistent description.",
+          "group": "WEAPONS",
+          "items": [
+            "magazines",
+            "pw7a2"
+          ]
+        },
+        {
+          "text": "The 200-Round Belt Box now displays an accurate description on the L110 and M123K.",
+          "group": "WEAPONS",
+          "items": [
+            "l110",
+            "m123k"
+          ]
+        },
+        {
+          "text": "The SGX Extended Barrel now displays the correct description.",
+          "group": "WEAPONS",
+          "items": [
+            "barrels",
+            "extended-barrel",
+            "sgx"
+          ]
+        },
+        {
+          "text": "Corrected the penetration multipliers for Hollow Point, Frangible, and Tungsten Core ammunition attachments on the M121 A2.",
+          "group": "WEAPONS",
+          "items": [
+            "frangible",
+            "hollow-point",
+            "m121-a2",
+            "tungsten-core"
+          ]
+        },
+        {
+          "text": "The RSPR 5-point Muzzle Brake no longer provides greater recoil reduction than intended.",
+          "group": "WEAPONS",
+          "items": []
+        },
+        {
+          "text": "Updated the description of the Underslung Mount attachment for clarity.",
+          "group": "WEAPONS",
+          "items": []
+        },
+        {
+          "text": "Updated the layer icon for the 5-Round Fast Magazine on the Interdictor.",
+          "group": "WEAPONS",
+          "items": [
+            "interdictor",
+            "magazines"
+          ]
+        },
+        {
+          "text": "Resolved an issue where attachment 3D previews for the VSSM and LMR27 appeared misaligned and blurred in the Loadouts menu.",
+          "group": "WEAPONS",
+          "items": [
+            "lmr27",
+            "vssm"
+          ]
+        },
+        {
+          "text": "The Royal Navy Dive Knife now plays its intended first-person takedown defender animation.",
+          "group": "WEAPONS",
+          "items": []
+        },
+        {
+          "text": "Equipping the Standard Suppressor on the L115 now applies its intended hip-fire accuracy penalty.",
+          "group": "WEAPONS",
+          "items": [
+            "l115",
+            "standard-suppressor"
+          ]
+        },
+        {
+          "text": "Tungsten Core penetration ammunition on the L115 and Interdictor now applies the intended recoil values.",
+          "group": "WEAPONS",
+          "items": [
+            "interdictor",
+            "l115",
+            "tungsten-core"
+          ]
+        },
+        {
+          "text": "Corrected in-game descriptions across Low-Power Variable Optics and Thermal Sights (excluding the SU-230 and 1P86) to indicate that aiming down sights reduces movement speed",
+          "group": "WEAPONS",
+          "items": [
+            "1p86-lpvo",
+            "scopes",
+            "su-230-lpvo"
+          ]
+        },
+        {
+          "text": "Applied the intended aim-down-sights movement speed penalty to the TH-RDS 1.00x Thermal Hybrid.",
+          "group": "WEAPONS",
+          "items": [
+            "th-rds-100x"
+          ]
+        },
+        {
+          "text": "The M417 A2 25-Round Magazine attachment cost has been corrected from 15 points to 20 points.",
+          "group": "WEAPONS",
+          "items": [
+            "m417-a2",
+            "magazines"
+          ]
+        },
+        {
+          "text": "Deploying with the 50-Round Loose Belt on the M/60 now grants the intended 250 total rounds on spawn instead of 150 rounds.",
+          "group": "WEAPONS",
+          "items": [
+            "m60"
+          ]
+        },
+        {
+          "text": "MK24 Corrected the attachment point cost for the Frangible ammunition attachment.",
+          "group": "WEAPONS",
+          "items": [
+            "frangible"
+          ]
+        },
+        {
+          "text": "Magazine attachments now display the correct attachment point costs.",
+          "group": "WEAPONS",
+          "items": [
+            "magazines"
+          ]
+        },
+        {
+          "text": "The bipod rail no longer appears when a handstop grip is equipped.",
+          "group": "WEAPONS",
+          "items": [
+            "bipod"
+          ]
+        },
+        {
+          "text": "Resolved an issue where the Underslung Mount grenade launcher attachment was granted incorrect ammunition counts and caused a broken reload animation.",
+          "group": "WEAPONS",
+          "items": []
+        },
+        {
+          "text": "Corrected the UI icon for the Aftermarket Buffer attachment.",
+          "group": "WEAPONS",
+          "items": [
+            "aftermarket-buffer"
+          ]
+        }
+      ]
+    },
     {
       "version": "2.1.1.0",
       "publishedAt": "2026-10-12",
