@@ -1,7 +1,47 @@
 {
   "_leiaMe": "Gerado por `npm run catalog:novidades` (armas do BF6-Weapon-Analyzer, acessórios do rnkd.gg). Não edite à mão: cure o item em weapons.ts ou attachments.ts (ele sai daqui sozinho) ou ponha a chave dele em `ignorar`.",
-  "atualizadoEm": "2026-11-12",
+  "atualizadoEm": "2026-12-09",
   "armas": [
+    {
+      "id": "mk-1-mod-0",
+      "name": "Mk 1 Mod 0",
+      "category": "dmr",
+      "archetype": "dmr",
+      "summary": "DMR de precisão: 41,5 de dano por tiro e multiplicador de 1,7 na cabeça punem alvos à distância, mas a cadência de 257 disparos/min exige controle entre um tiro e outro.",
+      "damage": [
+        [
+          41.5,
+          0
+        ]
+      ],
+      "rpm": 257,
+      "velocity": 590,
+      "drag": 0.714,
+      "headshot": 1.7,
+      "magazine": 10,
+      "reload": 2.55,
+      "emptyReload": 3.466,
+      "adsMs": 540,
+      "swapMs": 750,
+      "accuracy": 82,
+      "control": 22,
+      "mobility": 42,
+      "hipfire": 30,
+      "verticalRecoil": 1.785,
+      "horizontalRecoil": 0.324,
+      "fireModes": [
+        "semi"
+      ],
+      "season": 5,
+      "provenance": "curated",
+      "origem": {
+        "fonte": "https://github.com/raymdl/BF6-Weapon-Analyzer",
+        "detectadaEm": "2026-12-09",
+        "gemea": "svk-86",
+        "idNaFonte": "mk1mod0",
+        "fichaDoRnkd": false
+      }
+    },
     {
       "id": "nsw4",
       "name": "NSW4",
@@ -629,66 +669,86 @@
   ],
   "compatExtra": {
     "underbarrel-6h64-vertical": [
+      "mk-1-mod-0",
       "nsw4"
     ],
     "underbarrel-adjustable-angled": [
+      "mk-1-mod-0",
       "nsw4"
     ],
     "underbarrel-alloy-vertical": [
+      "mk-1-mod-0",
       "nsw4"
     ],
     "underbarrel-bipod": [
+      "mk-1-mod-0",
       "nsw4"
     ],
     "underbarrel-canted-stubby": [
+      "mk-1-mod-0",
       "nsw4"
     ],
     "underbarrel-classic-grip-pod": [
+      "mk-1-mod-0",
       "nsw4"
     ],
     "underbarrel-classic-vertical": [
+      "mk-1-mod-0",
       "nsw4"
     ],
     "underbarrel-folding-stubby": [
+      "mk-1-mod-0",
       "nsw4"
     ],
     "underbarrel-folding-vertical": [
+      "mk-1-mod-0",
       "nsw4"
     ],
     "underbarrel-full-angled": [
+      "mk-1-mod-0",
       "nsw4"
     ],
     "underbarrel-low-profile-stubby": [
+      "mk-1-mod-0",
       "nsw4"
     ],
     "underbarrel-ptt-grip-pod": [
+      "mk-1-mod-0",
       "nsw4"
     ],
     "underbarrel-qd-grip-pod": [
+      "mk-1-mod-0",
       "nsw4"
     ],
     "underbarrel-ribbed-stubby": [
+      "mk-1-mod-0",
       "nsw4"
     ],
     "underbarrel-ribbed-vertical": [
+      "mk-1-mod-0",
       "nsw4"
     ],
     "underbarrel-slim-angled": [
+      "mk-1-mod-0",
       "nsw4"
     ],
     "underbarrel-slim-handstop": [
+      "mk-1-mod-0",
       "nsw4"
     ],
     "underbarrel-stippled-stubby": [
+      "mk-1-mod-0",
       "nsw4"
     ],
     "underbarrel-underslung-mount": [
       "nsw4"
     ],
     "muzzle-cqb-suppressor": [
+      "mk-1-mod-0",
       "nsw4"
     ],
     "muzzle-compensated-brake": [
+      "mk-1-mod-0",
       "nsw4"
     ],
     "muzzle-compensator": [
@@ -701,27 +761,35 @@
       "nsw4"
     ],
     "muzzle-flash-hider": [
+      "mk-1-mod-0",
       "nsw4"
     ],
     "muzzle-lightened-suppressor": [
+      "mk-1-mod-0",
       "nsw4"
     ],
     "muzzle-linear-comp": [
+      "mk-1-mod-0",
       "nsw4"
     ],
     "muzzle-long-suppressor": [
+      "mk-1-mod-0",
       "nsw4"
     ],
     "muzzle-standard-suppressor": [
+      "mk-1-mod-0",
       "nsw4"
     ],
     "muzzle-hybrid-suppressor-l": [
+      "mk-1-mod-0",
       "nsw4"
     ],
     "muzzle-hybrid-suppressor-s": [
+      "mk-1-mod-0",
       "nsw4"
     ],
     "muzzle-hybrid-suppressor-k": [
+      "mk-1-mod-0",
       "nsw4"
     ],
     "barrel-12-assaulter": [
@@ -734,6 +802,7 @@
       "nsw4"
     ],
     "magazine-10rnd-magazine": [
+      "mk-1-mod-0",
       "nsw4"
     ],
     "magazine-20rnd-fast-mag": [
@@ -752,111 +821,220 @@
       "nsw4"
     ],
     "rightRail-120-mw-blue": [
+      "mk-1-mod-0",
       "nsw4"
     ],
     "rightRail-5-mw-green": [
+      "mk-1-mod-0",
       "nsw4"
     ],
     "rightRail-5-mw-red": [
+      "mk-1-mod-0",
       "nsw4"
     ],
     "rightRail-50-mw-blue": [
+      "mk-1-mod-0",
       "nsw4"
     ],
     "rightRail-50-mw-green": [
+      "mk-1-mod-0",
       "nsw4"
     ],
     "rightRail-50-mw-violet": [
+      "mk-1-mod-0",
       "nsw4"
     ],
     "leftRail-flashlight": [
+      "mk-1-mod-0",
       "nsw4"
     ],
     "leftRail-taclight-hipfire": [
+      "mk-1-mod-0",
       "nsw4"
     ],
     "leftRail-taclight-aimed": [
+      "mk-1-mod-0",
       "nsw4"
     ],
     "sight-1p87-1-50x": [
+      "mk-1-mod-0",
       "nsw4"
     ],
     "sight-2pro-1-25x": [
+      "mk-1-mod-0",
       "nsw4"
     ],
     "sight-3vzr-1-75x": [
+      "mk-1-mod-0",
       "nsw4"
     ],
     "sight-a-p2-1-75x": [
+      "mk-1-mod-0",
       "nsw4"
     ],
     "sight-bf-2m-2-50x": [
+      "mk-1-mod-0",
       "nsw4"
     ],
     "sight-baker-3-00x": [
+      "mk-1-mod-0",
       "nsw4"
     ],
     "sight-cco-2-00x": [
+      "mk-1-mod-0",
       "nsw4"
     ],
     "sight-cq-rds-1-25x": [
+      "mk-1-mod-0",
       "nsw4"
     ],
     "sight-grim-1-50x": [
+      "mk-1-mod-0",
       "nsw4"
     ],
     "sight-iron-sights": [
+      "mk-1-mod-0",
       "nsw4"
     ],
     "sight-mini-flex-1-00x": [
+      "mk-1-mod-0",
       "nsw4"
     ],
     "sight-ngfc-lpvo": [
       "nsw4"
     ],
     "sight-osa-7-1-00x": [
+      "mk-1-mod-0",
       "nsw4"
     ],
     "sight-pas-35-3-00x": [
+      "mk-1-mod-0",
       "nsw4"
     ],
     "sight-pvq-31-4-00x": [
+      "mk-1-mod-0",
       "nsw4"
     ],
     "sight-r-mr-1-00x": [
+      "mk-1-mod-0",
       "nsw4"
     ],
     "sight-r4t-2-00x": [
+      "mk-1-mod-0",
       "nsw4"
     ],
     "sight-ro-m-1-75x": [
+      "mk-1-mod-0",
       "nsw4"
     ],
     "sight-ro-s-1-25x": [
+      "mk-1-mod-0",
       "nsw4"
     ],
     "sight-rox-1-50x": [
+      "mk-1-mod-0",
       "nsw4"
     ],
     "sight-sdo-3-50x": [
+      "mk-1-mod-0",
       "nsw4"
     ],
     "sight-su-123-1-50x": [
+      "mk-1-mod-0",
       "nsw4"
     ],
     "opticAccessory-canted-iron-sights": [
       "nsw4"
     ],
     "opticAccessory-canted-reflex": [
+      "mk-1-mod-0",
       "nsw4"
     ],
     "opticAccessory-piggyback-reflex": [
       "nsw4"
+    ],
+    "muzzle-single-port-brake": [
+      "mk-1-mod-0"
+    ],
+    "muzzle-triple-port-brake": [
+      "mk-1-mod-0"
+    ],
+    "barrel-457mm-urban": [
+      "mk-1-mod-0"
+    ],
+    "barrel-560mm-cut": [
+      "mk-1-mod-0"
+    ],
+    "magazine-10rnd-fast-mag": [
+      "mk-1-mod-0"
+    ],
+    "rightRail-range-finder": [
+      "mk-1-mod-0"
+    ],
+    "sight-1p86-lpvo": [
+      "mk-1-mod-0"
+    ],
+    "sight-1p88-variable": [
+      "mk-1-mod-0"
+    ],
+    "sight-dvo-lpvo": [
+      "mk-1-mod-0"
+    ],
+    "sight-lds-4-50x": [
+      "mk-1-mod-0"
+    ],
+    "sight-lert-8-00x": [
+      "mk-1-mod-0"
+    ],
+    "sight-mc-co-lpvo": [
+      "mk-1-mod-0"
+    ],
+    "sight-mars-f-lpvo": [
+      "mk-1-mod-0"
+    ],
+    "sight-nfx-8-00x": [
+      "mk-1-mod-0"
+    ],
+    "sight-s-vps-6-00x": [
+      "mk-1-mod-0"
+    ],
+    "sight-sf-g2-5-00x": [
+      "mk-1-mod-0"
+    ],
+    "sight-sm-rifle-variable": [
+      "mk-1-mod-0"
+    ],
+    "sight-ssds-6-00x": [
+      "mk-1-mod-0"
+    ],
+    "sight-st-prism-5-00x": [
+      "mk-1-mod-0"
+    ],
+    "sight-ts-hd-6-00x": [
+      "mk-1-mod-0"
+    ],
+    "opticAccessory-adjustable-magnification-2-00x": [
+      "mk-1-mod-0"
+    ],
+    "opticAccessory-adjustable-magnification-3-00x": [
+      "mk-1-mod-0"
+    ],
+    "opticAccessory-adjustable-magnification-4-00x": [
+      "mk-1-mod-0"
+    ],
+    "opticAccessory-canted-iron-sight": [
+      "mk-1-mod-0"
+    ],
+    "sight-r-vps-10-00x": [
+      "mk-1-mod-0"
     ]
   },
   "imagens": {
     "nsw4": {
       "render": "https://rnkd.gg/media/battlefield6/weapons/cropped_processed_NSW4.png"
+    },
+    "mk-1-mod-0": {
+      "render": "https://rnkd.gg/media/battlefield6/weapons/cropped_processed_Mk-1-Mod-0.png"
     }
   },
   "ignorar": []

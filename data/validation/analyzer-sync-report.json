@@ -1,28 +1,27 @@
 {
   "fonte": {
     "repo": "raymdl/BF6-Weapon-Analyzer",
-    "commit": "c0d5106016c1d43cdd0f3b9f4c026143de3da22b",
-    "data": "2026-11-21T02:22:54Z",
-    "versaoDeclarada": "2.1.2.0"
+    "commit": "f86e5bed4cb2a7c49d1bf7c1f4d72ee04c1c0404",
+    "data": "2026-12-09T04:00:39Z",
+    "versaoDeclarada": "2.1.3.0"
   },
   "ultimaLeitura": {
     "repo": "raymdl/BF6-Weapon-Analyzer",
-    "commit": "11af17926a96c500272502deaf07d8b8e65d13ef",
-    "data": "2026-12-08T00:24:33Z",
-    "versaoDeclarada": "2.1.2.0",
-    "bloqueada": "o Analyzer descreve 2.1.2.0 e o catálogo está em 2.1.3.0"
+    "commit": "f86e5bed4cb2a7c49d1bf7c1f4d72ee04c1c0404",
+    "data": "2026-12-09T04:00:39Z",
+    "versaoDeclarada": "2.1.3.0"
   },
   "resumo": {
-    "armasCorrigidas": 63,
-    "camposDeArmaCorrigidos": 278,
+    "armasCorrigidas": 64,
+    "camposDeArmaCorrigidos": 279,
     "custosCorrigidos": 17,
-    "compatAdicionadas": 873,
-    "compatRemovidas": 294,
-    "variantesNovas": 226,
+    "compatAdicionadas": 885,
+    "compatRemovidas": 299,
+    "variantesNovas": 231,
     "pecasDoAnalyzerSemPar": 3,
     "pecasCriadas": 10,
     "pecasDoSiteSemPar": 4,
-    "pecasSemArma": 38,
+    "pecasSemArma": 36,
     "carregadoresAmbiguos": 1,
     "canosParaRevisar": 1
   },
@@ -2262,6 +2261,12 @@
       "campo": "fireModes",
       "antes": ["auto", "semi"],
       "depois": ["semi"]
+    },
+    {
+      "arma": "mk-1-mod-0",
+      "campo": "headshot",
+      "antes": 1.7,
+      "depois": 1.75
     }
   ],
   "armasSemPar": {
@@ -2274,7 +2279,7 @@
       "peca": "sight-1p86-lpvo",
       "antes": 25,
       "depois": 20,
-      "armas": ["18-5ks-k", "ak-205", "ak4d", "b36a4", "brod-3", "cz3a1", "db-12", "drs-iar", "ef88", "elr-40", "grt-bc", "grt-cps", "interdictor", "kord-6p67", "kts100-mk8", "kv9", "l110", "l115", "l85a3", "lmr27", "m1014", "m121-a2", "m123k", "m16a4", "m2010-esr", "m240l", "m250", "m277", "m39-emr", "m417-a2", "m433", "m4a1", "m60", "mini-scout", "mk-24", "nsw4", "nvo-228e", "pp-19", "psr", "pw5a3", "pw7a2", "qbz-192", "rpk-74m", "rpkm", "rspr", "scw-10", "sg-553r", "sgx", "sl9", "sor-300sc", "sor-556-mk2", "sv-98", "svdm", "svk-86", "tr-7", "umg-40", "usg-90", "vcr-2", "vssm", "z84m"]
+      "armas": ["18-5ks-k", "ak-205", "ak4d", "b36a4", "brod-3", "cz3a1", "db-12", "drs-iar", "ef88", "elr-40", "grt-bc", "grt-cps", "interdictor", "kord-6p67", "kts100-mk8", "kv9", "l110", "l115", "l85a3", "lmr27", "m1014", "m121-a2", "m123k", "m16a4", "m2010-esr", "m240l", "m250", "m277", "m39-emr", "m417-a2", "m433", "m4a1", "m60", "mini-scout", "mk-1-mod-0", "mk-24", "nsw4", "nvo-228e", "pp-19", "psr", "pw5a3", "pw7a2", "qbz-192", "rpk-74m", "rpkm", "rspr", "scw-10", "sg-553r", "sgx", "sl9", "sor-300sc", "sor-556-mk2", "sv-98", "svdm", "svk-86", "tr-7", "umg-40", "usg-90", "vcr-2", "vssm", "z84m"]
     },
     {
       "peca": "sight-iron-sights-interdictor",
@@ -2298,7 +2303,7 @@
       "peca": "ammo-frangible",
       "antes": 20,
       "depois": 15,
-      "armas": ["ak-205", "ak4d", "b36a4", "brod-3", "cz3a1", "drs-iar", "ef88", "elr-40", "es-57", "ggh-22", "grt-bc", "grt-cps", "interdictor", "kord-6p67", "kts100-mk8", "kv9", "l110", "l115", "l85a3", "lmr27", "m121-a2", "m123k", "m16a4", "m2010-esr", "m240l", "m250", "m277", "m357-trait", "m39-emr", "m417-a2", "m433", "m44", "m45a1", "m4a1", "m60", "mini-scout", "mk-24", "nsw4", "nvo-228e", "p18", "pp-19", "psr", "pw5a3", "pw7a2", "qbz-192", "rpk-74m", "rpkm", "rspr", "scw-10", "sg-553r", "sgx", "sl9", "sor-300sc", "sor-556-mk2", "sv-98", "svdm", "svk-86", "tr-7", "umg-40", "usg-90", "vcr-2", "vssm", "vz-61", "z84m"]
+      "armas": ["ak-205", "ak4d", "b36a4", "brod-3", "cz3a1", "drs-iar", "ef88", "elr-40", "es-57", "ggh-22", "grt-bc", "grt-cps", "interdictor", "kord-6p67", "kts100-mk8", "kv9", "l110", "l115", "l85a3", "lmr27", "m121-a2", "m123k", "m16a4", "m2010-esr", "m240l", "m250", "m277", "m357-trait", "m39-emr", "m417-a2", "m433", "m44", "m45a1", "m4a1", "m60", "mini-scout", "mk-1-mod-0", "mk-24", "nsw4", "nvo-228e", "p18", "pp-19", "psr", "pw5a3", "pw7a2", "qbz-192", "rpk-74m", "rpkm", "rspr", "scw-10", "sg-553r", "sgx", "sl9", "sor-300sc", "sor-556-mk2", "sv-98", "svdm", "svk-86", "tr-7", "umg-40", "usg-90", "vcr-2", "vssm", "vz-61", "z84m"]
     },
     {
       "peca": "ammo-hollow-point",
@@ -2310,13 +2315,13 @@
       "peca": "ammo-synthetic-tip",
       "antes": 30,
       "depois": 20,
-      "armas": ["ak-205", "b36a4", "ef88", "es-57", "ggh-22", "grt-cps", "kts100-mk8", "l85a3", "lmr27", "pp-19", "pw5a3", "pw7a2", "qbz-192", "rpk-74m", "rpkm", "sl9", "sor-556-mk2", "umg-40", "vz-61"]
+      "armas": ["ak-205", "b36a4", "ef88", "es-57", "grt-cps", "kts100-mk8", "l85a3", "lmr27", "pp-19", "pw5a3", "pw7a2", "qbz-192", "rpk-74m", "rpkm", "sl9", "sor-556-mk2", "umg-40", "vz-61"]
     },
     {
       "peca": "magazine-10rnd-fast-mag",
       "antes": 5,
       "depois": 10,
-      "armas": ["lmr27", "mini-scout", "svdm", "svk-86", "tr-7", "vssm"]
+      "armas": ["lmr27", "mini-scout", "mk-1-mod-0", "svdm", "svk-86", "tr-7", "vssm"]
     },
     {
       "peca": "magazine-200rnd-belt-box",
@@ -3498,11 +3503,11 @@
         },
         {
           "peca": "sight-ngfc-lpvo",
-          "arma": "rpk-74m"
+          "arma": "mk-24"
         },
         {
           "peca": "sight-ngfc-lpvo",
-          "arma": "mk-24"
+          "arma": "mk-1-mod-0"
         },
         {
           "peca": "sight-osa-7-1-00x",
@@ -4741,6 +4746,10 @@
           "arma": "nsw4"
         },
         {
+          "peca": "sight-su-230-lpvo",
+          "arma": "mk-1-mod-0"
+        },
+        {
           "peca": "sight-th-rds-1-00x",
           "arma": "m433"
         },
@@ -4965,6 +4974,10 @@
           "arma": "nsw4"
         },
         {
+          "peca": "sight-th-rds-1-00x",
+          "arma": "mk-1-mod-0"
+        },
+        {
           "peca": "sight-r-vps-10-00x",
           "arma": "mini-scout"
         },
@@ -5037,6 +5050,10 @@
           "arma": "nsw4"
         },
         {
+          "peca": "sight-mgo-350x",
+          "arma": "mk-1-mod-0"
+        },
+        {
           "peca": "sight-qmk-300x",
           "arma": "m2010-esr"
         },
@@ -5087,6 +5104,10 @@
         {
           "peca": "sight-qmk-300x",
           "arma": "nsw4"
+        },
+        {
+          "peca": "sight-qmk-300x",
+          "arma": "mk-1-mod-0"
         }
       ],
       "removidas": [
@@ -5167,6 +5188,10 @@
           "arma": "l115"
         },
         {
+          "peca": "sight-mars-f-lpvo",
+          "arma": "mk-1-mod-0"
+        },
+        {
           "peca": "sight-ngfc-lpvo",
           "arma": "mini-scout"
         },
@@ -5182,6 +5207,14 @@
     },
     "muzzle": {
       "adicionadas": [
+        {
+          "peca": "muzzle-compensator",
+          "arma": "mk-1-mod-0"
+        },
+        {
+          "peca": "muzzle-double-port-brake",
+          "arma": "mk-1-mod-0"
+        },
         {
           "peca": "muzzle-flash-comp",
           "arma": "m433"
@@ -5237,6 +5270,10 @@
         {
           "peca": "muzzle-flash-comp",
           "arma": "es-57"
+        },
+        {
+          "peca": "muzzle-flash-comp",
+          "arma": "mk-1-mod-0"
         },
         {
           "peca": "muzzle-flash-hider",
@@ -5423,6 +5460,10 @@
         {
           "peca": "muzzle-triple-port-brake",
           "arma": "18-5ks-k"
+        },
+        {
+          "peca": "muzzle-triple-port-brake",
+          "arma": "mk-1-mod-0"
         }
       ]
     },
@@ -5651,6 +5692,10 @@
         {
           "peca": "underbarrel-actuated-module",
           "arma": "nsw4"
+        },
+        {
+          "peca": "underbarrel-actuated-module",
+          "arma": "mk-1-mod-0"
         }
       ],
       "removidas": [
@@ -6029,12 +6074,24 @@
           "arma": "nsw4"
         },
         {
+          "peca": "ergonomics-aftermarket-buffer",
+          "arma": "mk-1-mod-0"
+        },
+        {
           "peca": "ergonomics-improved-mag-catch",
           "arma": "ef88"
         },
         {
           "peca": "ergonomics-improved-mag-catch",
           "arma": "nsw4"
+        },
+        {
+          "peca": "ergonomics-improved-mag-catch",
+          "arma": "mk-1-mod-0"
+        },
+        {
+          "peca": "ergonomics-magwell-flare",
+          "arma": "mk-1-mod-0"
         },
         {
           "peca": "ergonomics-rail-cover",
@@ -6115,6 +6172,10 @@
         {
           "peca": "ergonomics-rail-cover",
           "arma": "nsw4"
+        },
+        {
+          "peca": "ergonomics-rail-cover",
+          "arma": "mk-1-mod-0"
         }
       ],
       "removidas": [
@@ -6208,16 +6269,16 @@
           "arma": "nsw4"
         },
         {
+          "peca": "ammo-polymer-case",
+          "arma": "mk-1-mod-0"
+        },
+        {
           "peca": "ammo-synthetic-tip",
           "arma": "pp-19"
         },
         {
           "peca": "ammo-synthetic-tip",
           "arma": "es-57"
-        },
-        {
-          "peca": "ammo-synthetic-tip",
-          "arma": "ggh-22"
         },
         {
           "peca": "ammo-subsonic",
@@ -6315,6 +6376,10 @@
         },
         {
           "peca": "ammo-hollow-point",
+          "arma": "mk-1-mod-0"
+        },
+        {
+          "peca": "ammo-hollow-point",
           "arma": "ak4d"
         },
         {
@@ -6394,6 +6459,10 @@
           "arma": "rspr"
         },
         {
+          "peca": "ammo-hollow-point",
+          "arma": "nsw4"
+        },
+        {
           "peca": "ammo-match-grade",
           "arma": "lmr27"
         },
@@ -6404,6 +6473,10 @@
         {
           "peca": "ammo-match-grade",
           "arma": "mini-scout"
+        },
+        {
+          "peca": "ammo-match-grade",
+          "arma": "mk-1-mod-0"
         },
         {
           "peca": "ammo-synthetic-tip",
@@ -7622,6 +7695,13 @@
       "item": "hollow_pt"
     },
     {
+      "id": "ammo-hollow-point-nsw4",
+      "de": "ammo-hollow-point",
+      "arma": "nsw4",
+      "custo": 20,
+      "item": "hollow_pt"
+    },
+    {
       "id": "ammo-synthetic-tip-ak-205",
       "de": "ammo-synthetic-tip",
       "arma": "ak-205",
@@ -7804,6 +7884,13 @@
       "item": "15_rnd"
     },
     {
+      "id": "magazine-15rnd-magazine-mk-1-mod-0",
+      "de": "magazine-15rnd-magazine",
+      "arma": "mk-1-mod-0",
+      "custo": 20,
+      "item": "15_rnd"
+    },
+    {
       "id": "magazine-20rnd-fast-mag-ak4d",
       "de": "magazine-20rnd-fast-mag",
       "arma": "ak4d",
@@ -7906,6 +7993,13 @@
       "de": "magazine-20rnd-magazine",
       "arma": "vz-61",
       "custo": 40,
+      "item": "20_rnd"
+    },
+    {
+      "id": "magazine-20rnd-magazine-mk-1-mod-0",
+      "de": "magazine-20rnd-magazine",
+      "arma": "mk-1-mod-0",
+      "custo": 45,
       "item": "20_rnd"
     },
     {
@@ -8115,7 +8209,7 @@
       "id": "magazine-8rnd-magazine-m1014",
       "de": "magazine-8rnd-magazine",
       "arma": "m1014",
-      "custo": 35,
+      "custo": 40,
       "item": "8_rnd"
     },
     {
@@ -8677,6 +8771,20 @@
       "arma": "nsw4",
       "custo": 20,
       "item": "light"
+    },
+    {
+      "id": "barrel-mk-1-mod-0-light",
+      "de": "barrel-mk-1-mod-0-light",
+      "arma": "mk-1-mod-0",
+      "custo": 20,
+      "item": "light"
+    },
+    {
+      "id": "barrel-mk-1-mod-0-ext-light",
+      "de": "barrel-mk-1-mod-0-ext-light",
+      "arma": "mk-1-mod-0",
+      "custo": 25,
+      "item": "ext_light"
     }
   ],
   "pecasDoAnalyzerSemPar": [
@@ -8706,7 +8814,7 @@
       "slot": "sight",
       "nome": "PA-SL 2.50x",
       "custo": 10,
-      "armas": ["18-5ks-k", "ak-205", "ak4d", "b36a4", "brod-3", "cz3a1", "db-12", "drs-iar", "ef88", "elr-40", "grt-bc", "grt-cps", "interdictor", "kord-6p67", "kts100-mk8", "kv9", "l110", "l115", "l85a3", "lmr27", "m1014", "m121-a2", "m123k", "m16a4", "m2010-esr", "m240l", "m250", "m277", "m357-trait", "m39-emr", "m417-a2", "m433", "m44", "m4a1", "m60", "m87a1", "mini-scout", "mk-24", "nsw4", "nvo-228e", "pp-19", "psr", "pw5a3", "pw7a2", "qbz-192", "rpk-74m", "rpkm", "rspr", "scw-10", "sg-553r", "sgx", "sl9", "sor-300sc", "sor-556-mk2", "sv-98", "svdm", "svk-86", "tr-7", "umg-40", "usg-90", "vcr-2", "vssm", "z84m"],
+      "armas": ["18-5ks-k", "ak-205", "ak4d", "b36a4", "brod-3", "cz3a1", "db-12", "drs-iar", "ef88", "elr-40", "grt-bc", "grt-cps", "interdictor", "kord-6p67", "kts100-mk8", "kv9", "l110", "l115", "l85a3", "lmr27", "m1014", "m121-a2", "m123k", "m16a4", "m2010-esr", "m240l", "m250", "m277", "m357-trait", "m39-emr", "m417-a2", "m433", "m44", "m4a1", "m60", "m87a1", "mini-scout", "mk-1-mod-0", "mk-24", "nsw4", "nvo-228e", "pp-19", "psr", "pw5a3", "pw7a2", "qbz-192", "rpk-74m", "rpkm", "rspr", "scw-10", "sg-553r", "sgx", "sl9", "sor-300sc", "sor-556-mk2", "sv-98", "svdm", "svk-86", "tr-7", "umg-40", "usg-90", "vcr-2", "vssm", "z84m"],
       "traduzida": true
     },
     {
@@ -8715,7 +8823,7 @@
       "slot": "underbarrel",
       "nome": "Vertical Emborrachada",
       "custo": 30,
-      "armas": ["18-5ks-k", "ak-205", "ak4d", "b36a4", "brod-3", "cz3a1", "db-12", "drs-iar", "ef88", "grt-bc", "grt-cps", "kord-6p67", "kts100-mk8", "kv9", "l110", "l85a3", "lmr27", "m1014", "m121-a2", "m123k", "m16a4", "m240l", "m250", "m277", "m39-emr", "m417-a2", "m433", "m4a1", "m60", "m87a1", "mk-24", "nsw4", "nvo-228e", "pp-19", "pw5a3", "pw7a2", "qbz-192", "rpk-74m", "rpkm", "rspr", "scw-10", "sg-553r", "sgx", "sl9", "sor-300sc", "sor-556-mk2", "svdm", "svk-86", "tr-7", "umg-40", "vcr-2", "vssm", "z84m"],
+      "armas": ["18-5ks-k", "ak-205", "ak4d", "b36a4", "brod-3", "cz3a1", "db-12", "drs-iar", "ef88", "grt-bc", "grt-cps", "kord-6p67", "kts100-mk8", "kv9", "l110", "l85a3", "lmr27", "m1014", "m121-a2", "m123k", "m16a4", "m240l", "m250", "m277", "m39-emr", "m417-a2", "m433", "m4a1", "m60", "m87a1", "mk-1-mod-0", "mk-24", "nsw4", "nvo-228e", "pp-19", "pw5a3", "pw7a2", "qbz-192", "rpk-74m", "rpkm", "rspr", "scw-10", "sg-553r", "sgx", "sl9", "sor-300sc", "sor-556-mk2", "svdm", "svk-86", "tr-7", "umg-40", "vcr-2", "vssm", "z84m"],
       "traduzida": true
     },
     {
@@ -8905,11 +9013,6 @@
       "originalName": "430mm Factory"
     },
     {
-      "id": "barrel-457mm-urban",
-      "slot": "barrel",
-      "originalName": "457mm Urban"
-    },
-    {
       "id": "barrel-465mm-lb",
       "slot": "barrel",
       "originalName": "465mm LB"
@@ -8933,11 +9036,6 @@
       "id": "barrel-556mm-para",
       "slot": "barrel",
       "originalName": "556mm Para"
-    },
-    {
-      "id": "barrel-560mm-cut",
-      "slot": "barrel",
-      "originalName": "560mm Cut"
     },
     {
       "id": "barrel-560mm-factory",
@@ -9100,7 +9198,7 @@
       {
         "id": "magazine-60rnd-fast-mag-kts100-mk8",
         "arma": "kts100-mk8",
-        "carregador": "60_fast (60 Fast)"
+        "carregador": "60_fast (60 Agil)"
       },
       {
         "id": "magazine-75rnd-fast-mag-m240l",
@@ -9162,6 +9260,16 @@
         "id": "barrel-nsw4-light",
         "arma": "nsw4",
         "papel": "light"
+      },
+      {
+        "id": "barrel-mk-1-mod-0-light",
+        "arma": "mk-1-mod-0",
+        "papel": "light"
+      },
+      {
+        "id": "barrel-mk-1-mod-0-ext-light",
+        "arma": "mk-1-mod-0",
+        "papel": "ext_light"
       }
     ],
     "revisar": [

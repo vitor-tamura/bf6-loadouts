@@ -2,9 +2,9 @@
   "_leiaMe": "Gerado por `npm run catalog:sincronizar-analyzer` a partir do BF6-Weapon-Analyzer. Não edite à mão: corrija o cadastro em weapons.ts ou attachments.ts e rode o script de novo. Relatório em data/validation/analyzer-sync-report.json.",
   "fonte": {
     "repo": "raymdl/BF6-Weapon-Analyzer",
-    "commit": "c0d5106016c1d43cdd0f3b9f4c026143de3da22b",
-    "data": "2026-11-21T02:22:54Z",
-    "versaoDeclarada": "2.1.2.0"
+    "commit": "f86e5bed4cb2a7c49d1bf7c1f4d72ee04c1c0404",
+    "data": "2026-12-09T04:00:39Z",
+    "versaoDeclarada": "2.1.3.0"
   },
   "armas": {
     "18-5ks-k": {
@@ -1399,6 +1399,16 @@
         }
       }
     },
+    "mk-1-mod-0": {
+      "idNoAnalyzer": "mk1mod0",
+      "campos": {
+        "headshot": {
+          "valor": 1.75,
+          "antes": 1.7,
+          "fonte": "data/hit_zones.json#headshot"
+        }
+      }
+    },
     "nvo-228e": {
       "idNoAnalyzer": "nvo228e",
       "campos": {
@@ -2342,7 +2352,7 @@
     "ammo-hollow-point": {
       "compat": {
         "fonte": "data/ammo.json#WEAPON_AMMO",
-        "remover": ["ak4d", "grt-cps", "lmr27", "m121-a2", "m240l", "m357-trait", "m39-emr", "m417-a2", "m44", "m60", "nvo-228e", "rpkm", "rspr", "scw-10", "sg-553r", "sor-300sc", "svdm", "svk-86", "tr-7", "vssm", "z84m"]
+        "remover": ["ak4d", "grt-cps", "lmr27", "m121-a2", "m240l", "m357-trait", "m39-emr", "m417-a2", "m44", "m60", "mk-1-mod-0", "nsw4", "nvo-228e", "rpkm", "rspr", "scw-10", "sg-553r", "sor-300sc", "svdm", "svk-86", "tr-7", "vssm", "z84m"]
       },
       "custo": {
         "valor": 15,
@@ -2353,13 +2363,13 @@
     "ammo-match-grade": {
       "compat": {
         "fonte": "data/ammo.json#WEAPON_AMMO",
-        "remover": ["grt-cps", "lmr27", "mini-scout"]
+        "remover": ["grt-cps", "lmr27", "mini-scout", "mk-1-mod-0"]
       }
     },
     "ammo-polymer-case": {
       "compat": {
         "fonte": "data/ammo.json#WEAPON_AMMO",
-        "adicionar": ["ak-205", "brod-3", "grt-bc", "grt-cps", "m39-emr", "m417-a2", "m4a1", "nsw4", "qbz-192", "rspr", "sg-553r", "sor-300sc", "usg-90"]
+        "adicionar": ["ak-205", "brod-3", "grt-bc", "grt-cps", "m39-emr", "m417-a2", "m4a1", "mk-1-mod-0", "nsw4", "qbz-192", "rspr", "sg-553r", "sor-300sc", "usg-90"]
       }
     },
     "ammo-subsonic": {
@@ -2378,7 +2388,7 @@
       "compat": {
         "fonte": "data/ammo.json#WEAPON_AMMO",
         "remover": ["ak-205", "drs-iar", "grt-cps", "lmr27", "qbz-192", "rpkm", "umg-40", "vssm"],
-        "adicionar": ["es-57", "ggh-22", "pp-19"]
+        "adicionar": ["es-57", "pp-19"]
       },
       "custo": {
         "valor": 20,
@@ -2725,7 +2735,7 @@
     "ergonomics-aftermarket-buffer": {
       "compat": {
         "fonte": "data/attachments.json#WEAPON_ERGO",
-        "adicionar": ["18-5ks-k", "ak-205", "ak4d", "b36a4", "brod-3", "cz3a1", "drs-iar", "ef88", "grt-bc", "grt-cps", "m39-emr", "m417-a2", "m4a1", "nsw4", "nvo-228e", "pp-19", "pw5a3", "rpk-74m", "rpkm", "sg-553r", "sgx", "sor-300sc", "sor-556-mk2", "svdm", "umg-40", "usg-90", "vcr-2"]
+        "adicionar": ["18-5ks-k", "ak-205", "ak4d", "b36a4", "brod-3", "cz3a1", "drs-iar", "ef88", "grt-bc", "grt-cps", "m39-emr", "m417-a2", "m4a1", "mk-1-mod-0", "nsw4", "nvo-228e", "pp-19", "pw5a3", "rpk-74m", "rpkm", "sg-553r", "sgx", "sor-300sc", "sor-556-mk2", "svdm", "umg-40", "usg-90", "vcr-2"]
       }
     },
     "ergonomics-dlc-bolt": {
@@ -2738,19 +2748,20 @@
       "compat": {
         "fonte": "data/attachments.json#WEAPON_ERGO",
         "remover": ["m357-trait", "sor-300sc"],
-        "adicionar": ["ef88", "nsw4"]
+        "adicionar": ["ef88", "mk-1-mod-0", "nsw4"]
       }
     },
     "ergonomics-magwell-flare": {
       "compat": {
         "fonte": "data/attachments.json#WEAPON_ERGO",
-        "remover": ["brod-3"]
+        "remover": ["brod-3"],
+        "adicionar": ["mk-1-mod-0"]
       }
     },
     "ergonomics-rail-cover": {
       "compat": {
         "fonte": "data/attachments.json#WEAPON_ERGO",
-        "adicionar": ["b36a4", "brod-3", "drs-iar", "kts100-mk8", "l85a3", "m1014", "m2010-esr", "m240l", "m250", "m277", "m433", "m4a1", "nsw4", "psr", "qbz-192", "rpk-74m", "sgx", "sor-300sc", "sor-556-mk2", "svk-86"]
+        "adicionar": ["b36a4", "brod-3", "drs-iar", "kts100-mk8", "l85a3", "m1014", "m2010-esr", "m240l", "m250", "m277", "m433", "m4a1", "mk-1-mod-0", "nsw4", "psr", "qbz-192", "rpk-74m", "sgx", "sor-300sc", "sor-556-mk2", "svk-86"]
       }
     },
     "leftRail-taclight-aimed": {
@@ -3046,6 +3057,12 @@
         "remover": ["interdictor", "vssm"]
       }
     },
+    "muzzle-compensator": {
+      "compat": {
+        "fonte": "data/attachments.json#WEAPON_ATTS.muzzle",
+        "adicionar": ["mk-1-mod-0"]
+      }
+    },
     "muzzle-cqb-suppressor": {
       "compat": {
         "fonte": "data/attachments.json#WEAPON_ATTS.muzzle",
@@ -3055,14 +3072,15 @@
     "muzzle-double-port-brake": {
       "compat": {
         "fonte": "data/attachments.json#WEAPON_ATTS.muzzle",
-        "remover": ["elr-40", "interdictor", "sv-98", "vssm"]
+        "remover": ["elr-40", "interdictor", "sv-98", "vssm"],
+        "adicionar": ["mk-1-mod-0"]
       }
     },
     "muzzle-flash-comp": {
       "compat": {
         "fonte": "data/attachments.json#WEAPON_ATTS.muzzle",
         "remover": ["sv-98"],
-        "adicionar": ["ak4d", "b36a4", "es-57", "l110", "lmr27", "m123k", "m250", "m277", "m433", "m4a1", "m60", "pw5a3", "pw7a2", "rpkm"]
+        "adicionar": ["ak4d", "b36a4", "es-57", "l110", "lmr27", "m123k", "m250", "m277", "m433", "m4a1", "m60", "mk-1-mod-0", "pw5a3", "pw7a2", "rpkm"]
       }
     },
     "muzzle-flash-hider": {
@@ -3140,7 +3158,7 @@
     "muzzle-triple-port-brake": {
       "compat": {
         "fonte": "data/attachments.json#WEAPON_ATTS.muzzle",
-        "remover": ["18-5ks-k"]
+        "remover": ["18-5ks-k", "mk-1-mod-0"]
       }
     },
     "opticAccessory-canted-iron-sights": {
@@ -3310,6 +3328,7 @@
     "sight-mars-f-lpvo": {
       "compat": {
         "fonte": "data/attachments.json#WEAPON_ATTS.sight",
+        "remover": ["mk-1-mod-0"],
         "adicionar": ["18-5ks-k", "brod-3", "cz3a1", "db-12", "elr-40", "interdictor", "kv9", "m1014", "m87a1", "mini-scout", "pp-19", "pw5a3", "pw7a2", "rspr", "scw-10", "sgx", "sl9", "umg-40", "usg-90", "z84m"]
       }
     },
@@ -3322,7 +3341,7 @@
     "sight-mgo-350x": {
       "compat": {
         "fonte": "data/attachments.json#WEAPON_ATTS.sight",
-        "adicionar": ["18-5ks-k", "db-12", "interdictor", "l115", "m1014", "m2010-esr", "m357-trait", "m44", "m87a1", "mini-scout", "nsw4", "psr", "sv-98"]
+        "adicionar": ["18-5ks-k", "db-12", "interdictor", "l115", "m1014", "m2010-esr", "m357-trait", "m44", "m87a1", "mini-scout", "mk-1-mod-0", "nsw4", "psr", "sv-98"]
       }
     },
     "sight-mini-flex-1-00x": {
@@ -3341,7 +3360,7 @@
       "compat": {
         "fonte": "data/attachments.json#WEAPON_ATTS.sight",
         "remover": ["interdictor", "mini-scout"],
-        "adicionar": ["mk-24", "rpk-74m"]
+        "adicionar": ["mk-1-mod-0", "mk-24"]
       }
     },
     "sight-osa-7-1-00x": {
@@ -3365,7 +3384,7 @@
     "sight-qmk-300x": {
       "compat": {
         "fonte": "data/attachments.json#WEAPON_ATTS.sight",
-        "adicionar": ["18-5ks-k", "db-12", "interdictor", "l115", "m1014", "m2010-esr", "m357-trait", "m44", "m87a1", "mini-scout", "nsw4", "psr", "sv-98"]
+        "adicionar": ["18-5ks-k", "db-12", "interdictor", "l115", "m1014", "m2010-esr", "m357-trait", "m44", "m87a1", "mini-scout", "mk-1-mod-0", "nsw4", "psr", "sv-98"]
       }
     },
     "sight-r-mr-1-00x": {
@@ -3431,13 +3450,13 @@
     "sight-su-230-lpvo": {
       "compat": {
         "fonte": "data/attachments.json#WEAPON_ATTS.sight",
-        "adicionar": ["18-5ks-k", "ak-205", "ak4d", "b36a4", "brod-3", "cz3a1", "db-12", "drs-iar", "ef88", "elr-40", "grt-bc", "interdictor", "kord-6p67", "kts100-mk8", "kv9", "l110", "l85a3", "lmr27", "m1014", "m123k", "m2010-esr", "m240l", "m250", "m277", "m39-emr", "m417-a2", "m433", "m4a1", "m60", "m87a1", "mini-scout", "mk-24", "nsw4", "nvo-228e", "pp-19", "psr", "pw5a3", "pw7a2", "qbz-192", "rpkm", "rspr", "scw-10", "sg-553r", "sgx", "sl9", "sor-300sc", "sor-556-mk2", "sv-98", "svdm", "svk-86", "tr-7", "umg-40", "usg-90", "vssm", "z84m"]
+        "adicionar": ["18-5ks-k", "ak-205", "ak4d", "b36a4", "brod-3", "cz3a1", "db-12", "drs-iar", "ef88", "elr-40", "grt-bc", "interdictor", "kord-6p67", "kts100-mk8", "kv9", "l110", "l85a3", "lmr27", "m1014", "m123k", "m2010-esr", "m240l", "m250", "m277", "m39-emr", "m417-a2", "m433", "m4a1", "m60", "m87a1", "mini-scout", "mk-1-mod-0", "mk-24", "nsw4", "nvo-228e", "pp-19", "psr", "pw5a3", "pw7a2", "qbz-192", "rpkm", "rspr", "scw-10", "sg-553r", "sgx", "sl9", "sor-300sc", "sor-556-mk2", "sv-98", "svdm", "svk-86", "tr-7", "umg-40", "usg-90", "vssm", "z84m"]
       }
     },
     "sight-th-rds-1-00x": {
       "compat": {
         "fonte": "data/attachments.json#WEAPON_ATTS.sight",
-        "adicionar": ["18-5ks-k", "ak-205", "ak4d", "b36a4", "brod-3", "cz3a1", "drs-iar", "ef88", "elr-40", "grt-bc", "interdictor", "kord-6p67", "kts100-mk8", "kv9", "l110", "l115", "l85a3", "lmr27", "m1014", "m123k", "m16a4", "m2010-esr", "m240l", "m250", "m277", "m39-emr", "m417-a2", "m433", "m4a1", "m60", "m87a1", "mini-scout", "mk-24", "nsw4", "nvo-228e", "pp-19", "psr", "pw5a3", "pw7a2", "qbz-192", "rpkm", "rspr", "scw-10", "sg-553r", "sgx", "sl9", "sor-300sc", "sor-556-mk2", "sv-98", "svdm", "svk-86", "tr-7", "umg-40", "usg-90", "vssm", "z84m"]
+        "adicionar": ["18-5ks-k", "ak-205", "ak4d", "b36a4", "brod-3", "cz3a1", "drs-iar", "ef88", "elr-40", "grt-bc", "interdictor", "kord-6p67", "kts100-mk8", "kv9", "l110", "l115", "l85a3", "lmr27", "m1014", "m123k", "m16a4", "m2010-esr", "m240l", "m250", "m277", "m39-emr", "m417-a2", "m433", "m4a1", "m60", "m87a1", "mini-scout", "mk-1-mod-0", "mk-24", "nsw4", "nvo-228e", "pp-19", "psr", "pw5a3", "pw7a2", "qbz-192", "rpkm", "rspr", "scw-10", "sg-553r", "sgx", "sl9", "sor-300sc", "sor-556-mk2", "sv-98", "svdm", "svk-86", "tr-7", "umg-40", "usg-90", "vssm", "z84m"]
       }
     },
     "sight-ts-hd-6-00x": {
@@ -3455,7 +3474,7 @@
     "underbarrel-actuated-module": {
       "compat": {
         "fonte": "data/attachments.json#WEAPON_ATTS.grip",
-        "adicionar": ["ak-205", "ak4d", "b36a4", "brod-3", "drs-iar", "grt-bc", "grt-cps", "interdictor", "kord-6p67", "kts100-mk8", "kv9", "l85a3", "lmr27", "m1014", "m121-a2", "m123k", "m16a4", "m2010-esr", "m250", "m277", "m417-a2", "m433", "m4a1", "m87a1", "mini-scout", "nsw4", "psr", "rpk-74m", "rpkm", "sg-553r", "sgx", "sor-300sc", "sor-556-mk2", "svdm", "svk-86", "tr-7", "vssm"]
+        "adicionar": ["ak-205", "ak4d", "b36a4", "brod-3", "drs-iar", "grt-bc", "grt-cps", "interdictor", "kord-6p67", "kts100-mk8", "kv9", "l85a3", "lmr27", "m1014", "m121-a2", "m123k", "m16a4", "m2010-esr", "m250", "m277", "m417-a2", "m433", "m4a1", "m87a1", "mini-scout", "mk-1-mod-0", "nsw4", "psr", "rpk-74m", "rpkm", "sg-553r", "sgx", "sor-300sc", "sor-556-mk2", "svdm", "svk-86", "tr-7", "vssm"]
       }
     },
     "underbarrel-adjustable-angled": {
@@ -3885,6 +3904,29 @@
       "headshotOverride": 1.5,
       "compat": {
         "weapons": ["m60"]
+      },
+      "provenance": "game",
+      "origem": {
+        "fonte": "data/ammo.json#WEAPON_AMMO",
+        "item": "hollow_pt",
+        "clonadaDe": "ammo-hollow-point"
+      }
+    },
+    {
+      "id": "ammo-hollow-point-nsw4",
+      "name": "Ponta Oca",
+      "originalName": "Hollow Point",
+      "slot": "ammo",
+      "cost": 20,
+      "description": "Mais dano em acerto na cabeça; alcance menor.",
+      "mods": {
+        "range": {
+          "mult": 0.88
+        }
+      },
+      "headshotOverride": 1.5,
+      "compat": {
+        "weapons": ["nsw4"]
       },
       "provenance": "game",
       "origem": {
@@ -6392,6 +6434,42 @@
       }
     },
     {
+      "id": "barrel-mk-1-mod-0-ext-light",
+      "name": "Cano Estendido Leve",
+      "originalName": "Extended Light",
+      "slot": "barrel",
+      "cost": 25,
+      "description": "Cano Estendido Leve da arma; o efeito ainda não foi medido.",
+      "mods": {},
+      "compat": {
+        "weapons": ["mk-1-mod-0"]
+      },
+      "provenance": "curated",
+      "origem": {
+        "fonte": "data/attachments.json#WEAPON_ATTS.barrel",
+        "item": "ext_light",
+        "clonadaDe": "barrel-mk-1-mod-0-ext-light"
+      }
+    },
+    {
+      "id": "barrel-mk-1-mod-0-light",
+      "name": "Cano Leve",
+      "originalName": "Light",
+      "slot": "barrel",
+      "cost": 20,
+      "description": "Cano Leve da arma; o efeito ainda não foi medido.",
+      "mods": {},
+      "compat": {
+        "weapons": ["mk-1-mod-0"]
+      },
+      "provenance": "curated",
+      "origem": {
+        "fonte": "data/attachments.json#WEAPON_ATTS.barrel",
+        "item": "light",
+        "clonadaDe": "barrel-mk-1-mod-0-light"
+      }
+    },
+    {
       "id": "barrel-nsw4-extended",
       "name": "Cano Estendido",
       "originalName": "Extended",
@@ -6764,6 +6842,25 @@
       }
     },
     {
+      "id": "magazine-15rnd-magazine-mk-1-mod-0",
+      "name": "Carregador de 15",
+      "originalName": "15RND Magazine",
+      "slot": "magazine",
+      "cost": 20,
+      "description": "Carregador de 15 tiros.",
+      "magazineSize": 15,
+      "mods": {},
+      "compat": {
+        "weapons": ["mk-1-mod-0"]
+      },
+      "provenance": "game",
+      "origem": {
+        "fonte": "data/attachments.json#WEAPON_MAG",
+        "item": "15_rnd",
+        "clonadaDe": "magazine-15rnd-magazine"
+      }
+    },
+    {
       "id": "magazine-20rnd-fast-mag-ak4d",
       "name": "Carregador Rápido de 20",
       "originalName": "20RND Fast Mag",
@@ -7019,6 +7116,25 @@
       "mods": {},
       "compat": {
         "weapons": ["mini-scout"]
+      },
+      "provenance": "game",
+      "origem": {
+        "fonte": "data/attachments.json#WEAPON_MAG",
+        "item": "20_rnd",
+        "clonadaDe": "magazine-20rnd-magazine"
+      }
+    },
+    {
+      "id": "magazine-20rnd-magazine-mk-1-mod-0",
+      "name": "Carregador de 20",
+      "originalName": "20RND Magazine",
+      "slot": "magazine",
+      "cost": 45,
+      "description": "Carregador de 20 tiros.",
+      "magazineSize": 20,
+      "mods": {},
+      "compat": {
+        "weapons": ["mk-1-mod-0"]
       },
       "provenance": "game",
       "origem": {
@@ -7730,7 +7846,7 @@
       "name": "Carregador de 8",
       "originalName": "8RND Magazine",
       "slot": "magazine",
-      "cost": 35,
+      "cost": 40,
       "description": "Carregador de 8 tiros.",
       "magazineSize": 8,
       "mods": {},
@@ -8033,7 +8149,7 @@
       },
       "magnification": 2.5,
       "compat": {
-        "weapons": ["18-5ks-k", "ak-205", "ak4d", "b36a4", "brod-3", "cz3a1", "db-12", "drs-iar", "ef88", "elr-40", "grt-bc", "grt-cps", "interdictor", "kord-6p67", "kts100-mk8", "kv9", "l110", "l115", "l85a3", "lmr27", "m1014", "m121-a2", "m123k", "m16a4", "m2010-esr", "m240l", "m250", "m277", "m357-trait", "m39-emr", "m417-a2", "m433", "m44", "m4a1", "m60", "m87a1", "mini-scout", "mk-24", "nsw4", "nvo-228e", "pp-19", "psr", "pw5a3", "pw7a2", "qbz-192", "rpk-74m", "rpkm", "rspr", "scw-10", "sg-553r", "sgx", "sl9", "sor-300sc", "sor-556-mk2", "sv-98", "svdm", "svk-86", "tr-7", "umg-40", "usg-90", "vcr-2", "vssm", "z84m"]
+        "weapons": ["18-5ks-k", "ak-205", "ak4d", "b36a4", "brod-3", "cz3a1", "db-12", "drs-iar", "ef88", "elr-40", "grt-bc", "grt-cps", "interdictor", "kord-6p67", "kts100-mk8", "kv9", "l110", "l115", "l85a3", "lmr27", "m1014", "m121-a2", "m123k", "m16a4", "m2010-esr", "m240l", "m250", "m277", "m357-trait", "m39-emr", "m417-a2", "m433", "m44", "m4a1", "m60", "m87a1", "mini-scout", "mk-1-mod-0", "mk-24", "nsw4", "nvo-228e", "pp-19", "psr", "pw5a3", "pw7a2", "qbz-192", "rpk-74m", "rpkm", "rspr", "scw-10", "sg-553r", "sgx", "sl9", "sor-300sc", "sor-556-mk2", "sv-98", "svdm", "svk-86", "tr-7", "umg-40", "usg-90", "vcr-2", "vssm", "z84m"]
       },
       "provenance": "game",
       "origem": {
@@ -8834,7 +8950,7 @@
         }
       },
       "compat": {
-        "weapons": ["18-5ks-k", "ak-205", "ak4d", "b36a4", "brod-3", "cz3a1", "db-12", "drs-iar", "ef88", "grt-bc", "grt-cps", "kord-6p67", "kts100-mk8", "kv9", "l110", "l85a3", "lmr27", "m1014", "m121-a2", "m123k", "m16a4", "m240l", "m250", "m277", "m39-emr", "m417-a2", "m433", "m4a1", "m60", "m87a1", "mk-24", "nsw4", "nvo-228e", "pp-19", "pw5a3", "pw7a2", "qbz-192", "rpk-74m", "rpkm", "rspr", "scw-10", "sg-553r", "sgx", "sl9", "sor-300sc", "sor-556-mk2", "svdm", "svk-86", "tr-7", "umg-40", "vcr-2", "vssm", "z84m"]
+        "weapons": ["18-5ks-k", "ak-205", "ak4d", "b36a4", "brod-3", "cz3a1", "db-12", "drs-iar", "ef88", "grt-bc", "grt-cps", "kord-6p67", "kts100-mk8", "kv9", "l110", "l85a3", "lmr27", "m1014", "m121-a2", "m123k", "m16a4", "m240l", "m250", "m277", "m39-emr", "m417-a2", "m433", "m4a1", "m60", "m87a1", "mk-1-mod-0", "mk-24", "nsw4", "nvo-228e", "pp-19", "pw5a3", "pw7a2", "qbz-192", "rpk-74m", "rpkm", "rspr", "scw-10", "sg-553r", "sgx", "sl9", "sor-300sc", "sor-556-mk2", "svdm", "svk-86", "tr-7", "umg-40", "vcr-2", "vssm", "z84m"]
       },
       "provenance": "game",
       "origem": {
