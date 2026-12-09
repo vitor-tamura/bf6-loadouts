@@ -156,6 +156,25 @@ jobs:
           PATCH_VERSION: ${{ inputs.version }}
         run: npm run catalog:perguntar-acessorios
 
+      # Arma nova do jogo, cadastrada antes da sincronização — o mesmo passo do
+      # workflow "Novidades do arsenal". Sem ele, a arma que chega com o patch
+      # (a Mk 1 Mod 0, na 2.1.3.0) aparece no Analyzer sem par no site, o teste
+      # que exige par para toda arma do Analyzer falha, e o patch inteiro fica
+      # preso até a rodada diária de novidades. Antes das imagens de propósito:
+      # a foto da arma nova entra pelo `imagens` do novidades.json.
+      #
+      # `continue-on-error`: falhou e não havia arma nova, nada a segurar;
+      # falhou e havia, o teste da sincronia segura do mesmo jeito.
+      - name: Procurar armas e acessórios novos
+        continue-on-error: true
+        env:
+          # Nome e descrição em português: Claude Haiku, pago com o crédito
+          # mensal do plano Max, com os gratuitos de reserva.
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: npm run catalog:novidades
+
       # Baixa as imagens que já têm origem cadastrada em
       # src/data/weapon-images.ts. Novos arquivos locais entram no mesmo commit
       # dos dados; falhas na origem não impedem a publicação, pois o site ainda
