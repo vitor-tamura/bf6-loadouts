@@ -1,10 +1,21 @@
 import type { NextConfig } from 'next';
+import { readFileSync } from 'node:fs';
+
+/*
+ * A versão do jogo que o catálogo descreve, lida uma vez aqui e não importada
+ * no navegador: o catálogo tem mais de um mega, e quem precisa só da versão
+ * (o "Meus loadouts" grava com qual versão cada loadout foi salvo) não deve
+ * carregar o arquivo inteiro.
+ */
+const GAME_VERSION: string = JSON.parse(
+  readFileSync(new URL('./public/data/catalog.current.json', import.meta.url), 'utf8'),
+).gameVersion;
 
 const nextConfig: NextConfig = {
   reactStrictMode: true,
   // Congelada no build e embutida no bundle: servidor e navegador precisam ver a
   // mesma data, senão a etiqueta de temporada quebra a hidratação.
-  env: { NEXT_PUBLIC_BUILD_DATE: new Date().toISOString() },
+  env: { NEXT_PUBLIC_BUILD_DATE: new Date().toISOString(), NEXT_PUBLIC_GAME_VERSION: GAME_VERSION },
   /*
    * O `output: 'export'` saiu daqui.
    *

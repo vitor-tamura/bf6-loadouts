@@ -29,6 +29,7 @@ const SECTIONS = [
   { href: '/montar/', name: 'Montar', curto: 'Montar' },
   { href: '/comparar/', name: 'Comparar', curto: 'Comparar' },
   { href: '/meta/', name: 'Meta', curto: 'Meta' },
+  { href: '/meus-loadouts/', name: 'Meus loadouts', curto: 'Salvos' },
 ];
 
 /**
@@ -132,7 +133,13 @@ export function AppHeader({ subtitle, actions }: { subtitle?: string; actions?: 
               ARSENAL <span style={{ color: 'var(--accent)' }}>BF6</span>
             </h1>
             {subtitle && (
-              <p className="truncate text-[11px]" style={{ color: 'var(--text-dim)' }}>
+              // Tela com ações (Salvar e Compartilhar) não tem espaço para o
+              // subtítulo no celular: ele já chegava cortado em "A…", e o vão
+              // dele ainda empurrava a marca para "ARSENAL B…".
+              <p
+                className={`truncate text-[11px] ${actions ? 'hidden sm:block' : ''}`}
+                style={{ color: 'var(--text-dim)' }}
+              >
                 {subtitle}
               </p>
             )}
@@ -163,7 +170,10 @@ export function AppHeader({ subtitle, actions }: { subtitle?: string; actions?: 
            * as duas vivem na mesma camada do CSS e a variante `lg:` perdia.
            */
           className="min-w-0 flex-1 justify-start overflow-x-auto border-0 bg-transparent lg:flex-none lg:justify-end lg:overflow-x-visible"
-          style={{ lineHeight: '2.2rem', scrollbarWidth: 'none' }}
+          // `flex` sem quebra: com `disabledOverflow` o antd deixa o menu em
+          // `block`, e a partir do quinto item ("Salvos") ele quebrava em duas
+          // linhas no celular em vez de rolar de lado.
+          style={{ lineHeight: '2.2rem', scrollbarWidth: 'none', display: 'flex', flexWrap: 'nowrap' }}
         />
 
         <div className="hidden shrink-0 items-center gap-2 lg:flex">

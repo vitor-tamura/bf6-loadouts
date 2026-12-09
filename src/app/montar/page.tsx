@@ -5,6 +5,7 @@ import { Alert, Button, Card, Checkbox, Empty, Modal, Segmented } from 'antd';
 import { Suspense, useMemo, useState } from 'react';
 import { AppHeader } from '@/components/header';
 import { ShareButton } from '@/components/share-button';
+import { SaveLoadoutButton } from '@/components/save-loadout-button';
 import { DamageChart, DropChart } from '@/components/charts';
 import { EquipmentPanel, ClassSelector } from '@/components/class-panel';
 import { SlotsPanel, BudgetBar } from '@/components/slots-panel';
@@ -138,7 +139,12 @@ function BuilderPage() {
     <div className="min-h-dvh">
       <AppHeader
         subtitle={weapon ? weapon.name : 'Montador de loadouts'}
-        actions={<ShareButton loadout={loadout} disabled={!weapon} />}
+        actions={
+          <>
+            <SaveLoadoutButton loadout={loadout} disabled={!weapon} />
+            <ShareButton loadout={loadout} disabled={!weapon} />
+          </>
+        }
       />
 
       <main className="mx-auto max-w-[1600px] px-3 py-3">
