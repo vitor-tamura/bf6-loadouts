@@ -2,8 +2,8 @@
   "_leiaMe": "Gerado por `npm run catalog:sincronizar-analyzer` a partir do BF6-Weapon-Analyzer. Não edite à mão: corrija o cadastro em weapons.ts ou attachments.ts e rode o script de novo. Relatório em data/validation/analyzer-sync-report.json.",
   "fonte": {
     "repo": "raymdl/BF6-Weapon-Analyzer",
-    "commit": "f86e5bed4cb2a7c49d1bf7c1f4d72ee04c1c0404",
-    "data": "2026-12-09T04:00:39Z",
+    "commit": "85d7a138ba68e8a766df340096682f11cfbe6a98",
+    "data": "2026-12-10T00:52:06Z",
     "versaoDeclarada": "2.1.3.0"
   },
   "armas": {
