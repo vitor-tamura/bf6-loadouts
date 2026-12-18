@@ -2714,6 +2714,30 @@
         "remover": ["18-5ks-k", "db-12", "m1014", "m87a1"]
       }
     },
+    "barrel-mk-24-basic": {
+      "compat": {
+        "fonte": "data/attachments.json#WEAPON_ATTS.barrel + data/sources/battlefieldmeta-canos.json",
+        "remover": ["mk-24"]
+      }
+    },
+    "barrel-mk-24-extended": {
+      "compat": {
+        "fonte": "data/attachments.json#WEAPON_ATTS.barrel + data/sources/battlefieldmeta-canos.json",
+        "remover": ["mk-24"]
+      }
+    },
+    "barrel-mk-24-light": {
+      "compat": {
+        "fonte": "data/attachments.json#WEAPON_ATTS.barrel + data/sources/battlefieldmeta-canos.json",
+        "remover": ["mk-24"]
+      }
+    },
+    "barrel-mk-24-short": {
+      "compat": {
+        "fonte": "data/attachments.json#WEAPON_ATTS.barrel + data/sources/battlefieldmeta-canos.json",
+        "remover": ["mk-24"]
+      }
+    },
     "barrel-rspr-basic": {
       "compat": {
         "fonte": "data/attachments.json#WEAPON_ATTS.barrel + data/sources/battlefieldmeta-canos.json",
@@ -4802,6 +4826,37 @@
       }
     },
     {
+      "id": "barrel-14-5-factory-mk-24",
+      "name": "Cano Curto",
+      "originalName": "14.5\" Factory",
+      "slot": "barrel",
+      "cost": 15,
+      "description": "Cano longo: acelera a bala e estica o alcance.",
+      "mods": {
+        "velocity": {
+          "mult": 1.044
+        },
+        "range": {
+          "mult": 1.036
+        },
+        "adsMs": {
+          "mult": 1.024
+        },
+        "mobility": {
+          "add": -2
+        }
+      },
+      "compat": {
+        "weapons": ["mk-24"]
+      },
+      "provenance": "game",
+      "origem": {
+        "fonte": "data/attachments.json#WEAPON_ATTS.barrel + data/sources/battlefieldmeta-canos.json",
+        "item": "short",
+        "clonadaDe": "barrel-14-5-factory"
+      }
+    },
+    {
       "id": "barrel-14-5-standard-ef88",
       "name": "Cano Curto",
       "originalName": "14.5\" Standard",
@@ -4962,6 +5017,55 @@
       }
     },
     {
+      "id": "barrel-16-pencil-mk-24",
+      "name": "Cano Leve",
+      "originalName": "16\" Pencil",
+      "slot": "barrel",
+      "cost": 20,
+      "description": "Cano Leve da arma.",
+      "mods": {},
+      "compat": {
+        "weapons": ["mk-24"]
+      },
+      "provenance": "curated",
+      "origem": {
+        "fonte": "data/attachments.json#WEAPON_ATTS.barrel + data/sources/battlefieldmeta-canos.json",
+        "item": "light",
+        "clonadaDe": "barrel-16-pencil"
+      }
+    },
+    {
+      "id": "barrel-16-rifle-mk-24",
+      "name": "Cano Básico",
+      "originalName": "16\" Rifle",
+      "slot": "barrel",
+      "cost": 10,
+      "description": "Cano longo: acelera a bala e estica o alcance.",
+      "mods": {
+        "velocity": {
+          "mult": 1.077
+        },
+        "range": {
+          "mult": 1.063
+        },
+        "adsMs": {
+          "mult": 1.042
+        },
+        "mobility": {
+          "add": -3
+        }
+      },
+      "compat": {
+        "weapons": ["mk-24"]
+      },
+      "provenance": "game",
+      "origem": {
+        "fonte": "data/attachments.json#WEAPON_ATTS.barrel + data/sources/battlefieldmeta-canos.json",
+        "item": "basic",
+        "clonadaDe": "barrel-16-rifle"
+      }
+    },
+    {
       "id": "barrel-16-standard-ef88",
       "name": "Cano Básico",
       "originalName": "16\" Standard",
@@ -5061,6 +5165,28 @@
         "fonte": "data/attachments.json#WEAPON_ATTS.barrel + data/sources/battlefieldmeta-canos.json",
         "item": "extended",
         "clonadaDe": "barrel-18-extended"
+      }
+    },
+    {
+      "id": "barrel-18-gbr-mk-24",
+      "name": "Cano Estendido",
+      "originalName": "18\" GBR",
+      "slot": "barrel",
+      "cost": 5,
+      "description": "Cano Estendido da arma.",
+      "mods": {
+        "velocity": {
+          "mult": 1.25
+        }
+      },
+      "compat": {
+        "weapons": ["mk-24"]
+      },
+      "provenance": "curated",
+      "origem": {
+        "fonte": "data/attachments.json#WEAPON_ATTS.barrel + data/sources/battlefieldmeta-canos.json",
+        "item": "extended",
+        "clonadaDe": "barrel-18-gbr"
       }
     },
     {

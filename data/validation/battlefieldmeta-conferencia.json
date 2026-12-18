@@ -772,39 +772,6 @@
       "jogo": 10
     },
     {
-      "arma": "mk-24",
-      "slot": "ammunition",
-      "peca": "FRANGIBLE",
-      "tipo": "custo",
-      "site": 20,
-      "battlefieldmeta": 30,
-      "idNoSite": "ammo-frangible-mk-24",
-      "decisao": "jogo",
-      "jogo": 20
-    },
-    {
-      "arma": "mk-24",
-      "slot": "ammunition",
-      "peca": "HOLLOW POINT",
-      "tipo": "custo",
-      "site": 5,
-      "battlefieldmeta": 20,
-      "idNoSite": "ammo-hollow-point-mk-24",
-      "decisao": "jogo",
-      "jogo": 5
-    },
-    {
-      "arma": "mk-24",
-      "slot": "underbarrel",
-      "peca": "MOUNT",
-      "tipo": "custo",
-      "site": 5,
-      "battlefieldmeta": 10,
-      "idNoSite": "underbarrel-underslung-mount",
-      "decisao": "jogo",
-      "jogo": 5
-    },
-    {
       "arma": "nvo-228e",
       "slot": "ammunition",
       "peca": "FRANGIBLE",
@@ -2027,53 +1994,8 @@
     },
     {
       "arma": "mk-24",
-      "slot": "ammunition",
-      "peca": "MATCH GRADE",
-      "tipo": "faltaNoSite",
-      "battlefieldmeta": 10,
-      "decisao": "jogo",
-      "jogo": null
-    },
-    {
-      "arma": "mk-24",
-      "slot": "ammunition",
-      "peca": "SYNTHETIC TIP",
-      "tipo": "faltaNoSite",
-      "battlefieldmeta": 30,
-      "decisao": "jogo",
-      "jogo": null
-    },
-    {
-      "arma": "mk-24",
-      "slot": "ergonomics",
-      "peca": "DLC BOLT",
-      "tipo": "faltaNoSite",
-      "battlefieldmeta": 30,
-      "decisao": "jogo",
-      "jogo": null
-    },
-    {
-      "arma": "mk-24",
-      "slot": "left-accessory",
-      "peca": "LASER/LIGHT COMBO GREEN",
-      "tipo": "faltaNoSite",
-      "battlefieldmeta": 20,
-      "decisao": "jogo",
-      "jogo": null
-    },
-    {
-      "arma": "mk-24",
-      "slot": "left-accessory",
-      "peca": "LASER/LIGHT COMBO RED",
-      "tipo": "faltaNoSite",
-      "battlefieldmeta": 20,
-      "decisao": "jogo",
-      "jogo": null
-    },
-    {
-      "arma": "mk-24",
-      "slot": "left-accessory",
-      "peca": "RANGE FINDER",
+      "slot": "barrel",
+      "peca": "14.5\" FACTORY",
       "tipo": "faltaNoSite",
       "battlefieldmeta": 15,
       "decisao": "jogo",
@@ -2081,10 +2003,28 @@
     },
     {
       "arma": "mk-24",
-      "slot": "muzzle",
-      "peca": "TRIPLE-PORT BRAKE",
+      "slot": "barrel",
+      "peca": "16\" PENCIL",
+      "tipo": "faltaNoSite",
+      "battlefieldmeta": 20,
+      "decisao": "jogo",
+      "jogo": null
+    },
+    {
+      "arma": "mk-24",
+      "slot": "barrel",
+      "peca": "16\" RIFLE",
       "tipo": "faltaNoSite",
       "battlefieldmeta": 10,
+      "decisao": "jogo",
+      "jogo": null
+    },
+    {
+      "arma": "mk-24",
+      "slot": "barrel",
+      "peca": "18\" GBR",
+      "tipo": "faltaNoSite",
+      "battlefieldmeta": 5,
       "decisao": "jogo",
       "jogo": null
     },
@@ -2130,132 +2070,6 @@
       "peca": "PIGGYBACK REFLEX",
       "tipo": "faltaNoSite",
       "battlefieldmeta": 10,
-      "decisao": "jogo",
-      "jogo": null
-    },
-    {
-      "arma": "mk-24",
-      "slot": "right-accessory",
-      "peca": "LASER/LIGHT COMBO GREEN",
-      "tipo": "faltaNoSite",
-      "battlefieldmeta": 20,
-      "decisao": "jogo",
-      "jogo": null
-    },
-    {
-      "arma": "mk-24",
-      "slot": "right-accessory",
-      "peca": "LASER/LIGHT COMBO RED",
-      "tipo": "faltaNoSite",
-      "battlefieldmeta": 20,
-      "decisao": "jogo",
-      "jogo": null
-    },
-    {
-      "arma": "mk-24",
-      "slot": "right-accessory",
-      "peca": "RANGE FINDER",
-      "tipo": "faltaNoSite",
-      "battlefieldmeta": 15,
-      "decisao": "jogo",
-      "jogo": null
-    },
-    {
-      "arma": "mk-24",
-      "slot": "scope",
-      "peca": "1P88 VARIABLE",
-      "tipo": "faltaNoSite",
-      "battlefieldmeta": 25,
-      "decisao": "jogo",
-      "jogo": null
-    },
-    {
-      "arma": "mk-24",
-      "slot": "scope",
-      "peca": "LERT 8.00X",
-      "tipo": "faltaNoSite",
-      "battlefieldmeta": 10,
-      "decisao": "jogo",
-      "jogo": null
-    },
-    {
-      "arma": "mk-24",
-      "slot": "scope",
-      "peca": "MARS-F LPVO",
-      "tipo": "faltaNoSite",
-      "battlefieldmeta": 25,
-      "decisao": "jogo",
-      "jogo": null
-    },
-    {
-      "arma": "mk-24",
-      "slot": "scope",
-      "peca": "NFX 8.00X",
-      "tipo": "faltaNoSite",
-      "battlefieldmeta": 10,
-      "decisao": "jogo",
-      "jogo": null
-    },
-    {
-      "arma": "mk-24",
-      "slot": "scope",
-      "peca": "SM RIFLE VARIABLE",
-      "tipo": "faltaNoSite",
-      "battlefieldmeta": 25,
-      "decisao": "jogo",
-      "jogo": null
-    },
-    {
-      "arma": "mk-24",
-      "slot": "scope",
-      "peca": "SSDS 6.00X",
-      "tipo": "faltaNoSite",
-      "battlefieldmeta": 10,
-      "decisao": "jogo",
-      "jogo": null
-    },
-    {
-      "arma": "mk-24",
-      "slot": "scope",
-      "peca": "S-VPS 6.00X",
-      "tipo": "faltaNoSite",
-      "battlefieldmeta": 10,
-      "decisao": "jogo",
-      "jogo": null
-    },
-    {
-      "arma": "mk-24",
-      "slot": "scope",
-      "peca": "TS-HD 6.00X",
-      "tipo": "faltaNoSite",
-      "battlefieldmeta": 25,
-      "decisao": "jogo",
-      "jogo": null
-    },
-    {
-      "arma": "mk-24",
-      "slot": "top-accessory",
-      "peca": "LASER/LIGHT COMBO GREEN",
-      "tipo": "faltaNoSite",
-      "battlefieldmeta": 20,
-      "decisao": "jogo",
-      "jogo": null
-    },
-    {
-      "arma": "mk-24",
-      "slot": "top-accessory",
-      "peca": "LASER/LIGHT COMBO RED",
-      "tipo": "faltaNoSite",
-      "battlefieldmeta": 20,
-      "decisao": "jogo",
-      "jogo": null
-    },
-    {
-      "arma": "mk-24",
-      "slot": "top-accessory",
-      "peca": "RANGE FINDER",
-      "tipo": "faltaNoSite",
-      "battlefieldmeta": 15,
       "decisao": "jogo",
       "jogo": null
     },

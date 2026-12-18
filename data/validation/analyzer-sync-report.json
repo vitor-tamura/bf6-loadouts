@@ -16,12 +16,12 @@
     "camposDeArmaCorrigidos": 279,
     "custosCorrigidos": 17,
     "compatAdicionadas": 885,
-    "compatRemovidas": 299,
-    "variantesNovas": 231,
+    "compatRemovidas": 303,
+    "variantesNovas": 235,
     "pecasDoAnalyzerSemPar": 3,
     "pecasCriadas": 10,
     "pecasDoSiteSemPar": 4,
-    "pecasSemArma": 36,
+    "pecasSemArma": 40,
     "carregadoresAmbiguos": 1,
     "canosParaRevisar": 1
   },
@@ -7150,6 +7150,22 @@
           "arma": "ef88"
         },
         {
+          "peca": "barrel-mk-24-basic",
+          "arma": "mk-24"
+        },
+        {
+          "peca": "barrel-mk-24-short",
+          "arma": "mk-24"
+        },
+        {
+          "peca": "barrel-mk-24-extended",
+          "arma": "mk-24"
+        },
+        {
+          "peca": "barrel-mk-24-light",
+          "arma": "mk-24"
+        },
+        {
           "peca": "barrel-rspr-basic",
           "arma": "rspr"
         },
@@ -8731,6 +8747,34 @@
       "item": "heavy_ext"
     },
     {
+      "id": "barrel-14-5-factory-mk-24",
+      "de": "barrel-14-5-factory",
+      "arma": "mk-24",
+      "custo": 15,
+      "item": "short"
+    },
+    {
+      "id": "barrel-16-pencil-mk-24",
+      "de": "barrel-16-pencil",
+      "arma": "mk-24",
+      "custo": 20,
+      "item": "light"
+    },
+    {
+      "id": "barrel-16-rifle-mk-24",
+      "de": "barrel-16-rifle",
+      "arma": "mk-24",
+      "custo": 10,
+      "item": "basic"
+    },
+    {
+      "id": "barrel-18-gbr-mk-24",
+      "de": "barrel-18-gbr",
+      "arma": "mk-24",
+      "custo": 5,
+      "item": "extended"
+    },
+    {
       "id": "barrel-11-rifle-rspr",
       "de": "barrel-11-rifle",
       "arma": "rspr",
@@ -9076,6 +9120,26 @@
       "id": "barrel-305mm-custom-h",
       "slot": "barrel",
       "originalName": "305mm Custom-H"
+    },
+    {
+      "id": "barrel-mk-24-basic",
+      "slot": "barrel",
+      "originalName": "Basic"
+    },
+    {
+      "id": "barrel-mk-24-short",
+      "slot": "barrel",
+      "originalName": "Short"
+    },
+    {
+      "id": "barrel-mk-24-extended",
+      "slot": "barrel",
+      "originalName": "Extended"
+    },
+    {
+      "id": "barrel-mk-24-light",
+      "slot": "barrel",
+      "originalName": "Light"
     },
     {
       "id": "barrel-rspr-basic",
@@ -10111,6 +10175,62 @@
         "papel": "Cano Crio",
         "acao": "removido",
         "peca": "barrel-cryogenic"
+      },
+      {
+        "arma": "mk-24",
+        "cano": "14.5\" Factory",
+        "papel": "Cano Curto",
+        "acao": "criado",
+        "peca": "barrel-14-5-factory-mk-24"
+      },
+      {
+        "arma": "mk-24",
+        "cano": "16\" Pencil",
+        "papel": "Cano Leve",
+        "acao": "criado",
+        "peca": "barrel-16-pencil-mk-24"
+      },
+      {
+        "arma": "mk-24",
+        "cano": "16\" Rifle",
+        "papel": "Cano Básico",
+        "acao": "criado",
+        "peca": "barrel-16-rifle-mk-24"
+      },
+      {
+        "arma": "mk-24",
+        "cano": "18\" GBR",
+        "papel": "Cano Estendido",
+        "acao": "criado",
+        "peca": "barrel-18-gbr-mk-24"
+      },
+      {
+        "arma": "mk-24",
+        "cano": "Basic",
+        "papel": "Cano Básico",
+        "acao": "removido",
+        "peca": "barrel-mk-24-basic"
+      },
+      {
+        "arma": "mk-24",
+        "cano": "Short",
+        "papel": "Cano Curto",
+        "acao": "removido",
+        "peca": "barrel-mk-24-short"
+      },
+      {
+        "arma": "mk-24",
+        "cano": "Extended",
+        "papel": "Cano Estendido",
+        "acao": "removido",
+        "peca": "barrel-mk-24-extended"
+      },
+      {
+        "arma": "mk-24",
+        "cano": "Light",
+        "papel": "Cano Leve",
+        "acao": "removido",
+        "peca": "barrel-mk-24-light"
       },
       {
         "arma": "rspr",
