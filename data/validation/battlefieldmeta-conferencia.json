@@ -1377,33 +1377,6 @@
     },
     {
       "arma": "elr-40",
-      "slot": "barrel",
-      "peca": "29\" FACTORY",
-      "tipo": "faltaNoSite",
-      "battlefieldmeta": 20,
-      "decisao": "jogo",
-      "jogo": null
-    },
-    {
-      "arma": "elr-40",
-      "slot": "barrel",
-      "peca": "29\" FULL",
-      "tipo": "faltaNoSite",
-      "battlefieldmeta": 10,
-      "decisao": "jogo",
-      "jogo": null
-    },
-    {
-      "arma": "elr-40",
-      "slot": "barrel",
-      "peca": "32\" CUSTOM",
-      "tipo": "faltaNoSite",
-      "battlefieldmeta": 5,
-      "decisao": "jogo",
-      "jogo": null
-    },
-    {
-      "arma": "elr-40",
       "slot": "optic-accessory",
       "peca": "ADJUSTABLE MAGNIFICATION 2.00X",
       "tipo": "faltaNoSite",
