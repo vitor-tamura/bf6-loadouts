@@ -1,6 +1,6 @@
 {
   "_leiaMe": "Escrito por `npm run catalog:sincronizar-analyzer`: o nome físico de cada cano, arma por arma, e o papel dele, de app.battlefieldmeta.gg/api/weapons/<id>/unlocked-attachments. Leitura que falha mantém a anterior.",
-  "lidoEm": "2026-12-20",
+  "lidoEm": "2026-12-21",
   "armas": {
     "18-5ks-k": [
       {
@@ -182,6 +182,20 @@
       {
         "nome": "24\" Hbar",
         "papel": "heavy_ext"
+      }
+    ],
+    "elr-40": [
+      {
+        "nome": "29\" Factory",
+        "papel": "light"
+      },
+      {
+        "nome": "29\" Full",
+        "papel": "basic"
+      },
+      {
+        "nome": "32\" Custom",
+        "papel": "extended"
       }
     ],
     "es-57": [

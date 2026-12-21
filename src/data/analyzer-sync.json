@@ -2708,6 +2708,24 @@
         "remover": ["ef88"]
       }
     },
+    "barrel-elr-40-basic": {
+      "compat": {
+        "fonte": "data/attachments.json#WEAPON_ATTS.barrel + data/sources/battlefieldmeta-canos.json",
+        "remover": ["elr-40"]
+      }
+    },
+    "barrel-elr-40-extended": {
+      "compat": {
+        "fonte": "data/attachments.json#WEAPON_ATTS.barrel + data/sources/battlefieldmeta-canos.json",
+        "remover": ["elr-40"]
+      }
+    },
+    "barrel-elr-40-light": {
+      "compat": {
+        "fonte": "data/attachments.json#WEAPON_ATTS.barrel + data/sources/battlefieldmeta-canos.json",
+        "remover": ["elr-40"]
+      }
+    },
     "barrel-extended-barrel": {
       "compat": {
         "fonte": "data/attachments.json#WEAPON_ATTS.barrel + data/sources/battlefieldmeta-canos.json",
@@ -5501,6 +5519,24 @@
       }
     },
     {
+      "id": "barrel-29-factory-elr-40",
+      "name": "Cano Leve",
+      "originalName": "29\" Factory",
+      "slot": "barrel",
+      "cost": 20,
+      "description": "Cano Leve da arma.",
+      "mods": {},
+      "compat": {
+        "weapons": ["elr-40"]
+      },
+      "provenance": "curated",
+      "origem": {
+        "fonte": "data/attachments.json#WEAPON_ATTS.barrel + data/sources/battlefieldmeta-canos.json",
+        "item": "light",
+        "clonadaDe": "barrel-29-factory"
+      }
+    },
+    {
       "id": "barrel-29-factory-interdictor",
       "name": "Cano Leve",
       "originalName": "29\" Factory",
@@ -5516,6 +5552,24 @@
         "fonte": "data/attachments.json#WEAPON_ATTS.barrel + data/sources/battlefieldmeta-canos.json",
         "item": "light",
         "clonadaDe": "barrel-29-factory"
+      }
+    },
+    {
+      "id": "barrel-29-full-elr-40",
+      "name": "Cano Básico",
+      "originalName": "29\" Full",
+      "slot": "barrel",
+      "cost": 10,
+      "description": "Cano de fábrica da arma.",
+      "mods": {},
+      "compat": {
+        "weapons": ["elr-40"]
+      },
+      "provenance": "curated",
+      "origem": {
+        "fonte": "data/attachments.json#WEAPON_ATTS.barrel + data/sources/battlefieldmeta-canos.json",
+        "item": "basic",
+        "clonadaDe": "barrel-29-full"
       }
     },
     {
@@ -5583,6 +5637,37 @@
         "fonte": "data/attachments.json#WEAPON_ATTS.barrel + data/sources/battlefieldmeta-canos.json",
         "item": "heavy",
         "clonadaDe": "barrel-314mm-prototype"
+      }
+    },
+    {
+      "id": "barrel-32-custom-elr-40",
+      "name": "Cano Estendido",
+      "originalName": "32\" Custom",
+      "slot": "barrel",
+      "cost": 5,
+      "description": "Cano longo: acelera a bala e estica o alcance.",
+      "mods": {
+        "velocity": {
+          "mult": 1.429
+        },
+        "range": {
+          "mult": 1.351
+        },
+        "adsMs": {
+          "mult": 1.234
+        },
+        "mobility": {
+          "add": -18
+        }
+      },
+      "compat": {
+        "weapons": ["elr-40"]
+      },
+      "provenance": "game",
+      "origem": {
+        "fonte": "data/attachments.json#WEAPON_ATTS.barrel + data/sources/battlefieldmeta-canos.json",
+        "item": "extended",
+        "clonadaDe": "barrel-32-custom"
       }
     },
     {

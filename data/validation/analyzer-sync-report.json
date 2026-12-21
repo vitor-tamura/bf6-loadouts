@@ -16,12 +16,12 @@
     "camposDeArmaCorrigidos": 279,
     "custosCorrigidos": 17,
     "compatAdicionadas": 885,
-    "compatRemovidas": 303,
-    "variantesNovas": 235,
+    "compatRemovidas": 306,
+    "variantesNovas": 238,
     "pecasDoAnalyzerSemPar": 3,
     "pecasCriadas": 10,
     "pecasDoSiteSemPar": 4,
-    "pecasSemArma": 40,
+    "pecasSemArma": 43,
     "carregadoresAmbiguos": 1,
     "canosParaRevisar": 1
   },
@@ -7166,6 +7166,18 @@
           "arma": "mk-24"
         },
         {
+          "peca": "barrel-elr-40-basic",
+          "arma": "elr-40"
+        },
+        {
+          "peca": "barrel-elr-40-extended",
+          "arma": "elr-40"
+        },
+        {
+          "peca": "barrel-elr-40-light",
+          "arma": "elr-40"
+        },
+        {
           "peca": "barrel-rspr-basic",
           "arma": "rspr"
         },
@@ -8775,6 +8787,27 @@
       "item": "extended"
     },
     {
+      "id": "barrel-29-factory-elr-40",
+      "de": "barrel-29-factory",
+      "arma": "elr-40",
+      "custo": 20,
+      "item": "light"
+    },
+    {
+      "id": "barrel-29-full-elr-40",
+      "de": "barrel-29-full",
+      "arma": "elr-40",
+      "custo": 10,
+      "item": "basic"
+    },
+    {
+      "id": "barrel-32-custom-elr-40",
+      "de": "barrel-32-custom",
+      "arma": "elr-40",
+      "custo": 5,
+      "item": "extended"
+    },
+    {
       "id": "barrel-11-rifle-rspr",
       "de": "barrel-11-rifle",
       "arma": "rspr",
@@ -9153,6 +9186,21 @@
     },
     {
       "id": "barrel-rspr-light",
+      "slot": "barrel",
+      "originalName": "Light"
+    },
+    {
+      "id": "barrel-elr-40-basic",
+      "slot": "barrel",
+      "originalName": "Basic"
+    },
+    {
+      "id": "barrel-elr-40-extended",
+      "slot": "barrel",
+      "originalName": "Extended"
+    },
+    {
+      "id": "barrel-elr-40-light",
       "slot": "barrel",
       "originalName": "Light"
     },
@@ -10231,6 +10279,48 @@
         "papel": "Cano Leve",
         "acao": "removido",
         "peca": "barrel-mk-24-light"
+      },
+      {
+        "arma": "elr-40",
+        "cano": "29\" Factory",
+        "papel": "Cano Leve",
+        "acao": "criado",
+        "peca": "barrel-29-factory-elr-40"
+      },
+      {
+        "arma": "elr-40",
+        "cano": "29\" Full",
+        "papel": "Cano Básico",
+        "acao": "criado",
+        "peca": "barrel-29-full-elr-40"
+      },
+      {
+        "arma": "elr-40",
+        "cano": "32\" Custom",
+        "papel": "Cano Estendido",
+        "acao": "criado",
+        "peca": "barrel-32-custom-elr-40"
+      },
+      {
+        "arma": "elr-40",
+        "cano": "Basic",
+        "papel": "Cano Básico",
+        "acao": "removido",
+        "peca": "barrel-elr-40-basic"
+      },
+      {
+        "arma": "elr-40",
+        "cano": "Extended",
+        "papel": "Cano Estendido",
+        "acao": "removido",
+        "peca": "barrel-elr-40-extended"
+      },
+      {
+        "arma": "elr-40",
+        "cano": "Light",
+        "papel": "Cano Leve",
+        "acao": "removido",
+        "peca": "barrel-elr-40-light"
       },
       {
         "arma": "rspr",
