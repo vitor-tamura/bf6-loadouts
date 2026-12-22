@@ -1,14 +1,14 @@
 {
   "fonte": {
     "repo": "raymdl/BF6-Weapon-Analyzer",
-    "commit": "d667e18d28b7a209af203ecd80166da114cdf785",
-    "data": "2026-12-19T22:51:43Z",
+    "commit": "f4c7b38a0e9237d5292c909289dc6ea4ba820a62",
+    "data": "2026-12-22T05:43:51Z",
     "versaoDeclarada": "2.1.3.0"
   },
   "ultimaLeitura": {
     "repo": "raymdl/BF6-Weapon-Analyzer",
-    "commit": "d667e18d28b7a209af203ecd80166da114cdf785",
-    "data": "2026-12-19T22:51:43Z",
+    "commit": "f4c7b38a0e9237d5292c909289dc6ea4ba820a62",
+    "data": "2026-12-22T05:43:51Z",
     "versaoDeclarada": "2.1.3.0"
   },
   "resumo": {
@@ -16,12 +16,12 @@
     "camposDeArmaCorrigidos": 279,
     "custosCorrigidos": 17,
     "compatAdicionadas": 885,
-    "compatRemovidas": 306,
-    "variantesNovas": 238,
+    "compatRemovidas": 312,
+    "variantesNovas": 244,
     "pecasDoAnalyzerSemPar": 3,
     "pecasCriadas": 10,
     "pecasDoSiteSemPar": 4,
-    "pecasSemArma": 43,
+    "pecasSemArma": 49,
     "carregadoresAmbiguos": 1,
     "canosParaRevisar": 1
   },
@@ -6829,6 +6829,10 @@
           "arma": "rpk-74m"
         },
         {
+          "peca": "magazine-7-shell-dual-tubes",
+          "arma": "db-12"
+        },
+        {
           "peca": "magazine-7-shell-tube",
           "arma": "m1014"
         },
@@ -7178,6 +7182,18 @@
           "arma": "elr-40"
         },
         {
+          "peca": "barrel-z84m-heavy",
+          "arma": "z84m"
+        },
+        {
+          "peca": "barrel-z84m-short",
+          "arma": "z84m"
+        },
+        {
+          "peca": "barrel-z84m-light",
+          "arma": "z84m"
+        },
+        {
           "peca": "barrel-rspr-basic",
           "arma": "rspr"
         },
@@ -7192,6 +7208,14 @@
         {
           "peca": "barrel-12-assaulter",
           "arma": "nsw4"
+        },
+        {
+          "peca": "barrel-457mm-urban",
+          "arma": "mk-1-mod-0"
+        },
+        {
+          "peca": "barrel-560mm-cut",
+          "arma": "mk-1-mod-0"
         }
       ]
     }
@@ -7856,11 +7880,11 @@
       "item": "100_fast"
     },
     {
-      "id": "magazine-60rnd-fast-mag-kts100-mk8",
-      "de": "magazine-60rnd-fast-mag",
+      "id": "magazine-60rnd-agil-kts100-mk8",
+      "de": "magazine-60rnd-agil",
       "arma": "kts100-mk8",
       "custo": 10,
-      "item": "60_fast"
+      "item": "60_agil"
     },
     {
       "id": "magazine-75rnd-fast-mag-m240l",
@@ -7868,6 +7892,13 @@
       "arma": "m240l",
       "custo": 40,
       "item": "75_fast"
+    },
+    {
+      "id": "magazine-14rnd-magazine-db-12",
+      "de": "magazine-14rnd-magazine",
+      "arma": "db-12",
+      "custo": 5,
+      "item": "14_rnd"
     },
     {
       "id": "magazine-100rnd-belt-pouch-m250",
@@ -8808,6 +8839,27 @@
       "item": "extended"
     },
     {
+      "id": "barrel-580mm-sp-z84m",
+      "de": "barrel-580mm-sp",
+      "arma": "z84m",
+      "custo": 15,
+      "item": "short"
+    },
+    {
+      "id": "barrel-603mm-factory-z84m",
+      "de": "barrel-603mm-factory",
+      "arma": "z84m",
+      "custo": 10,
+      "item": "heavy"
+    },
+    {
+      "id": "barrel-605mm-bgr-z84m",
+      "de": "barrel-605mm-bgr",
+      "arma": "z84m",
+      "custo": 20,
+      "item": "light"
+    },
+    {
       "id": "barrel-11-rifle-rspr",
       "de": "barrel-11-rifle",
       "arma": "rspr",
@@ -8850,15 +8902,29 @@
       "item": "light"
     },
     {
-      "id": "barrel-mk-1-mod-0-light",
-      "de": "barrel-mk-1-mod-0-light",
+      "id": "barrel-16-factory-mk-1-mod-0",
+      "de": "barrel-16-factory",
+      "arma": "mk-1-mod-0",
+      "custo": 10,
+      "item": "basic"
+    },
+    {
+      "id": "barrel-16-factory-fluted-mk-1-mod-0",
+      "de": "barrel-16-factory-fluted",
       "arma": "mk-1-mod-0",
       "custo": 20,
       "item": "light"
     },
     {
-      "id": "barrel-mk-1-mod-0-ext-light",
-      "de": "barrel-mk-1-mod-0-ext-light",
+      "id": "barrel-20-factory-mk-1-mod-0",
+      "de": "barrel-20-factory",
+      "arma": "mk-1-mod-0",
+      "custo": 5,
+      "item": "extended"
+    },
+    {
+      "id": "barrel-20-factory-fluted-mk-1-mod-0",
+      "de": "barrel-20-factory-fluted",
       "arma": "mk-1-mod-0",
       "custo": 25,
       "item": "ext_light"
@@ -9090,6 +9156,11 @@
       "originalName": "430mm Factory"
     },
     {
+      "id": "barrel-457mm-urban",
+      "slot": "barrel",
+      "originalName": "457mm Urban"
+    },
+    {
       "id": "barrel-465mm-lb",
       "slot": "barrel",
       "originalName": "465mm LB"
@@ -9113,6 +9184,11 @@
       "id": "barrel-556mm-para",
       "slot": "barrel",
       "originalName": "556mm Para"
+    },
+    {
+      "id": "barrel-560mm-cut",
+      "slot": "barrel",
+      "originalName": "560mm Cut"
     },
     {
       "id": "barrel-560mm-factory",
@@ -9148,6 +9224,11 @@
       "id": "barrel-extended-barrel",
       "slot": "barrel",
       "originalName": "Extended Barrel"
+    },
+    {
+      "id": "magazine-7-shell-dual-tubes",
+      "slot": "magazine",
+      "originalName": "7 Shell Dual Tubes"
     },
     {
       "id": "barrel-305mm-custom-h",
@@ -9186,6 +9267,21 @@
     },
     {
       "id": "barrel-rspr-light",
+      "slot": "barrel",
+      "originalName": "Light"
+    },
+    {
+      "id": "barrel-z84m-heavy",
+      "slot": "barrel",
+      "originalName": "Heavy"
+    },
+    {
+      "id": "barrel-z84m-short",
+      "slot": "barrel",
+      "originalName": "Short"
+    },
+    {
+      "id": "barrel-z84m-light",
       "slot": "barrel",
       "originalName": "Light"
     },
@@ -9308,14 +9404,19 @@
         "carregador": "100_fast (100 Fast)"
       },
       {
-        "id": "magazine-60rnd-fast-mag-kts100-mk8",
+        "id": "magazine-60rnd-agil-kts100-mk8",
         "arma": "kts100-mk8",
-        "carregador": "60_fast (60 Agil)"
+        "carregador": "60_agil (60 Agil)"
       },
       {
         "id": "magazine-75rnd-fast-mag-m240l",
         "arma": "m240l",
         "carregador": "75_fast (75 Fast)"
+      },
+      {
+        "id": "magazine-14rnd-magazine-db-12",
+        "arma": "db-12",
+        "carregador": "14_rnd (14 Rnd)"
       }
     ]
   },
@@ -9372,16 +9473,6 @@
         "id": "barrel-nsw4-light",
         "arma": "nsw4",
         "papel": "light"
-      },
-      {
-        "id": "barrel-mk-1-mod-0-light",
-        "arma": "mk-1-mod-0",
-        "papel": "light"
-      },
-      {
-        "id": "barrel-mk-1-mod-0-ext-light",
-        "arma": "mk-1-mod-0",
-        "papel": "ext_light"
       }
     ],
     "revisar": [
@@ -10323,6 +10414,48 @@
         "peca": "barrel-elr-40-light"
       },
       {
+        "arma": "z84m",
+        "cano": "580mm SP",
+        "papel": "Cano Curto",
+        "acao": "criado",
+        "peca": "barrel-580mm-sp-z84m"
+      },
+      {
+        "arma": "z84m",
+        "cano": "603mm Factory",
+        "papel": "Cano Básico",
+        "acao": "criado",
+        "peca": "barrel-603mm-factory-z84m"
+      },
+      {
+        "arma": "z84m",
+        "cano": "605mm BGR",
+        "papel": "Cano Leve",
+        "acao": "criado",
+        "peca": "barrel-605mm-bgr-z84m"
+      },
+      {
+        "arma": "z84m",
+        "cano": "Heavy",
+        "papel": "Cano Básico",
+        "acao": "removido",
+        "peca": "barrel-z84m-heavy"
+      },
+      {
+        "arma": "z84m",
+        "cano": "Short",
+        "papel": "Cano Curto",
+        "acao": "removido",
+        "peca": "barrel-z84m-short"
+      },
+      {
+        "arma": "z84m",
+        "cano": "Light",
+        "papel": "Cano Leve",
+        "acao": "removido",
+        "peca": "barrel-z84m-light"
+      },
+      {
         "arma": "rspr",
         "cano": "11\" Rifle",
         "papel": "Cano Estendido",
@@ -10363,6 +10496,48 @@
         "papel": "Cano Leve",
         "acao": "removido",
         "peca": "barrel-rspr-light"
+      },
+      {
+        "arma": "mk-1-mod-0",
+        "cano": "16\" Factory",
+        "papel": "Cano Básico",
+        "acao": "criado",
+        "peca": "barrel-16-factory-mk-1-mod-0"
+      },
+      {
+        "arma": "mk-1-mod-0",
+        "cano": "16\" Factory Fluted",
+        "papel": "Cano Leve",
+        "acao": "criado",
+        "peca": "barrel-16-factory-fluted-mk-1-mod-0"
+      },
+      {
+        "arma": "mk-1-mod-0",
+        "cano": "20\" Factory",
+        "papel": "Cano Estendido",
+        "acao": "criado",
+        "peca": "barrel-20-factory-mk-1-mod-0"
+      },
+      {
+        "arma": "mk-1-mod-0",
+        "cano": "20\" Factory Fluted",
+        "papel": "Cano Estendido Leve",
+        "acao": "criado",
+        "peca": "barrel-20-factory-fluted-mk-1-mod-0"
+      },
+      {
+        "arma": "mk-1-mod-0",
+        "cano": "457mm Urban",
+        "papel": "Cano Básico",
+        "acao": "removido",
+        "peca": "barrel-457mm-urban"
+      },
+      {
+        "arma": "mk-1-mod-0",
+        "cano": "560mm Cut",
+        "papel": "Cano Estendido",
+        "acao": "removido",
+        "peca": "barrel-560mm-cut"
       }
     ]
   }

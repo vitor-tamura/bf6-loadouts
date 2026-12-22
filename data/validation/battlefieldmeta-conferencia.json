@@ -695,6 +695,39 @@
       "jogo": 10
     },
     {
+      "arma": "mk-1-mod-0",
+      "slot": "ammunition",
+      "peca": "FRANGIBLE",
+      "tipo": "custo",
+      "site": 15,
+      "battlefieldmeta": 30,
+      "idNoSite": "ammo-frangible",
+      "decisao": "jogo",
+      "jogo": 15
+    },
+    {
+      "arma": "nsw4",
+      "slot": "ammunition",
+      "peca": "FRANGIBLE",
+      "tipo": "custo",
+      "site": 15,
+      "battlefieldmeta": 30,
+      "idNoSite": "ammo-frangible",
+      "decisao": "jogo",
+      "jogo": 15
+    },
+    {
+      "arma": "nsw4",
+      "slot": "underbarrel",
+      "peca": "MOUNT",
+      "tipo": "custo",
+      "site": 5,
+      "battlefieldmeta": 10,
+      "idNoSite": "underbarrel-underslung-mount",
+      "decisao": "jogo",
+      "jogo": 5
+    },
+    {
       "arma": "nvo-228e",
       "slot": "ammunition",
       "peca": "FRANGIBLE",
@@ -1111,17 +1144,6 @@
       "idNoSite": "muzzle-single-port-brake-vz-61",
       "decisao": "jogo",
       "jogo": 10
-    },
-    {
-      "arma": "z84m",
-      "slot": "ammunition",
-      "peca": "FRANGIBLE",
-      "tipo": "custo",
-      "site": 15,
-      "battlefieldmeta": 30,
-      "idNoSite": "ammo-frangible",
-      "decisao": "jogo",
-      "jogo": 15
     },
     {
       "arma": "18-5ks-k",
@@ -1556,34 +1578,88 @@
       "jogo": null
     },
     {
-      "arma": "mk-24",
-      "slot": "optic-accessory",
-      "peca": "ADJUSTABLE MAGNIFICATION 2.00X",
+      "arma": "mk-1-mod-0",
+      "slot": "ammunition",
+      "peca": "HOLLOW POINT",
+      "tipo": "faltaNoSite",
+      "battlefieldmeta": 20,
+      "decisao": "jogo",
+      "jogo": null
+    },
+    {
+      "arma": "mk-1-mod-0",
+      "slot": "ammunition",
+      "peca": "MATCH GRADE",
       "tipo": "faltaNoSite",
       "battlefieldmeta": 10,
       "decisao": "jogo",
       "jogo": null
     },
     {
-      "arma": "mk-24",
-      "slot": "optic-accessory",
-      "peca": "ADJUSTABLE MAGNIFICATION 3.00X",
+      "arma": "mk-1-mod-0",
+      "slot": "ammunition",
+      "peca": "SYNTHETIC TIP",
+      "tipo": "faltaNoSite",
+      "battlefieldmeta": 30,
+      "decisao": "jogo",
+      "jogo": null
+    },
+    {
+      "arma": "mk-1-mod-0",
+      "slot": "barrel",
+      "peca": "16\" FACTORY",
       "tipo": "faltaNoSite",
       "battlefieldmeta": 10,
       "decisao": "jogo",
       "jogo": null
     },
     {
-      "arma": "mk-24",
-      "slot": "optic-accessory",
-      "peca": "ADJUSTABLE MAGNIFICATION 4.00X",
+      "arma": "mk-1-mod-0",
+      "slot": "barrel",
+      "peca": "16\" FACTORY FLUTED",
       "tipo": "faltaNoSite",
-      "battlefieldmeta": 10,
+      "battlefieldmeta": 20,
       "decisao": "jogo",
       "jogo": null
     },
     {
-      "arma": "mk-24",
+      "arma": "mk-1-mod-0",
+      "slot": "barrel",
+      "peca": "20\" FACTORY",
+      "tipo": "faltaNoSite",
+      "battlefieldmeta": 5,
+      "decisao": "jogo",
+      "jogo": null
+    },
+    {
+      "arma": "mk-1-mod-0",
+      "slot": "barrel",
+      "peca": "20\" FACTORY FLUTED",
+      "tipo": "faltaNoSite",
+      "battlefieldmeta": 25,
+      "decisao": "jogo",
+      "jogo": null
+    },
+    {
+      "arma": "mk-1-mod-0",
+      "slot": "ergonomics",
+      "peca": "DLC BOLT",
+      "tipo": "faltaNoSite",
+      "battlefieldmeta": 30,
+      "decisao": "jogo",
+      "jogo": null
+    },
+    {
+      "arma": "mk-1-mod-0",
+      "slot": "ergonomics",
+      "peca": "MATCH TRIGGER",
+      "tipo": "faltaNoSite",
+      "battlefieldmeta": 15,
+      "decisao": "jogo",
+      "jogo": null
+    },
+    {
+      "arma": "mk-1-mod-0",
       "slot": "optic-accessory",
       "peca": "ANTI-GLARE COATING",
       "tipo": "faltaNoSite",
@@ -1592,9 +1668,297 @@
       "jogo": null
     },
     {
-      "arma": "mk-24",
+      "arma": "mk-1-mod-0",
       "slot": "optic-accessory",
       "peca": "PIGGYBACK REFLEX",
+      "tipo": "faltaNoSite",
+      "battlefieldmeta": 10,
+      "decisao": "jogo",
+      "jogo": null
+    },
+    {
+      "arma": "mk-1-mod-0",
+      "slot": "right-accessory",
+      "peca": "LASER/LIGHT COMBO GREEN",
+      "tipo": "faltaNoSite",
+      "battlefieldmeta": 20,
+      "decisao": "jogo",
+      "jogo": null
+    },
+    {
+      "arma": "mk-1-mod-0",
+      "slot": "right-accessory",
+      "peca": "LASER/LIGHT COMBO RED",
+      "tipo": "faltaNoSite",
+      "battlefieldmeta": 20,
+      "decisao": "jogo",
+      "jogo": null
+    },
+    {
+      "arma": "mk-1-mod-0",
+      "slot": "scope",
+      "peca": "MARS-F LPVO",
+      "tipo": "faltaNoSite",
+      "battlefieldmeta": 25,
+      "decisao": "jogo",
+      "jogo": null
+    },
+    {
+      "arma": "mk-1-mod-0",
+      "slot": "top-accessory",
+      "peca": "LASER/LIGHT COMBO GREEN",
+      "tipo": "faltaNoSite",
+      "battlefieldmeta": 20,
+      "decisao": "jogo",
+      "jogo": null
+    },
+    {
+      "arma": "mk-1-mod-0",
+      "slot": "top-accessory",
+      "peca": "LASER/LIGHT COMBO RED",
+      "tipo": "faltaNoSite",
+      "battlefieldmeta": 20,
+      "decisao": "jogo",
+      "jogo": null
+    },
+    {
+      "arma": "nsw4",
+      "slot": "ammunition",
+      "peca": "MATCH GRADE",
+      "tipo": "faltaNoSite",
+      "battlefieldmeta": 10,
+      "decisao": "jogo",
+      "jogo": null
+    },
+    {
+      "arma": "nsw4",
+      "slot": "ammunition",
+      "peca": "SYNTHETIC TIP",
+      "tipo": "faltaNoSite",
+      "battlefieldmeta": 30,
+      "decisao": "jogo",
+      "jogo": null
+    },
+    {
+      "arma": "nsw4",
+      "slot": "ergonomics",
+      "peca": "DLC BOLT",
+      "tipo": "faltaNoSite",
+      "battlefieldmeta": 30,
+      "decisao": "jogo",
+      "jogo": null
+    },
+    {
+      "arma": "nsw4",
+      "slot": "left-accessory",
+      "peca": "LASER/LIGHT COMBO GREEN",
+      "tipo": "faltaNoSite",
+      "battlefieldmeta": 20,
+      "decisao": "jogo",
+      "jogo": null
+    },
+    {
+      "arma": "nsw4",
+      "slot": "left-accessory",
+      "peca": "LASER/LIGHT COMBO RED",
+      "tipo": "faltaNoSite",
+      "battlefieldmeta": 20,
+      "decisao": "jogo",
+      "jogo": null
+    },
+    {
+      "arma": "nsw4",
+      "slot": "left-accessory",
+      "peca": "RANGE FINDER",
+      "tipo": "faltaNoSite",
+      "battlefieldmeta": 15,
+      "decisao": "jogo",
+      "jogo": null
+    },
+    {
+      "arma": "nsw4",
+      "slot": "muzzle",
+      "peca": "TRIPLE-PORT BRAKE",
+      "tipo": "faltaNoSite",
+      "battlefieldmeta": 10,
+      "decisao": "jogo",
+      "jogo": null
+    },
+    {
+      "arma": "nsw4",
+      "slot": "optic-accessory",
+      "peca": "ADJUSTABLE MAGNIFICATION 2.00X",
+      "tipo": "faltaNoSite",
+      "battlefieldmeta": 10,
+      "decisao": "jogo",
+      "jogo": null
+    },
+    {
+      "arma": "nsw4",
+      "slot": "optic-accessory",
+      "peca": "ADJUSTABLE MAGNIFICATION 3.00X",
+      "tipo": "faltaNoSite",
+      "battlefieldmeta": 10,
+      "decisao": "jogo",
+      "jogo": null
+    },
+    {
+      "arma": "nsw4",
+      "slot": "optic-accessory",
+      "peca": "ADJUSTABLE MAGNIFICATION 4.00X",
+      "tipo": "faltaNoSite",
+      "battlefieldmeta": 10,
+      "decisao": "jogo",
+      "jogo": null
+    },
+    {
+      "arma": "nsw4",
+      "slot": "optic-accessory",
+      "peca": "ANTI-GLARE COATING",
+      "tipo": "faltaNoSite",
+      "battlefieldmeta": 10,
+      "decisao": "jogo",
+      "jogo": null
+    },
+    {
+      "arma": "nsw4",
+      "slot": "right-accessory",
+      "peca": "LASER/LIGHT COMBO GREEN",
+      "tipo": "faltaNoSite",
+      "battlefieldmeta": 20,
+      "decisao": "jogo",
+      "jogo": null
+    },
+    {
+      "arma": "nsw4",
+      "slot": "right-accessory",
+      "peca": "LASER/LIGHT COMBO RED",
+      "tipo": "faltaNoSite",
+      "battlefieldmeta": 20,
+      "decisao": "jogo",
+      "jogo": null
+    },
+    {
+      "arma": "nsw4",
+      "slot": "right-accessory",
+      "peca": "RANGE FINDER",
+      "tipo": "faltaNoSite",
+      "battlefieldmeta": 15,
+      "decisao": "jogo",
+      "jogo": null
+    },
+    {
+      "arma": "nsw4",
+      "slot": "scope",
+      "peca": "1P88 VARIABLE",
+      "tipo": "faltaNoSite",
+      "battlefieldmeta": 25,
+      "decisao": "jogo",
+      "jogo": null
+    },
+    {
+      "arma": "nsw4",
+      "slot": "scope",
+      "peca": "LERT 8.00X",
+      "tipo": "faltaNoSite",
+      "battlefieldmeta": 10,
+      "decisao": "jogo",
+      "jogo": null
+    },
+    {
+      "arma": "nsw4",
+      "slot": "scope",
+      "peca": "MARS-F LPVO",
+      "tipo": "faltaNoSite",
+      "battlefieldmeta": 25,
+      "decisao": "jogo",
+      "jogo": null
+    },
+    {
+      "arma": "nsw4",
+      "slot": "scope",
+      "peca": "MC-CO LPVO",
+      "tipo": "faltaNoSite",
+      "battlefieldmeta": 25,
+      "decisao": "jogo",
+      "jogo": null
+    },
+    {
+      "arma": "nsw4",
+      "slot": "scope",
+      "peca": "NFX 8.00X",
+      "tipo": "faltaNoSite",
+      "battlefieldmeta": 10,
+      "decisao": "jogo",
+      "jogo": null
+    },
+    {
+      "arma": "nsw4",
+      "slot": "scope",
+      "peca": "SM RIFLE VARIABLE",
+      "tipo": "faltaNoSite",
+      "battlefieldmeta": 25,
+      "decisao": "jogo",
+      "jogo": null
+    },
+    {
+      "arma": "nsw4",
+      "slot": "scope",
+      "peca": "SSDS 6.00X",
+      "tipo": "faltaNoSite",
+      "battlefieldmeta": 10,
+      "decisao": "jogo",
+      "jogo": null
+    },
+    {
+      "arma": "nsw4",
+      "slot": "scope",
+      "peca": "S-VPS 6.00X",
+      "tipo": "faltaNoSite",
+      "battlefieldmeta": 10,
+      "decisao": "jogo",
+      "jogo": null
+    },
+    {
+      "arma": "nsw4",
+      "slot": "scope",
+      "peca": "TS-HD 6.00X",
+      "tipo": "faltaNoSite",
+      "battlefieldmeta": 25,
+      "decisao": "jogo",
+      "jogo": null
+    },
+    {
+      "arma": "nsw4",
+      "slot": "top-accessory",
+      "peca": "LASER/LIGHT COMBO GREEN",
+      "tipo": "faltaNoSite",
+      "battlefieldmeta": 20,
+      "decisao": "jogo",
+      "jogo": null
+    },
+    {
+      "arma": "nsw4",
+      "slot": "top-accessory",
+      "peca": "LASER/LIGHT COMBO RED",
+      "tipo": "faltaNoSite",
+      "battlefieldmeta": 20,
+      "decisao": "jogo",
+      "jogo": null
+    },
+    {
+      "arma": "nsw4",
+      "slot": "top-accessory",
+      "peca": "RANGE FINDER",
+      "tipo": "faltaNoSite",
+      "battlefieldmeta": 15,
+      "decisao": "jogo",
+      "jogo": null
+    },
+    {
+      "arma": "nsw4",
+      "slot": "underbarrel",
+      "peca": "BIPOD",
       "tipo": "faltaNoSite",
       "battlefieldmeta": 10,
       "decisao": "jogo",
@@ -2106,8 +2470,17 @@
     },
     {
       "arma": "z84m",
-      "slot": "ammunition",
-      "peca": "MATCH GRADE",
+      "slot": "barrel",
+      "peca": "580MM SP",
+      "tipo": "faltaNoSite",
+      "battlefieldmeta": 15,
+      "decisao": "jogo",
+      "jogo": null
+    },
+    {
+      "arma": "z84m",
+      "slot": "barrel",
+      "peca": "603MM FACTORY",
       "tipo": "faltaNoSite",
       "battlefieldmeta": 10,
       "decisao": "jogo",
@@ -2115,17 +2488,26 @@
     },
     {
       "arma": "z84m",
-      "slot": "ammunition",
-      "peca": "SYNTHETIC TIP",
+      "slot": "barrel",
+      "peca": "605MM BGR",
       "tipo": "faltaNoSite",
-      "battlefieldmeta": 30,
+      "battlefieldmeta": 20,
       "decisao": "jogo",
       "jogo": null
     },
     {
       "arma": "z84m",
-      "slot": "ergonomics",
-      "peca": "AFTERMARKET BUFFER",
+      "slot": "magazine",
+      "peca": "100RND CANVAS POUCH",
+      "tipo": "faltaNoSite",
+      "battlefieldmeta": 10,
+      "decisao": "jogo",
+      "jogo": null
+    },
+    {
+      "arma": "z84m",
+      "slot": "magazine",
+      "peca": "100RND METAL BOX",
       "tipo": "faltaNoSite",
       "battlefieldmeta": 5,
       "decisao": "jogo",
@@ -2133,287 +2515,8 @@
     },
     {
       "arma": "z84m",
-      "slot": "ergonomics",
-      "peca": "DLC BOLT",
-      "tipo": "faltaNoSite",
-      "battlefieldmeta": 30,
-      "decisao": "jogo",
-      "jogo": null
-    },
-    {
-      "arma": "z84m",
-      "slot": "ergonomics",
-      "peca": "IMPROVED MAG CATCH",
-      "tipo": "faltaNoSite",
-      "battlefieldmeta": 5,
-      "decisao": "jogo",
-      "jogo": null
-    },
-    {
-      "arma": "z84m",
-      "slot": "ergonomics",
-      "peca": "MAGWELL FLARE",
-      "tipo": "faltaNoSite",
-      "battlefieldmeta": 10,
-      "decisao": "jogo",
-      "jogo": null
-    },
-    {
-      "arma": "z84m",
-      "slot": "ergonomics",
-      "peca": "MATCH TRIGGER",
-      "tipo": "faltaNoSite",
-      "battlefieldmeta": 15,
-      "decisao": "jogo",
-      "jogo": null
-    },
-    {
-      "arma": "z84m",
-      "slot": "left-accessory",
-      "peca": "LASER/LIGHT COMBO GREEN",
-      "tipo": "faltaNoSite",
-      "battlefieldmeta": 20,
-      "decisao": "jogo",
-      "jogo": null
-    },
-    {
-      "arma": "z84m",
-      "slot": "left-accessory",
-      "peca": "LASER/LIGHT COMBO RED",
-      "tipo": "faltaNoSite",
-      "battlefieldmeta": 20,
-      "decisao": "jogo",
-      "jogo": null
-    },
-    {
-      "arma": "z84m",
-      "slot": "left-accessory",
-      "peca": "RANGE FINDER",
-      "tipo": "faltaNoSite",
-      "battlefieldmeta": 15,
-      "decisao": "jogo",
-      "jogo": null
-    },
-    {
-      "arma": "z84m",
-      "slot": "muzzle",
-      "peca": "COMPENSATOR",
-      "tipo": "faltaNoSite",
-      "battlefieldmeta": 10,
-      "decisao": "jogo",
-      "jogo": null
-    },
-    {
-      "arma": "z84m",
-      "slot": "muzzle",
-      "peca": "DOUBLE-PORT BRAKE",
-      "tipo": "faltaNoSite",
-      "battlefieldmeta": 10,
-      "decisao": "jogo",
-      "jogo": null
-    },
-    {
-      "arma": "z84m",
-      "slot": "muzzle",
-      "peca": "FLASH COMP",
-      "tipo": "faltaNoSite",
-      "battlefieldmeta": 20,
-      "decisao": "jogo",
-      "jogo": null
-    },
-    {
-      "arma": "z84m",
-      "slot": "muzzle",
-      "peca": "SINGLE-PORT BRAKE",
-      "tipo": "faltaNoSite",
-      "battlefieldmeta": 5,
-      "decisao": "jogo",
-      "jogo": null
-    },
-    {
-      "arma": "z84m",
-      "slot": "muzzle",
-      "peca": "TRIPLE-PORT BRAKE",
-      "tipo": "faltaNoSite",
-      "battlefieldmeta": 10,
-      "decisao": "jogo",
-      "jogo": null
-    },
-    {
-      "arma": "z84m",
-      "slot": "optic-accessory",
-      "peca": "ADJUSTABLE MAGNIFICATION 2.00X",
-      "tipo": "faltaNoSite",
-      "battlefieldmeta": 10,
-      "decisao": "jogo",
-      "jogo": null
-    },
-    {
-      "arma": "z84m",
-      "slot": "optic-accessory",
-      "peca": "ADJUSTABLE MAGNIFICATION 3.00X",
-      "tipo": "faltaNoSite",
-      "battlefieldmeta": 10,
-      "decisao": "jogo",
-      "jogo": null
-    },
-    {
-      "arma": "z84m",
-      "slot": "optic-accessory",
-      "peca": "ADJUSTABLE MAGNIFICATION 4.00X",
-      "tipo": "faltaNoSite",
-      "battlefieldmeta": 10,
-      "decisao": "jogo",
-      "jogo": null
-    },
-    {
-      "arma": "z84m",
-      "slot": "optic-accessory",
-      "peca": "ANTI-GLARE COATING",
-      "tipo": "faltaNoSite",
-      "battlefieldmeta": 10,
-      "decisao": "jogo",
-      "jogo": null
-    },
-    {
-      "arma": "z84m",
-      "slot": "optic-accessory",
-      "peca": "PIGGYBACK REFLEX",
-      "tipo": "faltaNoSite",
-      "battlefieldmeta": 10,
-      "decisao": "jogo",
-      "jogo": null
-    },
-    {
-      "arma": "z84m",
-      "slot": "right-accessory",
-      "peca": "LASER/LIGHT COMBO GREEN",
-      "tipo": "faltaNoSite",
-      "battlefieldmeta": 20,
-      "decisao": "jogo",
-      "jogo": null
-    },
-    {
-      "arma": "z84m",
-      "slot": "right-accessory",
-      "peca": "LASER/LIGHT COMBO RED",
-      "tipo": "faltaNoSite",
-      "battlefieldmeta": 20,
-      "decisao": "jogo",
-      "jogo": null
-    },
-    {
-      "arma": "z84m",
-      "slot": "right-accessory",
-      "peca": "RANGE FINDER",
-      "tipo": "faltaNoSite",
-      "battlefieldmeta": 15,
-      "decisao": "jogo",
-      "jogo": null
-    },
-    {
-      "arma": "z84m",
-      "slot": "scope",
-      "peca": "1P88 VARIABLE",
-      "tipo": "faltaNoSite",
-      "battlefieldmeta": 25,
-      "decisao": "jogo",
-      "jogo": null
-    },
-    {
-      "arma": "z84m",
-      "slot": "scope",
-      "peca": "LERT 8.00X",
-      "tipo": "faltaNoSite",
-      "battlefieldmeta": 10,
-      "decisao": "jogo",
-      "jogo": null
-    },
-    {
-      "arma": "z84m",
-      "slot": "scope",
-      "peca": "NFX 8.00X",
-      "tipo": "faltaNoSite",
-      "battlefieldmeta": 10,
-      "decisao": "jogo",
-      "jogo": null
-    },
-    {
-      "arma": "z84m",
-      "slot": "scope",
-      "peca": "NGFC LPVO",
-      "tipo": "faltaNoSite",
-      "battlefieldmeta": 25,
-      "decisao": "jogo",
-      "jogo": null
-    },
-    {
-      "arma": "z84m",
-      "slot": "scope",
-      "peca": "SM RIFLE VARIABLE",
-      "tipo": "faltaNoSite",
-      "battlefieldmeta": 25,
-      "decisao": "jogo",
-      "jogo": null
-    },
-    {
-      "arma": "z84m",
-      "slot": "scope",
-      "peca": "SSDS 6.00X",
-      "tipo": "faltaNoSite",
-      "battlefieldmeta": 10,
-      "decisao": "jogo",
-      "jogo": null
-    },
-    {
-      "arma": "z84m",
-      "slot": "scope",
-      "peca": "S-VPS 6.00X",
-      "tipo": "faltaNoSite",
-      "battlefieldmeta": 10,
-      "decisao": "jogo",
-      "jogo": null
-    },
-    {
-      "arma": "z84m",
-      "slot": "scope",
-      "peca": "TS-HD 6.00X",
-      "tipo": "faltaNoSite",
-      "battlefieldmeta": 25,
-      "decisao": "jogo",
-      "jogo": null
-    },
-    {
-      "arma": "z84m",
-      "slot": "top-accessory",
-      "peca": "LASER/LIGHT COMBO GREEN",
-      "tipo": "faltaNoSite",
-      "battlefieldmeta": 20,
-      "decisao": "jogo",
-      "jogo": null
-    },
-    {
-      "arma": "z84m",
-      "slot": "top-accessory",
-      "peca": "LASER/LIGHT COMBO RED",
-      "tipo": "faltaNoSite",
-      "battlefieldmeta": 20,
-      "decisao": "jogo",
-      "jogo": null
-    },
-    {
-      "arma": "z84m",
-      "slot": "top-accessory",
-      "peca": "RANGE FINDER",
-      "tipo": "faltaNoSite",
-      "battlefieldmeta": 15,
-      "decisao": "jogo",
-      "jogo": null
-    },
-    {
-      "arma": "z84m",
-      "slot": "underbarrel",
-      "peca": "MOUNT",
+      "slot": "magazine",
+      "peca": "100RND POLYMER BOX",
       "tipo": "faltaNoSite",
       "battlefieldmeta": 10,
       "decisao": "jogo",

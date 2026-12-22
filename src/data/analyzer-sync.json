@@ -2,8 +2,8 @@
   "_leiaMe": "Gerado por `npm run catalog:sincronizar-analyzer` a partir do BF6-Weapon-Analyzer. Não edite à mão: corrija o cadastro em weapons.ts ou attachments.ts e rode o script de novo. Relatório em data/validation/analyzer-sync-report.json.",
   "fonte": {
     "repo": "raymdl/BF6-Weapon-Analyzer",
-    "commit": "d667e18d28b7a209af203ecd80166da114cdf785",
-    "data": "2026-12-19T22:51:43Z",
+    "commit": "f4c7b38a0e9237d5292c909289dc6ea4ba820a62",
+    "data": "2026-12-22T05:43:51Z",
     "versaoDeclarada": "2.1.3.0"
   },
   "armas": {
@@ -2597,7 +2597,7 @@
     "barrel-457mm-urban": {
       "compat": {
         "fonte": "data/attachments.json#WEAPON_ATTS.barrel + data/sources/battlefieldmeta-canos.json",
-        "remover": ["svk-86"]
+        "remover": ["mk-1-mod-0", "svk-86"]
       }
     },
     "barrel-465mm-lb": {
@@ -2657,7 +2657,7 @@
     "barrel-560mm-cut": {
       "compat": {
         "fonte": "data/attachments.json#WEAPON_ATTS.barrel + data/sources/battlefieldmeta-canos.json",
-        "remover": ["svk-86"]
+        "remover": ["mk-1-mod-0", "svk-86"]
       }
     },
     "barrel-560mm-factory": {
@@ -2772,6 +2772,24 @@
       "compat": {
         "fonte": "data/attachments.json#WEAPON_ATTS.barrel + data/sources/battlefieldmeta-canos.json",
         "remover": ["rspr"]
+      }
+    },
+    "barrel-z84m-heavy": {
+      "compat": {
+        "fonte": "data/attachments.json#WEAPON_ATTS.barrel + data/sources/battlefieldmeta-canos.json",
+        "remover": ["z84m"]
+      }
+    },
+    "barrel-z84m-light": {
+      "compat": {
+        "fonte": "data/attachments.json#WEAPON_ATTS.barrel + data/sources/battlefieldmeta-canos.json",
+        "remover": ["z84m"]
+      }
+    },
+    "barrel-z84m-short": {
+      "compat": {
+        "fonte": "data/attachments.json#WEAPON_ATTS.barrel + data/sources/battlefieldmeta-canos.json",
+        "remover": ["z84m"]
       }
     },
     "ergonomics-aftermarket-buffer": {
@@ -3061,6 +3079,12 @@
         "fonte": "data/attachments.json#WEAPON_MAG",
         "remover": ["kts100-mk8", "rpk-74m", "rpkm"],
         "adicionar": ["ak-205"]
+      }
+    },
+    "magazine-7-shell-dual-tubes": {
+      "compat": {
+        "fonte": "data/attachments.json#WEAPON_MAG",
+        "remover": ["db-12"]
       }
     },
     "magazine-7-shell-tube": {
@@ -4986,6 +5010,24 @@
       }
     },
     {
+      "id": "barrel-16-factory-fluted-mk-1-mod-0",
+      "name": "Cano Leve",
+      "originalName": "16\" Factory Fluted",
+      "slot": "barrel",
+      "cost": 20,
+      "description": "Cano Leve da arma.",
+      "mods": {},
+      "compat": {
+        "weapons": ["mk-1-mod-0"]
+      },
+      "provenance": "curated",
+      "origem": {
+        "fonte": "data/attachments.json#WEAPON_ATTS.barrel + data/sources/battlefieldmeta-canos.json",
+        "item": "light",
+        "clonadaDe": "barrel-16-factory-fluted"
+      }
+    },
+    {
       "id": "barrel-16-factory-mini-scout",
       "name": "Cano Básico",
       "originalName": "16\" Factory",
@@ -5008,6 +5050,37 @@
       },
       "compat": {
         "weapons": ["mini-scout"]
+      },
+      "provenance": "game",
+      "origem": {
+        "fonte": "data/attachments.json#WEAPON_ATTS.barrel + data/sources/battlefieldmeta-canos.json",
+        "item": "basic",
+        "clonadaDe": "barrel-16-factory"
+      }
+    },
+    {
+      "id": "barrel-16-factory-mk-1-mod-0",
+      "name": "Cano Básico",
+      "originalName": "16\" Factory",
+      "slot": "barrel",
+      "cost": 10,
+      "description": "Cano longo: acelera a bala e estica o alcance.",
+      "mods": {
+        "velocity": {
+          "mult": 1.077
+        },
+        "range": {
+          "mult": 1.063
+        },
+        "adsMs": {
+          "mult": 1.042
+        },
+        "mobility": {
+          "add": -3
+        }
+      },
+      "compat": {
+        "weapons": ["mk-1-mod-0"]
       },
       "provenance": "game",
       "origem": {
@@ -5239,6 +5312,59 @@
         "fonte": "data/attachments.json#WEAPON_ATTS.barrel + data/sources/battlefieldmeta-canos.json",
         "item": "heavy",
         "clonadaDe": "barrel-180mm-prototype"
+      }
+    },
+    {
+      "id": "barrel-20-factory-fluted-mk-1-mod-0",
+      "name": "Cano Estendido Leve",
+      "originalName": "20\" Factory Fluted",
+      "slot": "barrel",
+      "cost": 25,
+      "description": "Cano Estendido Leve da arma.",
+      "mods": {
+        "velocity": {
+          "mult": 1.25
+        }
+      },
+      "compat": {
+        "weapons": ["mk-1-mod-0"]
+      },
+      "provenance": "curated",
+      "origem": {
+        "fonte": "data/attachments.json#WEAPON_ATTS.barrel + data/sources/battlefieldmeta-canos.json",
+        "item": "ext_light",
+        "clonadaDe": "barrel-20-factory-fluted"
+      }
+    },
+    {
+      "id": "barrel-20-factory-mk-1-mod-0",
+      "name": "Cano Estendido",
+      "originalName": "20\" Factory",
+      "slot": "barrel",
+      "cost": 5,
+      "description": "Cano longo: acelera a bala e estica o alcance.",
+      "mods": {
+        "velocity": {
+          "mult": 1.165
+        },
+        "range": {
+          "mult": 1.135
+        },
+        "adsMs": {
+          "mult": 1.09
+        },
+        "mobility": {
+          "add": -7
+        }
+      },
+      "compat": {
+        "weapons": ["mk-1-mod-0"]
+      },
+      "provenance": "game",
+      "origem": {
+        "fonte": "data/attachments.json#WEAPON_ATTS.barrel + data/sources/battlefieldmeta-canos.json",
+        "item": "extended",
+        "clonadaDe": "barrel-20-factory"
       }
     },
     {
@@ -6159,6 +6285,28 @@
       }
     },
     {
+      "id": "barrel-580mm-sp-z84m",
+      "name": "Cano Curto",
+      "originalName": "580mm SP",
+      "slot": "barrel",
+      "cost": 15,
+      "description": "Cano Curto da arma.",
+      "mods": {
+        "velocity": {
+          "mult": 0.8
+        }
+      },
+      "compat": {
+        "weapons": ["z84m"]
+      },
+      "provenance": "curated",
+      "origem": {
+        "fonte": "data/attachments.json#WEAPON_ATTS.barrel + data/sources/battlefieldmeta-canos.json",
+        "item": "short",
+        "clonadaDe": "barrel-580mm-sp"
+      }
+    },
+    {
       "id": "barrel-590mm-factory-rpk-74m",
       "name": "Cano Ext. Pesado",
       "originalName": "590mm Factory",
@@ -6311,6 +6459,42 @@
         "fonte": "data/attachments.json#WEAPON_ATTS.barrel + data/sources/battlefieldmeta-canos.json",
         "item": "extended",
         "clonadaDe": "barrel-600mm-fluted"
+      }
+    },
+    {
+      "id": "barrel-603mm-factory-z84m",
+      "name": "Cano Básico",
+      "originalName": "603mm Factory",
+      "slot": "barrel",
+      "cost": 10,
+      "description": "Cano de fábrica da arma.",
+      "mods": {},
+      "compat": {
+        "weapons": ["z84m"]
+      },
+      "provenance": "curated",
+      "origem": {
+        "fonte": "data/attachments.json#WEAPON_ATTS.barrel + data/sources/battlefieldmeta-canos.json",
+        "item": "heavy",
+        "clonadaDe": "barrel-603mm-factory"
+      }
+    },
+    {
+      "id": "barrel-605mm-bgr-z84m",
+      "name": "Cano Leve",
+      "originalName": "605mm BGR",
+      "slot": "barrel",
+      "cost": 20,
+      "description": "Cano Leve da arma.",
+      "mods": {},
+      "compat": {
+        "weapons": ["z84m"]
+      },
+      "provenance": "curated",
+      "origem": {
+        "fonte": "data/attachments.json#WEAPON_ATTS.barrel + data/sources/battlefieldmeta-canos.json",
+        "item": "light",
+        "clonadaDe": "barrel-605mm-bgr"
       }
     },
     {
@@ -6645,42 +6829,6 @@
       }
     },
     {
-      "id": "barrel-mk-1-mod-0-ext-light",
-      "name": "Cano Estendido Leve",
-      "originalName": "Extended Light",
-      "slot": "barrel",
-      "cost": 25,
-      "description": "Cano Estendido Leve da arma; o efeito ainda não foi medido.",
-      "mods": {},
-      "compat": {
-        "weapons": ["mk-1-mod-0"]
-      },
-      "provenance": "curated",
-      "origem": {
-        "fonte": "data/attachments.json#WEAPON_ATTS.barrel",
-        "item": "ext_light",
-        "clonadaDe": "barrel-mk-1-mod-0-ext-light"
-      }
-    },
-    {
-      "id": "barrel-mk-1-mod-0-light",
-      "name": "Cano Leve",
-      "originalName": "Light",
-      "slot": "barrel",
-      "cost": 20,
-      "description": "Cano Leve da arma; o efeito ainda não foi medido.",
-      "mods": {},
-      "compat": {
-        "weapons": ["mk-1-mod-0"]
-      },
-      "provenance": "curated",
-      "origem": {
-        "fonte": "data/attachments.json#WEAPON_ATTS.barrel",
-        "item": "light",
-        "clonadaDe": "barrel-mk-1-mod-0-light"
-      }
-    },
-    {
       "id": "barrel-nsw4-extended",
       "name": "Cano Estendido",
       "originalName": "Extended",
@@ -6966,6 +7114,25 @@
         "fonte": "data/attachments.json#WEAPON_MAG",
         "item": "10_fast",
         "clonadaDe": "magazine-10rnd-fast-mag"
+      }
+    },
+    {
+      "id": "magazine-14rnd-magazine-db-12",
+      "name": "Carregador de 14",
+      "originalName": "14RND Magazine",
+      "slot": "magazine",
+      "cost": 5,
+      "description": "Carregador de 14 tiros.",
+      "magazineSize": 14,
+      "mods": {},
+      "compat": {
+        "weapons": ["db-12"]
+      },
+      "provenance": "curated",
+      "origem": {
+        "fonte": "data/attachments.json#WEAPON_MAG",
+        "item": "14_rnd",
+        "clonadaDe": "magazine-14rnd-magazine"
       }
     },
     {
@@ -7831,26 +7998,22 @@
       }
     },
     {
-      "id": "magazine-60rnd-fast-mag-kts100-mk8",
-      "name": "Carregador Rápido de 60",
-      "originalName": "60RND Fast Mag",
+      "id": "magazine-60rnd-agil-kts100-mk8",
+      "name": "Carregador Ágil de 60",
+      "originalName": "60RND Agil",
       "slot": "magazine",
       "cost": 10,
-      "description": "Mesma capacidade, recarga mais rápida.",
-      "magazineSize": 60,
-      "mods": {
-        "reload": {
-          "mult": 0.84
-        }
-      },
+      "description": "",
+      "mods": {},
       "compat": {
         "weapons": ["kts100-mk8"]
       },
       "provenance": "curated",
+      "magazineSize": 60,
       "origem": {
         "fonte": "data/attachments.json#WEAPON_MAG",
-        "item": "60_fast",
-        "clonadaDe": "magazine-60rnd-fast-mag"
+        "item": "60_agil",
+        "clonadaDe": "magazine-60rnd-agil"
       }
     },
     {
