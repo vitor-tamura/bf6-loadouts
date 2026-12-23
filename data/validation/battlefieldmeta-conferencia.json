@@ -1282,6 +1282,15 @@
     },
     {
       "arma": "db-12",
+      "slot": "magazine",
+      "peca": "7 SHELL DUAL TUBES",
+      "tipo": "faltaNoSite",
+      "battlefieldmeta": 5,
+      "decisao": "jogo",
+      "jogo": null
+    },
+    {
+      "arma": "db-12",
       "slot": "muzzle",
       "peca": "HYBRID SUPPRESSOR [K]",
       "tipo": "faltaNoSite",
@@ -1601,42 +1610,6 @@
       "peca": "SYNTHETIC TIP",
       "tipo": "faltaNoSite",
       "battlefieldmeta": 30,
-      "decisao": "jogo",
-      "jogo": null
-    },
-    {
-      "arma": "mk-1-mod-0",
-      "slot": "barrel",
-      "peca": "16\" FACTORY",
-      "tipo": "faltaNoSite",
-      "battlefieldmeta": 10,
-      "decisao": "jogo",
-      "jogo": null
-    },
-    {
-      "arma": "mk-1-mod-0",
-      "slot": "barrel",
-      "peca": "16\" FACTORY FLUTED",
-      "tipo": "faltaNoSite",
-      "battlefieldmeta": 20,
-      "decisao": "jogo",
-      "jogo": null
-    },
-    {
-      "arma": "mk-1-mod-0",
-      "slot": "barrel",
-      "peca": "20\" FACTORY",
-      "tipo": "faltaNoSite",
-      "battlefieldmeta": 5,
-      "decisao": "jogo",
-      "jogo": null
-    },
-    {
-      "arma": "mk-1-mod-0",
-      "slot": "barrel",
-      "peca": "20\" FACTORY FLUTED",
-      "tipo": "faltaNoSite",
-      "battlefieldmeta": 25,
       "decisao": "jogo",
       "jogo": null
     },
@@ -2463,33 +2436,6 @@
       "arma": "vz-61",
       "slot": "scope",
       "peca": "SU-230 LPVO",
-      "tipo": "faltaNoSite",
-      "battlefieldmeta": 20,
-      "decisao": "jogo",
-      "jogo": null
-    },
-    {
-      "arma": "z84m",
-      "slot": "barrel",
-      "peca": "580MM SP",
-      "tipo": "faltaNoSite",
-      "battlefieldmeta": 15,
-      "decisao": "jogo",
-      "jogo": null
-    },
-    {
-      "arma": "z84m",
-      "slot": "barrel",
-      "peca": "603MM FACTORY",
-      "tipo": "faltaNoSite",
-      "battlefieldmeta": 10,
-      "decisao": "jogo",
-      "jogo": null
-    },
-    {
-      "arma": "z84m",
-      "slot": "barrel",
-      "peca": "605MM BGR",
       "tipo": "faltaNoSite",
       "battlefieldmeta": 20,
       "decisao": "jogo",
