@@ -2,6 +2,7 @@ import { ATTACHMENTS_BY_ID, attachmentsForWeapon, isCompatible } from '@/data/at
 import { WEAPONS_BY_ID } from '@/data/weapons';
 import { GADGETS_BY_ID } from '@/data/gadgets';
 import { CUSTO_DO_CANO_SINCRONIZADO, MUNICAO_DE_SERIE } from '@/data/analyzer-sync';
+import nomesDoJogo from '@/data/nomes-do-jogo.json';
 import type { Attachment, Weapon, ClassId, SlotId } from '@/data/types';
 
 export interface Loadout {
@@ -45,15 +46,42 @@ export const EMPTY_LOADOUT: Loadout = {
  * foram medidas com ela, mas ocupa pontos do orçamento como qualquer peça.
  */
 /**
- * O nome da peça na arma em que ela está montada.
+ * O nome em português da peça na arma em que ela está montada.
  *
  * Cano é nomeado pelo papel que cumpre, e o papel depende da arma — ver
- * `namePerWeapon` em `Attachment`. Toda tela que mostra o nome de um acessório
- * junto de uma arma deve passar por aqui; usar `attachment.name` direto mostra
- * o papel mais comum da peça, que na arma errada é o nome errado.
+ * `namePerWeapon` em `Attachment`. Usar `attachment.name` direto mostra o papel
+ * mais comum da peça, que na arma errada é o nome errado.
+ *
+ * Custo e cano de fábrica são decididos por este nome. Na tela ele é o apoio: o
+ * destaque é de `attachmentGameName`.
  */
 export function attachmentName(attachment: Attachment, weapon: Weapon | null): string {
   return (weapon && attachment.namePerWeapon?.[weapon.id]) ?? attachment.name;
+}
+
+const NOMES_GERAIS: Record<string, string | undefined> = nomesDoJogo.geral;
+const NOMES_POR_ARMA: Record<string, Record<string, string | undefined> | undefined> = nomesDoJogo.porArma;
+
+/**
+ * O nome da peça como o jogo o escreve: `11.5" Commando`, `30rnd Magazine`.
+ *
+ * É o nome em destaque em toda tela. O `originalName` do cadastro já é ele na
+ * maioria das peças; `nomes-do-jogo.json` guarda só as diferenças, inclusive a
+ * da peça que muda de nome conforme a arma — a `Cryogenic` do cadastro é a
+ * `18" Cryogenic` na M16A4 e a `314mm Cryogenic` na AK-205.
+ */
+export function attachmentGameName(attachment: Attachment, weapon: Weapon | null): string {
+  return (
+    (weapon && NOMES_POR_ARMA[weapon.id]?.[attachment.id]) ??
+    NOMES_GERAIS[attachment.id] ??
+    attachment.originalName
+  );
+}
+
+/** O nome em português, para ir embaixo do nome do jogo; `null` quando repetiria o de cima. */
+export function attachmentSubtitle(attachment: Attachment, weapon: Weapon | null): string | null {
+  const nome = attachmentName(attachment, weapon);
+  return nome.toLowerCase() === attachmentGameName(attachment, weapon).toLowerCase() ? null : nome;
 }
 
 export function defaultAmmo(weapon: Weapon): string | null {

@@ -1,0 +1,249 @@
+{
+  "_leiaMe": "Nomes dos acessórios como o jogo os escreve, conferidos arma a arma com o battlefield6tracker.com. Só entra o que difere do originalName do cadastro; ler sempre por attachmentGameName (src/lib/loadout.ts).",
+  "conferidoEm": "2026-12-28",
+  "versaoDosDados": "2026-12-08",
+  "geral": {
+    "ammo-00-buck": "#00 Buckshot",
+    "ammo-00-buck-18-5ks-k": "#00 Buckshot",
+    "ammo-00-buck-db-12": "#00 Buckshot",
+    "ammo-00-buck-m1014": "#00 Buckshot",
+    "ammo-buckshot": "#01 Buckshot",
+    "ammo-sub-pen": "Subsonic Tungsten",
+    "barrel-13-commando": "10.5\" Factory",
+    "barrel-14-5-cob-ef88": "14.5\" CQB",
+    "barrel-24-hbar-ef88": "24\" HBAR",
+    "barrel-330mm-mk3": "330mm Mk3",
+    "barrel-367mm-civ-pp-19": "367mm Civ",
+    "barrel-407mm-civ-s": "407mm Civ-S",
+    "barrel-432mm-fluted": "17\" Fluted",
+    "barrel-457mm-mk9": "457mm Mk9",
+    "barrel-508mm-mk8": "508mm Mk8",
+    "barrel-cryogenic": "13\" Cryogenic",
+    "barrel-db-12-extended": "22.9\" Extended",
+    "barrel-extended-barrel-scw-10": "200mm Custom",
+    "barrel-m1014-extended": "22.5\" Extended",
+    "barrel-m39-emr-extended": "22\" Factory",
+    "barrel-m60-light": "17\" Fluted",
+    "barrel-m87a1-extended": "24\" Extended",
+    "barrel-nsw4-extended": "12.5\" Extended",
+    "barrel-nsw4-heavy": "10.3\" Heavy",
+    "barrel-nsw4-light": "10.5\" Lightweight",
+    "barrel-svk-86-extended": "560mm Factory",
+    "leftRail-taclight-hipfire": "Taclight - Hip",
+    "magazine-100rnd-agil-z84m": "100rnd Canvas Pouch",
+    "magazine-100rnd-belt-box": "100rnd Belt Box",
+    "magazine-100rnd-belt-pouch": "100rnd Belt Pouch",
+    "magazine-100rnd-belt-pouch-m250": "100rnd Belt Pouch",
+    "magazine-100rnd-drum-mag": "100rnd Drum Mag",
+    "magazine-100rnd-fast-mag-m60": "100rnd Loose Belt",
+    "magazine-100rnd-fast-z84m": "100rnd Polymer Box",
+    "magazine-100rnd-magazine": "100rnd Belt Box",
+    "magazine-100rnd-z84m": "100rnd Metal Box",
+    "magazine-10rnd-fast-mag": "10rnd Fast Mag",
+    "magazine-10rnd-fast-mag-tr-7": "10rnd Fast Mag",
+    "magazine-10rnd-magazine": "10rnd Magazine",
+    "magazine-11rnd-magazine": "11rnd Magazine",
+    "magazine-14rnd-magazine-db-12": "7 Shell Dual Tubes",
+    "magazine-15rnd-fast-mag": "15rnd Fast Mag",
+    "magazine-15rnd-fast-mag-lmr27": "15rnd Fast Mag",
+    "magazine-15rnd-fast-mag-mini-scout": "15rnd Fast Mag",
+    "magazine-15rnd-magazine": "15rnd Magazine",
+    "magazine-15rnd-magazine-lmr27": "15rnd Magazine",
+    "magazine-15rnd-magazine-mini-scout": "15rnd Magazine",
+    "magazine-15rnd-magazine-mk-1-mod-0": "15rnd Magazine",
+    "magazine-17rnd-fast-mag": "17rnd Fast Mag",
+    "magazine-17rnd-magazine": "17rnd Magazine",
+    "magazine-200rnd-belt-box": "200rnd Belt Box",
+    "magazine-20rnd-fast-mag": "20rnd Fast Mag",
+    "magazine-20rnd-fast-mag-ak4d": "20rnd Fast Mag",
+    "magazine-20rnd-fast-mag-grt-cps": "20rnd Fast Mag",
+    "magazine-20rnd-fast-mag-lmr27": "20rnd Fast Mag",
+    "magazine-20rnd-fast-mag-m277": "20rnd Fast Mag",
+    "magazine-20rnd-fast-mag-m39-emr": "20rnd Fast Mag",
+    "magazine-20rnd-fast-mag-m417-a2": "20rnd Fast Mag",
+    "magazine-20rnd-fast-mag-mini-scout": "20rnd Fast Mag",
+    "magazine-20rnd-fast-mag-mk-24": "20rnd Fast Mag",
+    "magazine-20rnd-fast-mag-rspr": "20rnd Fast Mag",
+    "magazine-20rnd-fast-mag-tr-7": "20rnd Fast Mag",
+    "magazine-20rnd-fast-mag-vssm": "20rnd Fast Mag",
+    "magazine-20rnd-magazine": "20rnd Magazine",
+    "magazine-20rnd-magazine-ggh-22": "20rnd Magazine",
+    "magazine-20rnd-magazine-lmr27": "20rnd Magazine",
+    "magazine-20rnd-magazine-mini-scout": "20rnd Magazine",
+    "magazine-20rnd-magazine-mk-1-mod-0": "20rnd Magazine",
+    "magazine-20rnd-magazine-scw-10": "20rnd Magazine",
+    "magazine-20rnd-magazine-svdm": "20rnd Magazine",
+    "magazine-20rnd-magazine-vz-61": "20rnd Magazine",
+    "magazine-21rnd-magazine": "21rnd Magazine",
+    "magazine-23rnd-magazine": "23rnd Magazine",
+    "magazine-25rnd-fast-mag": "25rnd Fast Mag",
+    "magazine-25rnd-fast-mag-mk-24": "25rnd Fast Mag",
+    "magazine-25rnd-fast-mag-umg-40": "25rnd Fast Mag",
+    "magazine-25rnd-magazine": "25rnd Magazine",
+    "magazine-25rnd-magazine-mk-24": "25rnd Magazine",
+    "magazine-25rnd-magazine-scw-10": "25rnd Magazine",
+    "magazine-25rnd-magazine-umg-40": "25rnd Magazine",
+    "magazine-27rnd-magazine": "27rnd Magazine",
+    "magazine-28rnd-magazine": "28rnd Magazine",
+    "magazine-30rnd-fast-mag": "30rnd Fast Mag",
+    "magazine-30rnd-magazine": "30rnd Magazine",
+    "magazine-30rnd-magazine-ak4d": "30rnd Magazine",
+    "magazine-30rnd-magazine-es-57": "30rnd Magazine",
+    "magazine-30rnd-magazine-grt-cps": "30rnd Magazine",
+    "magazine-30rnd-magazine-m277": "30rnd Magazine",
+    "magazine-30rnd-magazine-mk-24": "30rnd Magazine",
+    "magazine-30rnd-magazine-tr-7": "30rnd Magazine",
+    "magazine-30rnd-magazine-vssm": "30rnd Magazine",
+    "magazine-35rnd-fast-mag": "35rnd Fast Mag",
+    "magazine-35rnd-magazine": "35rnd Magazine",
+    "magazine-36rnd-magazine": "36rnd Magazine",
+    "magazine-36rnd-magazine-rpk-74m": "36rnd Magazine",
+    "magazine-36rnd-magazine-rpkm": "36rnd Magazine",
+    "magazine-40rnd-fast-mag": "40rnd Fast Mag",
+    "magazine-40rnd-fast-mag-rpkm": "40rnd Fast Mag",
+    "magazine-40rnd-magazine": "40rnd Magazine",
+    "magazine-40rnd-magazine-rpkm": "40rnd Magazine",
+    "magazine-41rnd-magazine": "41rnd Magazine",
+    "magazine-45rnd-fast-mag": "45rnd Fast Mag",
+    "magazine-45rnd-fast-mag-kts100-mk8": "45rnd Fast Mag",
+    "magazine-45rnd-fast-mag-rpk-74m": "45rnd Fast Mag",
+    "magazine-45rnd-magazine": "45rnd Magazine",
+    "magazine-45rnd-magazine-kts100-mk8": "45rnd Magazine",
+    "magazine-45rnd-magazine-rpk-74m": "45rnd Magazine",
+    "magazine-4rnd-fast-mag": "4rnd Speedloader",
+    "magazine-4rnd-magazine": "4rnd Magazine",
+    "magazine-50rnd-belt-pouch": "50rnd Belt Pouch",
+    "magazine-50rnd-drum": "50rnd Drum",
+    "magazine-50rnd-loose-belt": "50rnd Loose Belt",
+    "magazine-50rnd-magazine": "50rnd Magazine",
+    "magazine-50rnd-magazine-ak-205": "50rnd Magazine",
+    "magazine-50rnd-magazine-drs-iar": "50rnd Magazine",
+    "magazine-50rnd-magazine-rpk-74m": "50rnd Magazine",
+    "magazine-5rnd-fast-mag": "5rnd Fast Mag",
+    "magazine-5rnd-fast-mag-m87a1": "5rnd Speedloader",
+    "magazine-5rnd-magazine": "5rnd Magazine",
+    "magazine-5rnd-magazine-elr-40": "5rnd Magazine",
+    "magazine-60rnd-agil-kts100-mk8": "60rnd Magazine",
+    "magazine-60rnd-drum-mag": "60rnd Drum Mag",
+    "magazine-60rnd-magazine": "60rnd Magazine",
+    "magazine-60rnd-magazine-rpk-74m": "60rnd Magazine",
+    "magazine-60rnd-magazine-rpkm": "60rnd Magazine",
+    "magazine-6rnd-speedloader": "6rnd Speedloader",
+    "magazine-75rnd-belt-box": "75rnd Belt Box",
+    "magazine-75rnd-drum": "75rnd Drum",
+    "magazine-75rnd-drum-m250": "75rnd Underloaded",
+    "magazine-75rnd-drum-m60": "75rnd Loose Belt",
+    "magazine-75rnd-fast-mag-m240l": "75rnd Loose Belt",
+    "magazine-7rnd-fast-mag": "7rnd Fast Mag",
+    "magazine-7rnd-fast-mag-l115": "7rnd Fast Mag",
+    "magazine-7rnd-magazine": "7rnd Magazine",
+    "magazine-7rnd-magazine-interdictor": "7rnd Magazine",
+    "magazine-7rnd-magazine-l115": "7rnd Magazine",
+    "magazine-8rnd-fast-mag": "8rnd Fast Mag",
+    "magazine-8rnd-magazine": "8rnd Magazine",
+    "magazine-8rnd-magazine-18-5ks-k": "8rnd Magazine",
+    "magazine-8rnd-magazine-m1014": "8 Shell Tube",
+    "magazine-8rnd-magazine-m87a1": "8 Shell Tube",
+    "muzzle-double-port-brake": "Double-port Brake",
+    "muzzle-multi-port-brake": "Multi-port Brake",
+    "muzzle-single-port-brake": "Single-port Brake",
+    "muzzle-single-port-brake-es-57": "Single-port Brake",
+    "muzzle-single-port-brake-ggh-22": "Single-port Brake",
+    "muzzle-single-port-brake-m45a1": "Single-port Brake",
+    "muzzle-single-port-brake-p18": "Single-port Brake",
+    "muzzle-single-port-brake-vz-61": "Single-port Brake",
+    "muzzle-triple-port-brake": "Triple-port Brake",
+    "opticAccessory-adjustable-magnification-2-00x": "Adj. Magnification 2x",
+    "opticAccessory-adjustable-magnification-3-00x": "Adj. Magnification 3x",
+    "opticAccessory-adjustable-magnification-4-00x": "Adj. Magnification 4x",
+    "opticAccessory-canted-iron-sight": "Canted Iron Sights",
+    "rightRail-120-mw-blue": "120 mW Blue",
+    "rightRail-5-mw-green": "5 mW Green",
+    "rightRail-5-mw-red": "5 mW Red",
+    "rightRail-50-mw-blue": "50 mW Blue",
+    "rightRail-50-mw-green": "50 mW Green",
+    "rightRail-50-mw-violet": "50 mW Violet",
+    "sight-1p87-1-50x": "1p87 1.50x",
+    "sight-1p88-variable": "1p88 Variable",
+    "sight-2pro-1-25x": "2Pro 1.25x",
+    "sight-aperture-sights": "Aperture Sight",
+    "sight-grim-1-50x": "GRIM 1.50x",
+    "sight-osa-7-1-00x": "Osa-7 1.00x",
+    "sight-rmr-1-00x": "R-MR 1.00x",
+    "underbarrel-canted-vertical": "Canted Vertical"
+  },
+  "porArma": {
+    "18-5ks-k": {
+      "magazine-4rnd-fast-mag": "4rnd Fast Mag"
+    },
+    "ak-205": {
+      "barrel-cryogenic": "314mm Cryogenic"
+    },
+    "ak4d": {
+      "barrel-cryogenic": "450mm Cryogenic"
+    },
+    "b36a4": {
+      "barrel-cryogenic": "480mm Cryogenic"
+    },
+    "kord-6p67": {
+      "barrel-cryogenic": "415mm Cryogenic"
+    },
+    "l110": {
+      "ammo-polymer-case": "Polymer Links"
+    },
+    "l85a3": {
+      "barrel-cryogenic": "518mm Cryogenic"
+    },
+    "m121-a2": {
+      "ammo-polymer-case": "Polymer Links"
+    },
+    "m123k": {
+      "ammo-polymer-case": "Polymer Links"
+    },
+    "m16a4": {
+      "barrel-cryogenic": "18\" Cryogenic"
+    },
+    "m240l": {
+      "ammo-polymer-case": "Polymer Links"
+    },
+    "m250": {
+      "ammo-polymer-case": "Polymer Links"
+    },
+    "m60": {
+      "ammo-polymer-case": "Polymer Links"
+    },
+    "nsw4": {
+      "barrel-cryogenic": "10.5\" Cryo"
+    },
+    "nvo-228e": {
+      "barrel-cryogenic": "409mm Cryogenic"
+    },
+    "pp-19": {
+      "barrel-cryogenic": "238mm Cryogenic"
+    },
+    "pw5a3": {
+      "barrel-cryogenic": "225mm Cryogenic"
+    },
+    "pw7a2": {
+      "barrel-cryogenic": "180mm Cryogenic"
+    },
+    "qbz-192": {
+      "barrel-cryogenic": "10.5\" Cryogenic"
+    },
+    "sl9": {
+      "barrel-cryogenic": "9\" Cryogenic"
+    },
+    "sor-300sc": {
+      "barrel-cryogenic": "9\" Cryogenic"
+    },
+    "sor-556-mk2": {
+      "barrel-cryogenic": "16\" Cryogenic"
+    },
+    "umg-40": {
+      "barrel-cryogenic": "200mm Cryogenic"
+    },
+    "usg-90": {
+      "barrel-cryogenic": "264mm Cryogenic"
+    }
+  }
+}

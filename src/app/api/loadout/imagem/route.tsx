@@ -8,7 +8,7 @@ import { seasonLabel, seasonOn } from '@/data/season';
 import { WEAPONS_BY_ID } from '@/data/weapons';
 import type { Attachment, Weapon } from '@/data/types';
 import { effectiveRange, timeToKill } from '@/lib/ballistics';
-import { attachmentCost, attachmentName, loadoutAttachments } from '@/lib/loadout';
+import { attachmentCost, attachmentGameName, loadoutAttachments } from '@/lib/loadout';
 import {
   IMAGE_FORMATS,
   IMAGE_FORMAT_PARAM,
@@ -599,7 +599,7 @@ export async function GET(request: Request) {
                     lineClamp: 2,
                   }}
                 >
-                  {attachmentName(peca, weapon).toUpperCase()}
+                  {attachmentGameName(peca, weapon).toUpperCase()}
                 </div>
               </div>
 
