@@ -11,6 +11,7 @@ import { baseStats } from '@/lib/stats';
 import { GEMINI_MODELS, generate, geminiKey } from '@/lib/gemini';
 import { GAME_MODES, type GameMode } from '@/lib/matchup';
 import { chat, modelsFrom, openRouterKey, type OpenRouterError } from '@/lib/openrouter';
+import { safeErrorMessage } from '@/lib/safe-error';
 
 /**
  * A leitura do confronto escrita por um modelo de linguagem.
@@ -289,7 +290,7 @@ export async function POST(request: Request) {
    */
   console.error('[matchup] falha no modelo', {
     status,
-    message: lastError instanceof Error ? lastError.message : String(lastError),
+    message: safeErrorMessage(lastError),
   });
 
   // 402 é crédito esgotado: a tela já tem o que mostrar, então a rota só avisa

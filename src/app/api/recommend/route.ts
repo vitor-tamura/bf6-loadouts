@@ -21,6 +21,7 @@ import {
   type RawAdvice,
 } from '@/lib/recommend';
 import { chat, modelsFrom, openRouterKey, type OpenRouterError } from '@/lib/openrouter';
+import { safeErrorMessage } from '@/lib/safe-error';
 import { dedupeCitations, type CitedSource } from '@/lib/sources';
 
 /**
@@ -693,20 +694,24 @@ Regras:
       lastError = error;
       console.warn('[recommend] modelo recusado, tentando o próximo', {
         model,
-        message: error instanceof Error ? error.message : String(error),
+        message: safeErrorMessage(error),
       });
     }
   }
 
-  const message = lastError instanceof Error ? lastError.message : String(lastError);
+  const message = safeErrorMessage(lastError);
   console.error('[recommend] falha no modelo', { weaponId, range, models: MODELS, message });
 
   /*
-   * A razão vai junto, e é a razão de verdade.
+   * O detalhe fica no log; a resposta leva só o status da API.
    *
-   * Toda a fila recusou, e sem saber o que ela disse — modelo inexistente,
-   * resposta cortada, peça fora da lista — a única saída é adivinhar. O texto
-   * vem da API e não carrega chave nem dado de quem pediu.
+   * A mensagem original ia inteira para o visitante, e ela pode citar a chave
+   * (ver `safe-error.ts`). O status já separa chave recusada, limite de taxa e
+   * modelo inexistente; o resto se lê no log da função.
    */
-  return Response.json({ error: 'modelo indisponível', reason: message }, { status: 502 });
+  const status = (lastError as OpenRouterError | null)?.status;
+  const reason = status
+    ? `a API de modelos respondeu ${status}`
+    : 'nenhum modelo devolveu uma resposta válida; o detalhe está no log da função';
+  return Response.json({ error: 'modelo indisponível', reason }, { status: 502 });
 }
