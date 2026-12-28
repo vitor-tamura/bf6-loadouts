@@ -28,12 +28,13 @@ export function FaixasDeDano({ faixas, maximo, distancia, compacta = false }: { 
   return (
     <div role="img" aria-label={`Tiros para matar: ${descricao}.`} className="relative">
       <div className={`flex w-full gap-[2px] ${compacta ? 'h-9' : 'h-[72px]'}`}>
-        {visiveis.map((f) => {
+        {/* A `key` é a posição: a faixa que muda de tamanho estica, em vez de dar lugar a outra. */}
+        {visiveis.map((f, i) => {
           const ate = Math.min(f.ate ?? maximo, maximo);
           const largura = posicao(ate, maximo) - posicao(f.de, maximo);
           const cor = corDaFaixa(f.tiros, menor, maior);
           return (
-            <div key={f.de} className="flex min-w-0 flex-col items-center justify-center overflow-hidden px-0.5 text-center" style={{ width: `${largura}%`, background: cor.fundo, color: cor.letra }}>
+            <div key={i} className="faixa-viva flex min-w-0 flex-col items-center justify-center overflow-hidden px-0.5 text-center" style={{ width: `${largura}%`, background: cor.fundo, color: cor.letra }}>
               <span className={`font-display leading-none font-bold tabular-nums ${compacta ? 'text-base' : 'text-2xl'}`}>{f.tiros}</span>
               {!compacta && largura > 11 && (
                 <span className="mt-0.5 truncate text-[12px] leading-tight tabular-nums">{f.tiros === 1 ? 'na hora' : `${numero(f.ttk)} ms`}</span>
@@ -55,7 +56,7 @@ export function FaixasDeDano({ faixas, maximo, distancia, compacta = false }: { 
       </div>
 
       {distancia !== undefined && (
-        <span aria-hidden className="pointer-events-none absolute -top-1 w-[2px]" style={{ left: `${posicao(distancia, maximo)}%`, height: 80, background: 'var(--text)', boxShadow: '0 0 0 1px rgb(0 0 0 / 0.5)' }} />
+        <span aria-hidden className="faixa-viva pointer-events-none absolute -top-1 w-[2px]" style={{ left: `${posicao(distancia, maximo)}%`, height: 80, background: 'var(--text)', boxShadow: '0 0 0 1px rgb(0 0 0 / 0.5)' }} />
       )}
     </div>
   );

@@ -1,7 +1,7 @@
 'use client';
 
 import { Hint } from '@/components/hint';
-import { Button, Card, Empty } from 'antd';
+import { Alert, Button, Card, Empty } from 'antd';
 import {
   useEffect,
   useLayoutEffect,
@@ -288,9 +288,7 @@ export function SlotsPanel({
   return (
     <>
     {/* Com um slot aberto o aviso vai para dentro dele, onde foi o clique. */}
-    <p role="status" className={aviso && !open ? 'card bevel-sm mb-2 px-3 py-2 text-[13px]' : 'sr-only'} style={aviso && !open ? { borderColor: 'var(--accent)' } : undefined}>
-      {open ? null : aviso}
-    </p>
+    {aviso && !open && <Alert key={aviso} type="warning" showIcon title={aviso} className="surge bevel-sm mb-2" />}
     <div
       ref={gridRef}
       className={
@@ -365,7 +363,8 @@ export function SlotsPanel({
             */}
             {index === panelAfter && mounted && (
               <div className="disclosure col-span-full" data-open={open === mounted}>
-                <div>
+                {/* A `key` faz a lista entrar de novo ao pular de um slot para outro da mesma linha. */}
+                <div key={mounted} className="surge">
                   <SlotOptions
                     slot={mounted}
                     weapon={weapon}
@@ -485,13 +484,9 @@ function SlotOptions({
             </span>
           )}
         </p>
-        {aviso && !motivos.length && (
-          <p role="status" className="mt-1 text-[13px] leading-snug font-medium" style={{ color: 'var(--accent)' }}>
-            {aviso}
-          </p>
-        )}
+        {aviso && !motivos.length && <Alert key={aviso} type="warning" showIcon title={aviso} className="surge bevel-sm mt-2" />}
         {motivos.map((motivo) => (
-          <p key={motivo} role="status" className="mt-1 text-[13px] leading-snug font-medium" style={{ color: 'var(--color-negative)' }}>
+          <p key={motivo} role="status" className="surge mt-1 text-[13px] leading-snug font-medium" style={{ color: 'var(--color-negative)' }}>
             {motivo}.
           </p>
         ))}

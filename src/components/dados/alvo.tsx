@@ -1,3 +1,6 @@
+'use client';
+
+import { motion } from 'motion/react';
 import { ALVO, type Impacto, type Parte, type Ponto } from '@/lib/mecanicas';
 
 /** Uma cor por parte: a mesma no alvo e na legenda. */
@@ -52,7 +55,15 @@ export function DanoNoCorpo({ dano, cabeca, membros }: { dano: number; cabeca: n
 }
 
 /** O alvo com os tiros de um pente. */
-export function Alvo({ impactos, mira, ateOTiro, distancia }: { impactos: Impacto[]; mira: Ponto[]; ateOTiro: number; distancia: number }) {
+export function Alvo({ impactos, mira, ateOTiro, distancia, disparo }: {
+  impactos: Impacto[];
+  mira: Ponto[];
+  ateOTiro: number;
+  distancia: number;
+  /** A rajada em curso: cada bala aparece no tempo dela. `null` mostra tudo parado. */
+  disparo: { rodada: number; tempos: number[] } | null;
+}) {
+  const duracao = disparo ? disparo.tempos[ateOTiro - 1] ?? 0 : 0;
   const visiveis = impactos.filter((i) => i.tiro <= ateOTiro);
   const caminho = mira.slice(0, ateOTiro);
   const ultimo = caminho.at(-1);
@@ -64,17 +75,25 @@ export function Alvo({ impactos, mira, ateOTiro, distancia }: { impactos: Impact
     <div className="relative">
       <svg viewBox={`${JANELA.x} ${JANELA.y} ${JANELA.l} ${JANELA.a}`} className="block w-full" style={{ background: 'var(--surface-raised)', maxHeight: 520 }} role="img" aria-label={`Alvo a ${distancia} metros com ${visiveis.filter((v) => v.parte !== 'fora').length} de ${visiveis.length} tiros acertados.`}>
         <Soldado preencher={(p) => (p === 'cabeca' ? 'color-mix(in oklab, var(--text) 20%, var(--surface))' : 'color-mix(in oklab, var(--text) 12%, var(--surface))')} />
-        <polyline points={caminho.map((p) => `${p.x},${-p.y}`).join(' ')} fill="none" stroke="var(--text)" strokeOpacity={0.55} strokeWidth={1} strokeLinejoin="round" />
+        <polyline key={`linha-${disparo?.rodada}`} className={disparo ? 'surge-seco' : undefined} style={disparo ? { animationDelay: `${duracao}ms` } : undefined} points={caminho.map((p) => `${p.x},${-p.y}`).join(' ')} fill="none" stroke="var(--text)" strokeOpacity={0.55} strokeWidth={1} strokeLinejoin="round" />
         {visiveis.map((p, i) => (
-          <circle key={i} cx={p.x} cy={-p.y} r={raio} fill={COR_DA_PARTE[p.parte]} fillOpacity={p.tiro === ateOTiro ? 1 : 0.8} stroke="var(--bg)" strokeWidth={0.6} />
+          <circle key={disparo ? `${disparo.rodada}-${i}` : i} className={disparo ? 'impacto' : 'traco-vivo'} style={disparo ? { animationDelay: `${disparo.tempos[p.tiro - 1]}ms` } : undefined} cx={p.x} cy={-p.y} r={raio} fill={COR_DA_PARTE[p.parte]} fillOpacity={p.tiro === ateOTiro ? 1 : 0.8} stroke="var(--bg)" strokeWidth={0.6} />
         ))}
         {ultimo && (
-          <g stroke="var(--text)" strokeWidth={1.3}>
-            <line x1={ultimo.x - 9} x2={ultimo.x - 3} y1={-ultimo.y} y2={-ultimo.y} />
-            <line x1={ultimo.x + 3} x2={ultimo.x + 9} y1={-ultimo.y} y2={-ultimo.y} />
-            <line x1={ultimo.x} x2={ultimo.x} y1={-ultimo.y - 9} y2={-ultimo.y - 3} />
-            <line x1={ultimo.x} x2={ultimo.x} y1={-ultimo.y + 3} y2={-ultimo.y + 9} />
-          </g>
+          <motion.g
+            key={`mira-${disparo?.rodada}`}
+            stroke="var(--text)"
+            strokeWidth={1.3}
+            initial={false}
+            // Na rajada a mira percorre o recuo; parada, desliza até o tiro escolhido.
+            animate={disparo && duracao ? { x: caminho.map((p) => p.x), y: caminho.map((p) => -p.y) } : { x: ultimo.x, y: -ultimo.y }}
+            transition={disparo && duracao ? { duration: duracao / 1000, times: caminho.map((_, i) => disparo.tempos[i] / duracao), ease: 'linear' } : { duration: 0.18 }}
+          >
+            <line x1={-9} x2={-3} y1={0} y2={0} />
+            <line x1={3} x2={9} y1={0} y2={0} />
+            <line x1={0} x2={0} y1={-9} y2={-3} />
+            <line x1={0} x2={0} y1={3} y2={9} />
+          </motion.g>
         )}
       </svg>
       {forade > 0 && (

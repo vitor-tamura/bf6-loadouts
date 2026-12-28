@@ -61,7 +61,7 @@ export function coresDoTema(light: boolean, palette?: SeasonPalette) {
 /** Iguais nos dois temas, para quem precisa delas fora dos tokens do antd. */
 export const CORES_FIXAS = { positivo: POSITIVO, negativo: NEGATIVO, info: INFO };
 
-export function antdTheme(light: boolean, palette?: SeasonPalette): ThemeConfig {
+export function antdTheme(light: boolean, palette?: SeasonPalette, movimento = true): ThemeConfig {
   const c = coresDoTema(light, palette);
 
   return {
@@ -98,8 +98,47 @@ export function antdTheme(light: boolean, palette?: SeasonPalette): ThemeConfig 
 
       controlHeight: 36,
       wireframe: false,
+
+      // Desligado para quem pediu menos movimento no sistema: encurtar pelo CSS
+      // deixava o Collapse esperando um fim de transição que quase não existia.
+      motion: movimento,
+
+      // O mesmo ritmo do CSS (`--ease-snap`, 220–260 ms): sem isto o Collapse e
+      // o Segmented se moviam num tempo e os cartões do site em outro.
+      motionDurationFast: '0.14s',
+      motionDurationMid: '0.22s',
+      motionDurationSlow: '0.3s',
+      motionEaseInOut: 'cubic-bezier(0.22, 1, 0.36, 1)',
+      motionEaseInOutCirc: 'cubic-bezier(0.22, 1, 0.36, 1)',
     },
     components: {
+      Button: {
+        // Letra escura sobre o destaque, como no resto do site.
+        primaryColor: light ? '#ffffff' : '#14170f',
+        primaryShadow: 'none',
+        defaultShadow: 'none',
+        defaultBg: 'transparent',
+      },
+      Collapse: {
+        headerBg: 'transparent',
+        contentBg: 'transparent',
+        headerPadding: '8px 0',
+        contentPadding: '0 0 12px',
+      },
+      Anchor: {
+        linkPaddingBlock: 10,
+        linkPaddingInlineStart: 0,
+      },
+      Table: {
+        headerBg: 'transparent',
+        headerColor: c.textDim,
+        headerSplitColor: 'transparent',
+        borderColor: c.borderSoft,
+        rowHoverBg: `color-mix(in oklab, ${c.accent} 7%, transparent)`,
+        colorBgContainer: 'transparent',
+        cellPaddingInlineSM: 0,
+      },
+      Statistic: { contentFontSize: 24, titleFontSize: 12 },
       Layout: {
         headerBg: 'transparent',
         bodyBg: 'transparent',

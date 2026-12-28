@@ -1,8 +1,9 @@
 'use client';
 
-import { Input, Select, Slider } from 'antd';
+import { Card, Empty, Input, Select, Slider } from 'antd';
 import Link from 'next/link';
-import { useEffect, useMemo, useState } from 'react';
+import { memo, useEffect, useMemo, useState } from 'react';
+import { Chip } from '@/components/chip';
 import { AppHeader } from '@/components/header';
 import { SeasonTag } from '@/components/season-tag';
 import { SiteFooter } from '@/components/site-footer';
@@ -12,6 +13,7 @@ import { CATEGORY_ORDER, WEAPONS_BY_ID } from '@/data/weapons';
 import type { WeaponCategory } from '@/data/types';
 import type { Faixa } from '@/lib/mecanicas';
 import { numero } from '@/lib/metricas';
+import { useReordenar } from '@/lib/usar-reordenar';
 import { BUILDER_PATH, LOADOUT_PARAM } from '@/lib/share';
 import { ESTILO_DO_SLIDER } from './blocos';
 import { FaixasDeDano } from './faixas-de-dano';
@@ -50,6 +52,15 @@ const semAcento = (t: string) => t.normalize('NFD').replace(/[\u0300-\u036f]/g, 
  */
 export function ListaDeDados({ linhas }: { linhas: LinhaDeDados[] }) {
   const [distancia, setDistancia] = useState(20);
+  /*
+    O controle anda na hora; a lista espera ele parar. Reordenar 69 armas a cada
+    passo do arraste engasgava, e ninguém lê um ranking que ainda está mudando.
+  */
+  const [distanciaDaLista, setDistanciaDaLista] = useState(distancia);
+  useEffect(() => {
+    const espera = setTimeout(() => setDistanciaDaLista(distancia), 170);
+    return () => clearTimeout(espera);
+  }, [distancia]);
   const [categoria, setCategoria] = useState<WeaponCategory | 'all'>('all');
   const [ordem, setOrdem] = useState<Ordem>('ttk');
   const [busca, setBusca] = useState('');
@@ -60,11 +71,20 @@ export function ListaDeDados({ linhas }: { linhas: LinhaDeDados[] }) {
     if (codigo) window.location.replace(`${BUILDER_PATH}?${LOADOUT_PARAM}=${codigo}`);
   }, []);
 
+  const contagem = useMemo(() => {
+    const total: Partial<Record<WeaponCategory | 'all', number>> = { all: linhas.length };
+    for (const l of linhas) {
+      const c = WEAPONS_BY_ID.get(l.id)!.category;
+      total[c] = (total[c] ?? 0) + 1;
+    }
+    return total;
+  }, [linhas]);
+
   const visiveis = useMemo(() => {
     const termo = semAcento(busca.trim());
     const nome = (l: LinhaDeDados) => WEAPONS_BY_ID.get(l.id)!.name;
     const valor: Record<Exclude<Ordem, 'nome'>, (l: LinhaDeDados) => number> = {
-      ttk: (l) => naDistancia(l, distancia).ttk,
+      ttk: (l) => naDistancia(l, distanciaDaLista).ttk,
       recuo: (l) => l.recuo,
       mira: (l) => l.tempoMira,
       pente: (l) => -l.pente,
@@ -73,7 +93,9 @@ export function ListaDeDados({ linhas }: { linhas: LinhaDeDados[] }) {
     return linhas
       .filter((l) => (categoria === 'all' || WEAPONS_BY_ID.get(l.id)!.category === categoria) && semAcento(nome(l)).includes(termo))
       .sort((x, y) => (ordem === 'nome' ? 0 : valor[ordem](x) - valor[ordem](y)) || nome(x).localeCompare(nome(y), 'pt-BR'));
-  }, [linhas, busca, categoria, ordem, distancia]);
+  }, [linhas, busca, categoria, ordem, distanciaDaLista]);
+
+  const ordenada = useReordenar<HTMLOListElement>(visiveis);
 
   return (
     <div className="min-h-dvh">
@@ -94,24 +116,50 @@ export function ListaDeDados({ linhas }: { linhas: LinhaDeDados[] }) {
           </div>
           <div className="scroll-x mt-2 flex gap-1.5 pb-1">
             {(['all', ...CATEGORY_ORDER.filter((c) => c !== 'melee')] as const).map((c) => (
-              <button key={c} type="button" aria-pressed={categoria === c} onClick={() => setCategoria(c)} className="chip bevel-sm touch shrink-0 px-3 text-[13px]" style={{ background: categoria === c ? 'var(--accent)' : 'var(--surface-raised)', color: categoria === c ? '#0b0b0e' : 'var(--text-soft)', border: '1px solid var(--border)', fontWeight: categoria === c ? 600 : 500 }}>
+              <Chip key={c} active={categoria === c} onClick={() => setCategoria(c)} count={contagem[c] ?? 0}>
                 {c === 'all' ? 'Todas' : SHORT_CATEGORY_NAMES[c]}
-              </button>
+              </Chip>
             ))}
           </div>
         </div>
 
-        {!visiveis.length && <p className="card bevel p-4 text-sm">Nenhuma arma com esse nome{categoria === 'all' ? '' : ` em ${CATEGORY_NAMES[categoria]}`}.</p>}
+        {!visiveis.length && (
+          <Card className="card bevel" style={{ borderColor: 'var(--border-soft)' }}>
+            <Empty description={`Nenhuma arma com esse nome${categoria === 'all' ? '' : ` em ${CATEGORY_NAMES[categoria]}`}.`} />
+          </Card>
+        )}
 
-        <ol className="space-y-2">
-          {visiveis.map((l) => {
-            const weapon = WEAPONS_BY_ID.get(l.id)!;
-            const f = naDistancia(l, distancia);
-            return (
-              <li key={l.id}>
-                <Link href={`/armas/${l.id}/`} className="card bevel grid items-center gap-x-4 gap-y-2 p-2.5 sm:p-3 md:grid-cols-[210px_minmax(0,1fr)_230px]">
+        <ol ref={ordenada} className="space-y-2">
+          {visiveis.map((l) => (
+            <li key={l.id} data-mover={l.id}>
+              <Linha linha={l} faixa={naDistancia(l, distanciaDaLista)} distancia={distanciaDaLista} />
+            </li>
+          ))}
+        </ol>
+        <SiteFooter note="Armas com as peças de fábrica, contra 100 de vida, com todos os tiros no peito. Nas escopetas, com todos os chumbos acertando." />
+      </main>
+    </div>
+  );
+}
+
+/**
+ * Uma arma da lista.
+ *
+ * O texto da distância é a única coisa que muda enquanto se arrasta o controle;
+ * a régua e a foto, separadas em `Regua` e memorizadas, ficam como estão.
+ */
+const Linha = memo(function Linha({ linha: l, faixa: f, distancia }: { linha: LinhaDeDados; faixa: Faixa; distancia: number }) {
+  const weapon = WEAPONS_BY_ID.get(l.id)!;
+  return (
+                <Link href={`/armas/${l.id}/`} className="surge-ao-rolar block">
+                  <Card
+                    variant="outlined"
+                    className="card card-solido bevel"
+                    style={{ borderColor: 'var(--border-soft)' }}
+                    classNames={{ body: 'grid items-center gap-x-4 gap-y-2 p-2.5! sm:p-3! md:grid-cols-[210px_minmax(0,1fr)_230px]' }}
+                  >
                   <span className="flex items-center gap-3 md:block">
-                    <WeaponPreview weapon={weapon} className="w-[120px] shrink-0 md:w-full" />
+                    <Foto weapon={weapon} className="w-[120px] shrink-0 md:w-full" />
                     <span className="min-w-0 md:mt-1 md:block">
                       <span className="flex items-center gap-2"><span className="font-display text-xl leading-tight font-semibold">{weapon.name}</span><SeasonTag season={weapon.season} size="sm" /></span>
                       <span className="block text-[12px]" style={{ color: 'var(--text-dim)' }}>{SHORT_CATEGORY_NAMES[weapon.category]}</span>
@@ -119,9 +167,9 @@ export function ListaDeDados({ linhas }: { linhas: LinhaDeDados[] }) {
                   </span>
                   <span className="block min-w-0">
                     <span className="mb-1 block text-sm" style={{ color: 'var(--text-soft)' }}>
-                      A {distancia} m: <strong style={{ color: 'var(--text)' }}>{f.tiros} {f.tiros === 1 ? 'tiro' : 'tiros'}{f.tiros > 1 && `, ${numero(f.ttk)} ms`}</strong>
+                      A {distancia} m: <strong key={`${f.tiros}-${f.ttk}`} className="valor-vivo" style={{ color: 'var(--text)' }}>{f.tiros} {f.tiros === 1 ? 'tiro' : 'tiros'}{f.tiros > 1 && `, ${numero(f.ttk)} ms`}</strong>
                     </span>
-                    <FaixasDeDano faixas={l.faixas} maximo={100} compacta />
+                    <Regua faixas={l.faixas} maximo={100} compacta />
                   </span>
                   <span className="grid grid-cols-4 gap-x-3 gap-y-1 text-[12px] md:grid-cols-2" style={{ color: 'var(--text-dim)' }}>
                     {[
@@ -133,13 +181,10 @@ export function ListaDeDados({ linhas }: { linhas: LinhaDeDados[] }) {
                       <span key={nome}>{nome}<span className="block text-[15px] leading-tight font-semibold tabular-nums" style={{ color: 'var(--text)' }}>{v}</span></span>
                     ))}
                   </span>
+                  </Card>
                 </Link>
-              </li>
-            );
-          })}
-        </ol>
-        <SiteFooter note="Armas com as peças de fábrica, contra 100 de vida, com todos os tiros no peito. Nas escopetas, com todos os chumbos acertando." />
-      </main>
-    </div>
   );
-}
+});
+
+const Regua = memo(FaixasDeDano);
+const Foto = memo(WeaponPreview);

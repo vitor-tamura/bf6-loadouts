@@ -1,7 +1,7 @@
 'use client';
 
-import { Segmented, Slider } from 'antd';
-import Link from 'next/link';
+import { Alert, Anchor, Button, Checkbox, Segmented, Slider, Table } from 'antd';
+import { animate, AnimatePresence, motion, useReducedMotion } from 'motion/react';
 import { useSearchParams } from 'next/navigation';
 import { Suspense, useEffect, useMemo, useRef, useState } from 'react';
 import { AppHeader } from '@/components/header';
@@ -17,7 +17,8 @@ import {
   tempoParaMatar, tirosParaMatar, treinar, type MecanicaDaArma, type Postura, type Tabelas,
 } from '@/lib/mecanicas';
 import type { Quesito } from '@/lib/mecanicas-dados';
-import { EXTRAS, GRUPOS_DE_METRICA, METRICAS, mudancas, numero } from '@/lib/metricas';
+import { useDesktop } from '@/lib/media';
+import { EXTRAS, GRUPOS_DE_METRICA, METRICAS, mudancas, numero, type Metrica } from '@/lib/metricas';
 import { BUILDER_PATH, decodeLoadout, encodeLoadout, LOADOUT_PARAM } from '@/lib/share';
 import { Alvo, COR_DA_PARTE, DanoNoCorpo } from './alvo';
 import { BOM, RUIM, Destaque, Entenda, ESTILO_DO_SLIDER, Forte, Secao } from './blocos';
@@ -136,6 +137,40 @@ function Conteudo({ id, mecanica, tabelas, fabrica, quesitos, inicial }: Props &
     };
   }, [a, postura, movendo, distancia, controle, tiros]);
 
+  /*
+    A rajada no alvo na cadência da arma: 900 RPM soa diferente de 600, e é aqui
+    que se vê. Arma lenta é acelerada para caber em dois segundos e meio.
+  */
+  const desktop = useDesktop();
+  const semMovimento = useReducedMotion() ?? false;
+  const [disparando, setDisparando] = useState(false);
+  const tempos = useMemo(() => {
+    const reais = Array.from({ length: tiros }, (_, i) => tempoParaMatar(a, i + 1));
+    const escala = Math.min(1, 2500 / Math.max(1, reais[tiros - 1]));
+    return reais.map((t) => Math.round(t * escala));
+  }, [a, tiros]);
+  useEffect(() => {
+    if (!disparando) return;
+    const fim = setTimeout(() => setDisparando(false), tempos[tempos.length - 1] + 400);
+    return () => clearTimeout(fim);
+  }, [disparando, semente, tempos]);
+  /*
+    Rolagem quadro a quadro, e não a `smooth` do navegador: a barra de seções
+    traz o item ativo para a vista enquanto a página passa, e isso cortava a
+    rolagem nativa no meio do caminho.
+  */
+  function irParaAsPecas() {
+    if (!painel.current) return;
+    const destino = window.scrollY + painel.current.getBoundingClientRect().top - (desktop ? 104 : 142);
+    if (semMovimento) window.scrollTo(0, destino);
+    else animate(window.scrollY, destino, { duration: 0.7, ease: [0.22, 1, 0.36, 1], onUpdate: (y) => window.scrollTo(0, y) });
+  }
+  function atirar() {
+    setSemente((v) => v + 1);
+    setTiro(tiros);
+    setDisparando(!semMovimento);
+  }
+
   const pecas = loadoutAttachments(montagem, weapon);
   const pontos = pecas.reduce((t, p) => t + attachmentCost(p, weapon), 0);
   const total = mudancas(base, a);
@@ -159,17 +194,26 @@ function Conteudo({ id, mecanica, tabelas, fabrica, quesitos, inicial }: Props &
     <div className="min-h-dvh">
       <AppHeader subtitle={`${weapon.name}, por dentro`} />
       <main className="mx-auto max-w-[1600px] px-3 py-3">
-        <nav aria-label="Seções da ficha" className="scroll-x mb-3 flex gap-1.5 pb-1">
-          <Link href="/armas/" className="chip bevel-sm touch inline-flex shrink-0 items-center px-3 text-[13px]" style={{ border: '1px solid var(--border)', color: 'var(--text-soft)' }}>← Todas</Link>
-          {SECOES.map((s) => (
-            <a key={s.id} href={`#${s.id}`} className="chip bevel-sm touch inline-flex shrink-0 items-center px-3 text-[13px]" style={{ background: 'var(--surface-raised)', border: '1px solid var(--border)' }}>{s.nome}</a>
-          ))}
-        </nav>
+        {/* Grudada sob o cabeçalho: marca onde a leitura está e leva a qualquer parte. */}
+        <div
+          className="sticky top-[86px] z-20 -mx-3 mb-3 flex items-center gap-3 border-b px-3 backdrop-blur lg:top-[45px]"
+          style={{ background: 'color-mix(in oklab, var(--bg) 90%, transparent)', borderColor: 'var(--border-soft)' }}
+        >
+          <Button type="text" href="/armas/" className="touch shrink-0 px-2" style={{ color: 'var(--text-soft)' }}>← Todas</Button>
+          <Anchor
+            direction="horizontal"
+            affix={false}
+            replace
+            targetOffset={desktop ? 100 : 138}
+            className="min-w-0 flex-1"
+            items={SECOES.map((secao) => ({ key: secao.id, href: `#${secao.id}`, title: secao.nome }))}
+          />
+        </div>
 
         <div className="grid gap-3 lg:grid-cols-[minmax(0,1fr)_minmax(330px,390px)] [&>*]:min-w-0">
           <div className="space-y-3">
             {/* ------------------------------------------------ Resumo */}
-            <section id="resumo" className="card bevel scroll-mt-28 p-3 sm:p-4">
+            <section id="resumo" className="card bevel scroll-mt-[146px] lg:scroll-mt-[108px] p-3 sm:p-4">
               <div className="grid items-center gap-3 md:grid-cols-[minmax(0,5fr)_minmax(0,6fr)]">
                 <div>
                   <div className="flex items-start gap-2">
@@ -235,7 +279,7 @@ function Conteudo({ id, mecanica, tabelas, fabrica, quesitos, inicial }: Props &
             >
               <div className="grid gap-4 md:grid-cols-[minmax(0,460px)_minmax(0,1fr)]">
                 <div>
-                  <Alvo impactos={treino.impactos} mira={treino.mira} ateOTiro={tiro} distancia={distancia} />
+                  <Alvo impactos={treino.impactos} mira={treino.mira} ateOTiro={tiro} distancia={distancia} disparo={disparando ? { rodada: semente, tempos } : null} />
                   <Legenda />
                 </div>
                 <div className="space-y-3">
@@ -243,7 +287,7 @@ function Conteudo({ id, mecanica, tabelas, fabrica, quesitos, inicial }: Props &
                   <Controle nome="Você está"><Segmented block value={movendo ? 'm' : 'p'} onChange={(v) => setMovendo(v === 'm')} options={[{ value: 'p', label: 'Parado' }, { value: 'm', label: 'Andando' }]} /></Controle>
                   <Controle nome="Puxando a mira para baixo"><Segmented block vertical value={controle} onChange={(v) => setControle(v as number)} options={CONTROLES} /></Controle>
                   {a.temApoio && <Controle nome="Bipé"><Segmented block value={apoiada ? 's' : 'n'} onChange={(v) => setApoiada(v === 's')} options={[{ value: 'n', label: 'Solto' }, { value: 's', label: 'Apoiado' }]} /></Controle>}
-                  <button type="button" onClick={() => { setSemente((v) => v + 1); setTiro(tiros); }} className="bevel-sm touch w-full px-3 text-sm font-semibold" style={{ background: 'var(--accent)', color: '#0b0b0e' }}>Atirar de novo</button>
+                  <Button type="primary" block onClick={atirar} className="bevel-sm touch font-semibold!">Atirar de novo</Button>
                 </div>
               </div>
               <ControleDeDistancia valor={distancia} maximo={maximo} aoMudar={setDistancia} />
@@ -379,37 +423,57 @@ function Conteudo({ id, mecanica, tabelas, fabrica, quesitos, inicial }: Props &
             {/* ------------------------------------------------ Números */}
             <Secao id="numeros" pergunta="Todos os números" resposta={alterada ? 'A arma de fábrica ao lado da sua montagem. Verde ajuda, vermelho atrapalha.' : 'A arma de fábrica. Troque uma peça para ver o que muda.'}>
               {alterada && (
-                <label className="touch mb-1 inline-flex cursor-pointer items-center gap-2 text-sm">
-                  <input type="checkbox" checked={soDiferentes} onChange={(e) => setSoDiferentes(e.target.checked)} style={{ accentColor: 'var(--accent)', width: 18, height: 18 }} />
-                  Mostrar só o que mudou
-                </label>
+                <div className="touch flex items-center">
+                  <Checkbox checked={soDiferentes} onChange={(e) => setSoDiferentes(e.target.checked)}>Mostrar só o que mudou</Checkbox>
+                </div>
               )}
-              {GRUPOS_DE_METRICA.map((grupo) => {
+              {GRUPOS_DE_METRICA.map((grupo, ordem) => {
                 const linhas = METRICAS.filter((m) => m.grupo === grupo.id && m.valor(a) !== null && (!soDiferentes || !alterada || total.some((t) => t.metrica.id === m.id)));
                 if (!linhas.length) return null;
                 return (
                   <div key={grupo.id} className="mt-3">
                     <h3 className="font-display text-lg font-semibold">{grupo.nome}</h3>
-                    <table className="w-full text-sm">
-                      <thead className="sr-only"><tr><th>Número</th>{alterada && <th>De fábrica</th>}<th>{alterada ? 'Sua montagem' : 'Valor'}</th></tr></thead>
-                      <tbody>
-                        {linhas.map((m) => {
-                          const v = m.valor(a)!;
-                          const b = m.valor(base);
-                          const mudou = total.find((t) => t.metrica.id === m.id);
-                          return (
-                            <tr key={m.id} className="border-t align-top" style={{ borderColor: 'var(--border-soft)' }}>
-                              <th scope="row" className="py-2 pr-3 text-left font-normal">
-                                <span className="font-medium">{m.nome}</span>
-                                <span className="block text-[12px] leading-snug" style={{ color: 'var(--text-dim)' }}>{m.explica}</span>
-                              </th>
-                              {alterada && <td className="w-px py-2 pr-4 text-right whitespace-nowrap tabular-nums" style={{ color: 'var(--text-dim)' }}>{b === null ? '' : mudou ? m.texto(b) : ''}</td>}
-                              <td className="w-px py-2 text-right font-semibold whitespace-nowrap tabular-nums" style={{ color: mudou ? (mudou.melhora ? BOM : RUIM) : undefined }}>{m.texto(v)}</td>
-                            </tr>
-                          );
-                        })}
-                      </tbody>
-                    </table>
+                    <Table<Metrica>
+                      size="small"
+                      rowKey="id"
+                      pagination={false}
+                      tableLayout="fixed"
+                      showHeader={alterada && ordem === 0}
+                      dataSource={linhas}
+                      columns={[
+                        {
+                          title: '',
+                          rowScope: 'row',
+                          render: (_, m) => (
+                            <>
+                              <span className="font-medium" style={{ color: 'var(--text)' }}>{m.nome}</span>
+                              <span className="block text-[12px] leading-snug font-normal" style={{ color: 'var(--text-dim)' }}>{m.explica}</span>
+                            </>
+                          ),
+                        },
+                        ...(alterada
+                          ? [{
+                              title: 'De fábrica',
+                              align: 'right' as const,
+                              width: 92,
+                              render: (_: unknown, m: Metrica) => {
+                                const b = m.valor(base);
+                                return <span className="whitespace-nowrap tabular-nums" style={{ color: 'var(--text-dim)' }}>{b !== null && total.some((t) => t.metrica.id === m.id) ? m.texto(b) : ''}</span>;
+                              },
+                            }]
+                          : []),
+                        {
+                          title: 'Agora',
+                          align: 'right',
+                          width: 104,
+                          render: (_, m) => {
+                            const texto = m.texto(m.valor(a)!);
+                            const mudou = total.find((t) => t.metrica.id === m.id);
+                            return <span key={texto} className="valor-vivo font-semibold whitespace-nowrap tabular-nums" style={{ color: mudou ? (mudou.melhora ? BOM : RUIM) : undefined }}>{texto}</span>;
+                          },
+                        },
+                      ]}
+                    />
                   </div>
                 );
               })}
@@ -418,29 +482,40 @@ function Conteudo({ id, mecanica, tabelas, fabrica, quesitos, inicial }: Props &
           </div>
 
           {/* -------------------------------------------------- Montagem */}
-          <aside ref={painel} id="pecas" className="scroll-mt-28 lg:sticky lg:top-[76px] lg:max-h-[calc(100dvh-88px)] lg:self-start lg:overflow-y-auto">
+          <aside ref={painel} id="pecas" className="scroll-mt-[146px] lg:sticky lg:top-[104px] lg:max-h-[calc(100dvh-116px)] lg:self-start lg:overflow-y-auto">
             <div className="card bevel p-3">
               <h2 className="font-display text-xl leading-tight font-semibold">Troque uma peça e veja mudar</h2>
               <p className="mt-0.5 mb-3 text-[13px] leading-snug" style={{ color: 'var(--text-soft)' }}>O efeito de cada opção é medido sobre a montagem de agora.</p>
-              {alterada && (
-                <div className="mb-3 border-b pb-3" style={{ borderColor: 'var(--border-soft)' }}>
-                  <p className="mb-1.5 text-[13px] font-medium">Sua montagem contra a de fábrica</p>
-                  <Efeitos lista={total} extras={a.extras.filter((e) => EXTRAS[e]?.bom)} />
-                  <div className="mt-2 flex gap-2">
-                    <Link href={link} className="bevel-sm touch inline-flex flex-1 items-center justify-center px-3 text-sm font-semibold" style={{ background: 'var(--accent)', color: '#0b0b0e' }}>Levar para o montador</Link>
-                    <button type="button" onClick={() => { mudar(fabrica, null); setApoiada(false); }} className="bevel-sm touch px-3 text-sm" style={{ border: '1px solid var(--border)' }}>De fábrica</button>
-                  </div>
-                </div>
-              )}
-              <p role="status" className={aviso ? 'mb-2 px-2 py-1.5 text-[13px]' : 'sr-only'} style={aviso ? { background: 'var(--border-soft)' } : undefined}>{aviso}</p>
+              <AnimatePresence initial={false}>
+                {alterada && (
+                  <motion.div
+                    key="resumo"
+                    className="overflow-hidden"
+                    initial={{ height: 0, opacity: 0 }}
+                    animate={{ height: 'auto', opacity: 1 }}
+                    exit={{ height: 0, opacity: 0 }}
+                    transition={{ duration: semMovimento ? 0 : 0.3, ease: [0.22, 1, 0.36, 1] }}
+                  >
+                    <div className="mb-3 border-b pb-3" style={{ borderColor: 'var(--border-soft)' }}>
+                      <p className="mb-1.5 text-[13px] font-medium">Sua montagem contra a de fábrica</p>
+                      <Efeitos lista={total} extras={a.extras.filter((e) => EXTRAS[e]?.bom)} />
+                      <div className="mt-2 flex gap-2">
+                        <Button type="primary" href={link} className="bevel-sm touch flex-1 font-semibold!">Levar para o montador</Button>
+                        <Button onClick={() => { mudar(fabrica, null); setApoiada(false); }} className="bevel-sm touch">De fábrica</Button>
+                      </div>
+                    </div>
+                  </motion.div>
+                )}
+              </AnimatePresence>
+              {aviso && <Alert key={aviso} type="warning" showIcon title={aviso} className="surge bevel-sm mb-2" />}
               <EditorDePecas weapon={weapon} mecanica={mecanica} tabelas={tabelas} montagem={montagem} atual={a} pontos={pontos} saldo={budgetFor(weapon.category)} aoMudar={mudar} />
             </div>
           </aside>
         </div>
         <SiteFooter />
         {/* No celular as peças ficam depois da ficha; o atalho acompanha a rolagem. */}
-        <div className="fixed right-3 bottom-[max(12px,env(safe-area-inset-bottom))] z-20 lg:hidden" hidden={painelNaTela}>
-          <a href="#pecas" className="bevel-sm touch flex items-center px-4 text-sm font-semibold" style={{ background: 'var(--accent)', color: '#0b0b0e' }}>Trocar peças</a>
+        <div className="atalho fixed right-3 bottom-[max(12px,env(safe-area-inset-bottom))] z-20 lg:hidden" data-oculto={painelNaTela} inert={painelNaTela}>
+          <Button type="primary" onClick={irParaAsPecas} className="bevel-sm touch font-semibold!">Trocar peças</Button>
         </div>
       </main>
     </div>

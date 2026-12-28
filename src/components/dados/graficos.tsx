@@ -69,11 +69,11 @@ export function LinhaPorTiro({ linhas, tiro, unidade, descricao, marca }: { linh
             <text x={L - m.d} y={y(marca.valor) - 5} textAnchor="end" fontSize={12} fill="var(--text-soft)">{marca.nome}</text>
           </g>
         )}
-        <line x1={x(tiro - 1)} x2={x(tiro - 1)} y1={m.t} y2={A - m.b} stroke="var(--text-soft)" strokeWidth={1} />
+        <line className="traco-vivo" style={{ transform: `translateX(${x(tiro - 1)}px)` }} x1={0} x2={0} y1={m.t} y2={A - m.b} stroke="var(--text-soft)" strokeWidth={1} />
         {linhas.map((l) => (
           <g key={l.nome}>
-            <polyline points={l.valores.map((v, i) => `${x(i)},${y(v)}`).join(' ')} fill="none" stroke={l.cor} strokeWidth={2.5} strokeLinejoin="round" strokeDasharray={l.tracejada ? '6 5' : undefined} />
-            {l.valores[tiro - 1] !== undefined && <circle cx={x(tiro - 1)} cy={y(l.valores[tiro - 1])} r={4.5} fill={l.cor} stroke="var(--bg)" strokeWidth={1.5} />}
+            <path className="traco-vivo" d={`M${l.valores.map((v, i) => `${x(i).toFixed(1)} ${y(v).toFixed(1)}`).join('L')}`} fill="none" stroke={l.cor} strokeWidth={2.5} strokeLinejoin="round" strokeDasharray={l.tracejada ? '6 5' : undefined} />
+            {l.valores[tiro - 1] !== undefined && <circle className="traco-vivo" cx={x(tiro - 1)} cy={y(l.valores[tiro - 1])} r={4.5} fill={l.cor} stroke="var(--bg)" strokeWidth={1.5} />}
           </g>
         ))}
       </svg>
@@ -95,8 +95,8 @@ export function LequeDoRecuo({ recuo }: { recuo: GrupoDeRecuo }) {
     <figure className="min-w-0">
       <svg viewBox="-110 -112 220 134" className="mx-auto block w-full max-w-[280px]" role="img" aria-label={`Cada tiro empurra a mira ${lado}, variando ${numero(recuo.variacao)} graus para cada lado.`}>
         <line x1={0} x2={0} y1={0} y2={-R - 8} stroke="var(--border)" strokeDasharray="3 4" />
-        <path d={`M0 0 L${a.x} ${a.y} A${R} ${R} 0 0 1 ${b.x} ${b.y} Z`} fill="var(--accent)" fillOpacity={0.22} stroke="var(--accent)" strokeOpacity={0.6} />
-        <line x1={0} y1={0} x2={c.x} y2={c.y} stroke="var(--accent)" strokeWidth={3.5} strokeLinecap="round" />
+        <path className="traco-vivo" d={`M0 0 L${a.x} ${a.y} A${R} ${R} 0 0 1 ${b.x} ${b.y} Z`} fill="var(--accent)" fillOpacity={0.22} stroke="var(--accent)" strokeOpacity={0.6} />
+        <path className="traco-vivo" d={`M0 0 L${c.x} ${c.y}`} stroke="var(--accent)" strokeWidth={3.5} strokeLinecap="round" />
         <circle r={5} fill="var(--text)" />
         <text y={17} textAnchor="middle" fontSize={12} fill="var(--text-dim)">sua mira</text>
       </svg>
@@ -120,7 +120,7 @@ export function ConesNoAlvo({ cones, distancia }: { cones: { nome: string; graus
           <figure key={c.nome} className="bevel-sm min-w-0 p-2" style={{ background: 'var(--surface-raised)' }}>
             <svg viewBox="-90 -90 180 180" className="mx-auto block w-full max-w-[170px]" role="img" aria-label={`${c.nome}: a bala cai a até ${numero(raio)} cm da mira.`}>
               <circle r={cabeca} fill="color-mix(in oklab, var(--text) 26%, transparent)" />
-              <circle r={cabe ? Math.max(raio, 1.2) : 88} fill={c.cor} fillOpacity={0.2} stroke={c.cor} strokeWidth={2.5} strokeDasharray={cabe ? undefined : '5 5'} />
+              <circle className="traco-vivo" r={cabe ? Math.max(raio, 1.2) : 88} fill={c.cor} fillOpacity={0.2} stroke={c.cor} strokeWidth={2.5} strokeDasharray={cabe ? undefined : '5 5'} />
               <circle r={1.6} fill="var(--text)" />
             </svg>
             <figcaption className="mt-1 text-center">
@@ -148,10 +148,10 @@ export function BarrasDeTempo({ itens }: { itens: { nome: string; explica: strin
               <span className="min-w-0 text-sm">
                 {i.nome} <span className="text-[12px]" style={{ color: 'var(--text-dim)' }}>{i.explica}</span>
               </span>
-              <span className="font-display shrink-0 text-lg leading-none font-semibold tabular-nums" style={{ color: mudou ? (i.valor! < i.fabrica! ? BOM : RUIM) : undefined }}>{i.texto}</span>
+              <span key={i.texto} className="valor-vivo font-display shrink-0 text-lg leading-none font-semibold tabular-nums" style={{ color: mudou ? (i.valor! < i.fabrica! ? BOM : RUIM) : undefined }}>{i.texto}</span>
             </div>
             <div className="relative h-3" style={{ background: 'var(--border-soft)' }}>
-              <span className="absolute inset-y-0 left-0 transition-[width] duration-300" style={{ width: `${(i.valor! / maximo) * 100}%`, background: 'var(--accent)' }} />
+              <span className="absolute inset-y-0 left-0 transition-[width] duration-300 ease-[var(--ease-snap)]" style={{ width: `${(i.valor! / maximo) * 100}%`, background: 'var(--accent)' }} />
               {mudou && <span aria-hidden className="absolute -inset-y-0.5 w-[3px]" style={{ left: `calc(${(i.fabrica! / maximo) * 100}% - 1.5px)`, background: 'var(--text)' }} />}
             </div>
           </li>

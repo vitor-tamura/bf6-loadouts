@@ -280,14 +280,14 @@ function BuilderPage() {
                   {indiceDeMecanicas.includes(weapon.id) && (
                   <Link
                     href={`/armas/${weapon.id}/?${LOADOUT_PARAM}=${encodeLoadout(loadout)}`}
-                    className="bevel-sm touch mb-3 flex items-center justify-between gap-3 px-3 py-2 text-sm"
+                    className="vai bevel-sm touch mb-3 flex items-center justify-between gap-3 px-3 py-2 text-sm"
                     style={{ background: 'color-mix(in oklab, var(--accent) 12%, var(--surface-raised))', border: '1px solid var(--accent)' }}
                   >
                     <span>
                       <strong>Entenda esta montagem</strong>
                       <span className="block text-[12px]" style={{ color: 'var(--text-soft)' }}>Recuo, alvo de treino e o efeito exato de cada peça</span>
                     </span>
-                    <span aria-hidden style={{ color: 'var(--accent)' }}>▸</span>
+                    <span aria-hidden className="vai__seta" style={{ color: 'var(--accent)' }}>▸</span>
                   </Link>
                   )}
                   <BudgetBar budget={budget} />

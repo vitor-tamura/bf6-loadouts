@@ -353,7 +353,7 @@
   .chip,
   .chip::before,
   .stat-track {
-    transition-property: filter, background-color, color, border-color, box-shadow, opacity, transform;
+    transition-property: filter, background-color, color, border-color, box-shadow, opacity, transform, scale, translate;
     transition-duration: 220ms;
     transition-timing-function: var(--ease-in);
   }
@@ -822,6 +822,209 @@ figure canvas {
     color 320ms var(--ease-out),
     fill 320ms var(--ease-out),
     stroke 320ms var(--ease-out) !important;
+}
+
+/* ------------------------------------------------------------------ *
+ * Movimento dos componentes.
+ *
+ * Tudo usa `scale` e `translate`, e não `transform`: são propriedades à
+ * parte, então não brigam com o `transform` que o Motion e o antd escrevem.
+ * ------------------------------------------------------------------ */
+
+/* O botão cede sob o dedo. Cartão grande cede menos, ou parece que a tela
+   inteira afundou. Fora de camada, para valer também sobre o botão do antd. */
+button:not(:disabled, [aria-disabled='true']):active,
+a.ant-btn:active,
+a.bevel-sm:active,
+.ant-tag-checkable:active {
+  scale: 0.97;
+}
+
+.card:is(button, a):active,
+a:active > .card {
+  scale: 0.99;
+}
+
+/* Cartão de lista que se reordena: opaco, para um não aparecer através do outro. */
+.card-solido.card-solido {
+  background-color: var(--surface);
+}
+
+a:hover > .card-solido.card-solido {
+  background-color: var(--surface-raised);
+}
+
+/* A foto cresce dentro do quadro: o cartão responde sem sair do lugar. */
+a > .card img,
+.tile svg {
+  transition: scale 320ms var(--ease-snap);
+}
+
+@media (hover: hover) {
+  a:hover > .card img {
+    scale: 1.045;
+  }
+
+  .tile:not(:disabled, [aria-disabled='true']):hover svg {
+    scale: 1.12;
+  }
+
+  .linha-de-peca .ant-collapse-header:hover .seta,
+  .ant-collapse-header:hover > .ant-collapse-expand-icon .seta {
+    translate: 3px 0;
+  }
+
+  .vai:hover .vai__seta {
+    translate: 5px 0;
+  }
+}
+
+.vai__seta {
+  transition: translate 220ms var(--ease-snap);
+}
+
+/* Seta de accordion. */
+.seta {
+  display: inline-block;
+  color: var(--accent);
+  transition:
+    rotate 260ms var(--ease-snap),
+    translate 220ms var(--ease-snap);
+}
+
+.seta[data-aberta='true'] {
+  rotate: 90deg;
+}
+
+/* Linha do accordion de peças: separador e realce, que o `ghost` do antd tira. */
+.linha-de-peca.linha-de-peca {
+  border-top: 1px solid var(--border-soft);
+}
+
+.linha-de-peca .ant-collapse-header {
+  align-items: center !important;
+  transition: background-color 220ms var(--ease-snap);
+}
+
+@media (hover: hover) {
+  .linha-de-peca .ant-collapse-header:hover {
+    background-color: color-mix(in oklab, var(--accent) 7%, transparent);
+  }
+}
+
+.linha-de-peca .ant-collapse-title {
+  min-width: 0;
+}
+
+/* Entrada curta de quem acaba de aparecer: aviso, etiqueta de efeito, lista. */
+@keyframes surge {
+  from {
+    opacity: 0;
+    translate: 0 6px;
+  }
+}
+
+.surge {
+  animation: surge 260ms var(--ease-snap) both;
+}
+
+.surge-seco {
+  animation: fade-in 240ms var(--ease-out) both;
+}
+
+/* Número que acabou de mudar. Começa meio visível: quem arrasta um controle
+   troca o valor várias vezes por segundo, e do zero ele piscaria. */
+@keyframes valor-vivo {
+  from {
+    opacity: 0.35;
+    translate: 0 4px;
+  }
+}
+
+.valor-vivo {
+  display: inline-block;
+  animation: valor-vivo 220ms var(--ease-snap);
+}
+
+.valor-vivo.block {
+  display: block;
+}
+
+/*
+ * Bloco que chega conforme a página rola.
+ *
+ * Ligado à rolagem, sem JavaScript: onde o navegador não conhece `view()`, o
+ * bloco simplesmente está lá. A faixa termina 140 px depois de ele entrar, para
+ * nada ficar apagado parado no pé da tela.
+ */
+@supports (animation-timeline: view()) {
+  @media (prefers-reduced-motion: no-preference) {
+    .surge-ao-rolar {
+      animation: surge-ao-rolar linear both;
+      animation-timeline: view();
+      animation-range: entry 0px entry 140px;
+    }
+  }
+}
+
+@keyframes surge-ao-rolar {
+  from {
+    opacity: 0.2;
+    translate: 0 26px;
+  }
+}
+
+/* Desenho que muda de forma: linha, cone, ponto e régua vão até o valor novo.
+   `d` ainda não anima no Safari; lá a linha troca direto. */
+.traco-vivo {
+  transition:
+    d 320ms var(--ease-snap),
+    r 320ms var(--ease-snap),
+    cx 180ms var(--ease-snap),
+    cy 180ms var(--ease-snap),
+    transform 180ms var(--ease-snap);
+}
+
+.faixa-viva {
+  transition:
+    width 320ms var(--ease-snap),
+    left 180ms var(--ease-snap),
+    background-color 320ms var(--ease-snap);
+}
+
+/* Bala chegando no alvo; o atraso é o tempo dela na rajada. */
+@keyframes impacto {
+  from {
+    opacity: 0;
+    scale: 3.2;
+  }
+}
+
+.impacto {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: impacto 170ms var(--ease-out) both;
+}
+
+/* Atalho flutuante: sai deslizando quando o que ele aponta já está na tela. */
+.atalho {
+  transition:
+    opacity 220ms var(--ease-snap),
+    translate 280ms var(--ease-snap);
+}
+
+.atalho[data-oculto='true'] {
+  opacity: 0;
+  translate: 0 24px;
+}
+
+/* A barra de seções da ficha: respiro entre os nomes, e sem a linha do antd. */
+.ant-anchor-wrapper-horizontal .ant-anchor .ant-anchor-link {
+  padding-inline: 12px !important;
+}
+
+.ant-anchor-wrapper-horizontal::before {
+  border-bottom: 0 !important;
 }
 
 @media (prefers-reduced-motion: reduce) {

@@ -1,5 +1,6 @@
 'use client';
 
+import { Collapse } from 'antd';
 import { useMemo, useState } from 'react';
 import { AttachmentThumb } from '@/components/attachment-thumb';
 import { SLOTS } from '@/data/classes';
@@ -9,7 +10,7 @@ import { attachmentCost, attachmentGameName } from '@/lib/loadout';
 import { encaixar, faltaPara, montar, type ArmaMontada, type MecanicaDaArma, type Tabelas } from '@/lib/mecanicas';
 import { avisoDeSaida, textoDaExigencia } from '@/lib/exigencias';
 import { EXTRAS, mudancas, type Mudanca } from '@/lib/metricas';
-import { BOM, RUIM } from './blocos';
+import { BOM, RUIM, Seta } from './blocos';
 
 type Montagem = Partial<Record<SlotId, string>>;
 
@@ -24,7 +25,7 @@ export function Efeitos({ lista, extras = [], limite }: { lista: Mudanca[]; extr
       {mostradas.map((m) => {
         const cor = m.melhora ? BOM : RUIM;
         return (
-          <li key={m.metrica.id} className="px-1.5 py-0.5 text-[12px] leading-tight" style={{ background: `color-mix(in oklab, ${cor} 13%, transparent)`, color: 'var(--text-soft)' }}>
+          <li key={`${m.metrica.id}:${m.texto}`} className="surge px-1.5 py-0.5 text-[12px] leading-tight" style={{ background: `color-mix(in oklab, ${cor} 13%, transparent)`, color: 'var(--text-soft)' }}>
             <span className="sr-only">{m.melhora ? 'Melhora: ' : 'Piora: '}</span>
             {m.metrica.curto} <span className="font-semibold tabular-nums" style={{ color: cor }}>{m.texto}</span>
           </li>
@@ -63,35 +64,43 @@ export function EditorDePecas({
     <div>
       <div className="mb-2 flex items-baseline justify-between gap-2 text-sm">
         <span style={{ color: 'var(--text-soft)' }}>Pontos usados</span>
-        <span className="font-display text-xl font-semibold tabular-nums" style={{ color: passou ? RUIM : undefined }}>{pontos} <span className="text-sm font-normal" style={{ color: 'var(--text-dim)' }}>de {saldo}</span></span>
+        <span className="font-display text-xl font-semibold tabular-nums" style={{ color: passou ? RUIM : undefined }}><span key={pontos} className="valor-vivo">{pontos}</span> <span className="text-sm font-normal" style={{ color: 'var(--text-dim)' }}>de {saldo}</span></span>
       </div>
       {passou && <p className="mb-2 text-[13px]" style={{ color: RUIM }}>Passou {pontos - saldo} pontos. O jogo não deixa salvar assim.</p>}
 
-      <ul className="divide-y" style={{ borderColor: 'var(--border-soft)' }}>
-        {slots.map((s) => {
+      {/* `destroyOnHidden`: cada lista mede dezenas de peças contra a montagem, e só a aberta precisa da conta. */}
+      <Collapse
+        ghost
+        accordion
+        destroyOnHidden
+        expandIconPlacement="end"
+        expandIcon={({ isActive }) => <Seta aberta={isActive} />}
+        activeKey={aberto ?? undefined}
+        onChange={([k]) => setAberto((k as SlotId) ?? null)}
+        items={slots.map((s) => {
           const peca = montagem[s.id] ? ATTACHMENTS_BY_ID.get(montagem[s.id]!) ?? null : null;
-          const esta = aberto === s.id;
-          return (
-            <li key={s.id} style={{ borderColor: 'var(--border-soft)' }}>
-              <button type="button" aria-expanded={esta} onClick={() => setAberto(esta ? null : s.id)} className="touch flex w-full items-center gap-3 py-2 text-left">
+          return {
+            key: s.id,
+            className: 'linha-de-peca',
+            label: (
+              <span className="flex min-w-0 items-center gap-3">
                 <AttachmentThumb attachment={peca} slot={s.id} size={38} />
                 <span className="min-w-0 flex-1">
                   <span className="block text-[12px]" style={{ color: 'var(--text-dim)' }}>{s.name}</span>
-                  <span className="block truncate text-sm font-medium">{peca ? attachmentGameName(peca, weapon) : 'Vazio'}</span>
+                  <span key={peca?.id ?? 'vazio'} className="valor-vivo block truncate text-sm font-medium">{peca ? attachmentGameName(peca, weapon) : 'Vazio'}</span>
                 </span>
                 {peca && <span className="shrink-0 text-[13px] tabular-nums" style={{ color: 'var(--text-dim)' }}>{attachmentCost(peca, weapon)} pts</span>}
-                <span aria-hidden className={`shrink-0 transition-transform ${esta ? 'rotate-90' : ''}`} style={{ color: 'var(--accent)' }}>▸</span>
-              </button>
-              {esta && (
-                <div className="pb-3">
-                  <p className="mb-2 text-[13px] leading-snug" style={{ color: 'var(--text-soft)' }}>{s.description}</p>
-                  <Opcoes slot={s.id} lista={porSlot.get(s.id)!} weapon={weapon} mecanica={mecanica} tabelas={tabelas} montagem={montagem} atual={atual} aoEscolher={(p) => trocar(s.id, p)} />
-                </div>
-              )}
-            </li>
-          );
+              </span>
+            ),
+            children: (
+              <>
+                <p className="mb-2 text-[13px] leading-snug" style={{ color: 'var(--text-soft)' }}>{s.description}</p>
+                <Opcoes slot={s.id} lista={porSlot.get(s.id)!} weapon={weapon} mecanica={mecanica} tabelas={tabelas} montagem={montagem} atual={atual} aoEscolher={(p) => trocar(s.id, p)} />
+              </>
+            ),
+          };
         })}
-      </ul>
+      />
     </div>
   );
 }

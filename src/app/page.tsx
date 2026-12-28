@@ -1,8 +1,9 @@
 'use client';
 
 import Link from 'next/link';
-import { Card, Col, Empty, Input, Row, Select, Tag, Typography } from 'antd';
+import { Card, Col, Empty, Input, Row, Select, Typography } from 'antd';
 import { useEffect, useMemo, useState } from 'react';
+import { Chip } from '@/components/chip';
 import { AppHeader } from '@/components/header';
 import { WeaponPreview } from '@/components/weapon-preview';
 import { SeasonTag } from '@/components/season-tag';
@@ -14,6 +15,7 @@ import { damagePerShot, shotsToKill, timeToKill } from '@/lib/ballistics';
 import { BUILDER_PATH, encodeLoadout, LOADOUT_PARAM } from '@/lib/share';
 import { EMPTY_LOADOUT } from '@/lib/loadout';
 import { baseStats } from '@/lib/stats';
+import { useReordenar } from '@/lib/usar-reordenar';
 
 /**
  * Catálogo completo — a porta de entrada do site.
@@ -163,11 +165,13 @@ export default function WeaponsPage() {
   // o que interessa é o ranking contínuo.
   const grouped = sort === 'nome' && category === 'all';
 
+  const catalogo = useReordenar<HTMLElement>(list);
+
   return (
     <div className="min-h-dvh">
       <AppHeader subtitle="Todas as armas" />
 
-      <main className="mx-auto max-w-[1600px] px-3 py-3">
+      <main ref={catalogo} className="mx-auto max-w-[1600px] px-3 py-3">
         <Card
           variant="outlined"
           className="card bevel mb-3"
@@ -275,61 +279,11 @@ export default function WeaponsPage() {
   );
 }
 
-/**
- * Chip de filtro.
- *
- * `Tag.CheckableTag` é o componente do antd para exatamente isto — filtro que
- * liga e desliga —, mas ele só conhece uma cor de seleção, e aqui cada classe
- * tem a sua. Daí o estilo continuar vindo por fora.
- */
-function Chip({
-  active,
-  onClick,
-  color,
-  count,
-  children,
-}: {
-  active: boolean;
-  onClick: () => void;
-  color?: string;
-  /** Quantas armas o filtro traz — some quando não há contagem a mostrar. */
-  count?: number;
-  children: React.ReactNode;
-}) {
-  const tint = color ?? 'var(--accent)';
-  return (
-    <Tag.CheckableTag
-      checked={active}
-      onChange={onClick}
-      className="chip bevel-sm touch shrink-0 text-xs whitespace-nowrap"
-      style={{
-        background: active ? tint : 'var(--surface-raised)',
-        color: active ? '#14170f' : 'var(--text-soft)',
-        border: `1px solid ${active ? tint : 'var(--border)'}`,
-        fontWeight: active ? 600 : 500,
-        marginInlineEnd: 0,
-      }}
-    >
-      {children}
-      {count !== undefined && (
-        <span
-          className="ml-1.5 tabular-nums"
-          // Opacidade em vez de cor fixa: o chip ativo tem fundo claro e o
-          // inativo, escuro — a mesma cor não serviria aos dois.
-          style={{ opacity: count === 0 ? 0.35 : 0.6 }}
-        >
-          {count}
-        </span>
-      )}
-    </Tag.CheckableTag>
-  );
-}
-
 function Grid({ items }: { items: { weapon: Weapon; stats: ReturnType<typeof baseStats> }[] }) {
   return (
     <Row gutter={[8, 8]}>
       {items.map(({ weapon, stats }) => (
-        <Col key={weapon.id} {...COLS}>
+        <Col key={weapon.id} data-mover={weapon.id} {...COLS}>
           <WeaponCard weapon={weapon} stats={stats} />
         </Col>
       ))}
@@ -352,7 +306,7 @@ function WeaponCard({ weapon, stats }: { weapon: Weapon; stats: ReturnType<typeo
    * interface.
    */
   return (
-    <Link href={href} className="block h-full">
+    <Link href={href} className="surge-ao-rolar block h-full">
       <Card
         variant="outlined"
         className="card bevel h-full"

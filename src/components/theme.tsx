@@ -4,6 +4,7 @@ import { App, ConfigProvider } from 'antd';
 import ptBR from 'antd/locale/pt_BR';
 import { createContext, useContext, useEffect, useRef, useState, type ReactNode } from 'react';
 import { antdTheme } from '@/lib/antd-theme';
+import { useMediaQuery } from '@/lib/media';
 import type { SeasonPalette } from '@/data/season';
 
 /**
@@ -33,6 +34,7 @@ export const useTheme = () => useContext(TemaContext);
 
 export function ThemeProvider({ children, palette }: { children: ReactNode; palette?: SeasonPalette }) {
   const [light, setLight] = useState(false);
+  const semMovimento = useMediaQuery('(prefers-reduced-motion: reduce)');
   const first = useRef(true);
 
   useEffect(() => {
@@ -58,7 +60,7 @@ export function ThemeProvider({ children, palette }: { children: ReactNode; pale
         tema. Chamados pelo atalho estático — `message.success(...)` — eles
         nascem fora do `ConfigProvider` e voltam ao azul padrão do antd.
       */}
-      <ConfigProvider theme={antdTheme(light, palette)} locale={ptBR}>
+      <ConfigProvider theme={antdTheme(light, palette, !semMovimento)} locale={ptBR}>
         <App component={false}>{children}</App>
       </ConfigProvider>
     </TemaContext.Provider>
