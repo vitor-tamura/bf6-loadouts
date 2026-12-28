@@ -1,3 +1,4 @@
+import temposDoJogo from './mecanicas/_tempos.json' with { type: 'json' };
 import type { Weapon, WeaponArchetype, WeaponCategory, DamageStep, ClassId, SlotId } from './types';
 import { ARMAS_NOVAS } from './novidades.ts';
 import { sincronizarArma } from './analyzer-sync.ts';
@@ -2367,8 +2368,15 @@ export const WEAPONS_SEM_SINCRONIA: Weapon[] = [
  * pente, recargas, multiplicador na cabeça e modos de tiro lidos dos arquivos
  * do jogo (`analyzer-sync.ts`). Campo que a sincronização não corrige — ou que
  * a curadoria mudou depois dela — fica com o valor do cadastro.
+ *
+ * O tempo de mira e o de saque vêm das tabelas do jogo (`catalog:mecanicas`),
+ * com as peças de fábrica. O cadastro os estimava, e a B36A4 aparecia mirando
+ * em 330 ms quando o jogo diz 250.
  */
-export const WEAPONS: Weapon[] = WEAPONS_SEM_SINCRONIA.map((arma) => sincronizarArma(arma));
+export const WEAPONS: Weapon[] = WEAPONS_SEM_SINCRONIA.map((arma) => {
+  const doJogo = (temposDoJogo as Record<string, { adsMs: number; swapMs: number } | undefined>)[arma.id];
+  return { ...sincronizarArma(arma), ...doJogo };
+});
 
 export const WEAPONS_BY_ID = new Map<string, Weapon>(WEAPONS.map((a) => [a.id, a]));
 

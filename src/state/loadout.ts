@@ -4,7 +4,7 @@ import { useEffect, useRef } from 'react';
 import { useSearchParams } from 'next/navigation';
 import { create } from 'zustand';
 import { WEAPONS_BY_ID } from '@/data/weapons';
-import type { ClassId, SlotId } from '@/data/types';
+import type { ClassId } from '@/data/types';
 import { encodeLoadout, decodeLoadout, LOADOUT_PARAM } from '@/lib/share';
 import { stripIncompatible, EMPTY_LOADOUT, type Loadout } from '@/lib/loadout';
 
@@ -12,12 +12,14 @@ interface LoadoutState {
   loadout: Loadout;
   /** Alterna entre montador e comparação com a arma de fábrica. */
   compareWithBase: boolean;
+  /** A peça que saiu sozinha por não encaixar com as outras, por arma. */
+  avisos: { principal: string | null; secundaria: string | null };
 
   setPlayerClass: (playerClass: ClassId) => void;
   setWeapon: (id: string | null) => void;
-  setAttachment: (slot: SlotId, id: string | null) => void;
+  /** Troca o conjunto inteiro de acessórios de uma das armas. */
+  setAttachments: (alvo: 'principal' | 'secundaria', attachments: Loadout['attachments'], aviso: string | null) => void;
   setSidearm: (id: string | null) => void;
-  setSidearmAttachment: (slot: SlotId, id: string | null) => void;
   setGadget: (trackPointer: 1 | 2, id: string | null) => void;
   setThrowable: (id: string | null) => void;
   toggleBaseComparison: () => void;
@@ -30,6 +32,7 @@ interface LoadoutState {
 export const useLoadout = create<LoadoutState>((set) => ({
   loadout: EMPTY_LOADOUT,
   compareWithBase: true,
+  avisos: { principal: null, secundaria: null },
 
   setPlayerClass: (playerClass) =>
     set((s) => {
@@ -41,30 +44,21 @@ export const useLoadout = create<LoadoutState>((set) => ({
 
   setWeapon: (id) =>
     set((s) => ({
+      avisos: { ...s.avisos, principal: null },
       // Acessórios do slot que a nova arma não tem simplesmente somem.
       loadout: stripIncompatible({ ...s.loadout, weapon: id }),
     })),
 
-  setAttachment: (slot, id) =>
-    set((s) => {
-      const attachments = { ...s.loadout.attachments };
-      if (id) attachments[slot] = id;
-      else delete attachments[slot];
-      return { loadout: { ...s.loadout, attachments } };
-    }),
+  setAttachments: (alvo, attachments, aviso) =>
+    set((s) => ({
+      loadout: { ...s.loadout, [alvo === 'principal' ? 'attachments' : 'sidearmAttachments']: attachments },
+      avisos: { ...s.avisos, [alvo]: aviso },
+    })),
 
   // Trocar de secundária limpa o que estava nela: os acessórios de uma pistola
   // não valem para outra, e mantê-los só produziria slots fantasma.
   setSidearm: (id) =>
-    set((s) => ({ loadout: { ...s.loadout, sidearm: id, sidearmAttachments: {} } })),
-
-  setSidearmAttachment: (slot, id) =>
-    set((s) => {
-      const sidearmAttachments = { ...s.loadout.sidearmAttachments };
-      if (id) sidearmAttachments[slot] = id;
-      else delete sidearmAttachments[slot];
-      return { loadout: { ...s.loadout, sidearmAttachments } };
-    }),
+    set((s) => ({ loadout: { ...s.loadout, sidearm: id, sidearmAttachments: {} }, avisos: { ...s.avisos, secundaria: null } })),
 
   setGadget: (trackPointer, id) =>
     set((s) => {
@@ -81,10 +75,10 @@ export const useLoadout = create<LoadoutState>((set) => ({
 
   // Limpar devolve a arma de fábrica — e de fábrica ela vem com munição.
   clearAttachments: () =>
-    set((s) => ({ loadout: stripIncompatible({ ...s.loadout, attachments: {} }) })),
+    set((s) => ({ loadout: stripIncompatible({ ...s.loadout, attachments: {} }), avisos: { ...s.avisos, principal: null } })),
 
   clearSidearmAttachments: () =>
-    set((s) => ({ loadout: stripIncompatible({ ...s.loadout, sidearmAttachments: {} }) })),
+    set((s) => ({ loadout: stripIncompatible({ ...s.loadout, sidearmAttachments: {} }), avisos: { ...s.avisos, secundaria: null } })),
 
   loadLoadout: (loadout) => set({ loadout: stripIncompatible(loadout) }),
 

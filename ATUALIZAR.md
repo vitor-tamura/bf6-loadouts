@@ -350,3 +350,11 @@ arquivo junto da mudança.
 Quando a próxima versão chegar, o baseline anterior continua no repositório: a
 diferença entre dois arquivos desses é o changelog de compatibilidade do patch,
 que nem a EA publica.
+
+## Ficha das armas (`/armas/`)
+
+`npm run catalog:mecanicas` lê dos arquivos do jogo o recuo, a dispersão, os
+tempos e o efeito exato de cada acessório, e grava um arquivo por arma em
+`src/data/mecanicas/`. Roda sozinho depois de `catalog:sincronizar-analyzer`,
+nos dois workflows (novidades e processamento de atualização). A ficha, o
+montador e o tempo de mira do site inteiro leem dali.

@@ -238,6 +238,13 @@ jobs:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
         run: npm run catalog:sincronizar-analyzer
 
+      # O efeito exato de cada peça, o recuo e a dispersão da ficha de cada arma
+      # (/armas/<id>/). Depois da sincronização, porque usa o cadastro já corrigido por ela.
+      - name: Atualizar as mecânicas das armas
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: npm run catalog:mecanicas
+
       # A tranca que substitui a revisão: se o catálogo novo quebrar o site,
       # ele não é publicado.
       - name: Testes, lint, tipos e build

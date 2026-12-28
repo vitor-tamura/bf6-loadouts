@@ -26,6 +26,7 @@ import { useTheme } from '@/components/theme';
 /** `curto` é o rótulo do celular, onde o nome inteiro quebraria em três linhas. */
 const SECTIONS = [
   { href: '/', name: 'Todas as Armas', curto: 'Armas' },
+  { href: '/armas/', name: 'Dados', curto: 'Dados' },
   { href: '/montar/', name: 'Montar', curto: 'Montar' },
   { href: '/comparar/', name: 'Comparar', curto: 'Comparar' },
   { href: '/meta/', name: 'Meta', curto: 'Meta' },
@@ -87,7 +88,7 @@ export function AppHeader({ subtitle, actions }: { subtitle?: string; actions?: 
    */
   const selected = useMemo(() => {
     const match = SECTIONS.find(
-      (s) => pathname === s.href || pathname === s.href.replace(/\/$/, ''),
+      (s) => pathname === s.href || pathname === s.href.replace(/\/$/, '') || (s.href !== '/' && pathname.startsWith(s.href)),
     );
     return match ? [match.href] : [];
   }, [pathname]);

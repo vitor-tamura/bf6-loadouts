@@ -2,7 +2,10 @@
 
 import { Hint } from '@/components/hint';
 import { Alert, Button, Card, Checkbox, Empty, Modal, Segmented } from 'antd';
-import { Suspense, useMemo, useState } from 'react';
+import { Suspense, useEffect, useMemo, useState } from 'react';
+import Link from 'next/link';
+import indiceDeMecanicas from '@/data/mecanicas/_indice.json';
+import { encodeLoadout, LOADOUT_PARAM } from '@/lib/share';
 import { AppHeader } from '@/components/header';
 import { ShareButton } from '@/components/share-button';
 import { SaveLoadoutButton } from '@/components/save-loadout-button';
@@ -17,9 +20,13 @@ import { SiteFooter } from '@/components/site-footer';
 import { WeaponFilters, WeaponList, WeaponSelector, useWeaponFilter } from '@/components/weapon-selector';
 import { WEAPONS_BY_ID, PRIMARY_CATEGORIES } from '@/data/weapons';
 import { budgetFor, POINT_BUDGET } from '@/data/classes';
-import type { SlotId, Weapon } from '@/data/types';
+import type { Attachment, SlotId, Weapon } from '@/data/types';
+import { encaixar, montar, soltarIncompativeis, type MecanicaDaArma } from '@/lib/mecanicas';
+import { avisoDeSaida } from '@/lib/exigencias';
+import { comNumerosDoJogo } from '@/lib/stats-do-jogo';
+import { TABELAS, useMecanica } from '@/lib/usar-mecanica';
 import { analysisDistance } from '@/lib/ballistics';
-import { loadoutAttachments } from '@/lib/loadout';
+import { factoryAttachments, loadoutAttachments } from '@/lib/loadout';
 import { calculateBudget, calculateStats, baseStats, hasApproximateValue, type Budget } from '@/lib/stats';
 import { useLoadout, useUrlSync } from '@/state/loadout';
 
@@ -65,15 +72,60 @@ export default function BuilderRoute() {
   );
 }
 
+/** A montagem e a arma de fábrica, com os números do jogo quando já foram lidos. */
+function numerosDaMontagem(weapon: Weapon, attachments: Attachment[], mecanica: MecanicaDaArma | null) {
+  const stats = calculateStats(weapon, attachments);
+  const base = baseStats(weapon);
+  if (!mecanica) return { stats, base };
+  const fabrica = montar(mecanica, TABELAS, Object.values(factoryAttachments(weapon)));
+  const montada = montar(mecanica, TABELAS, attachments.map((a) => a.id));
+  return { stats: comNumerosDoJogo(stats, base, montada, fabrica), base: comNumerosDoJogo(base, base, fabrica, fabrica) };
+}
+
+/**
+ * As regras de encaixe do jogo numa das armas.
+ *
+ * O clique troca a peça e tira a que ela impede. O efeito cuida do que entra
+ * sem clique — link, loadout salvo, sugestão pronta — assim que as regras da
+ * arma chegam. Arma sem regras lidas troca como sempre trocou.
+ */
+function useEncaixe(
+  alvo: 'principal' | 'secundaria',
+  weapon: Weapon | null,
+  chosen: Partial<Record<SlotId, string>>,
+  mecanica: MecanicaDaArma | null,
+) {
+  const setAttachments = useLoadout((s) => s.setAttachments);
+
+  useEffect(() => {
+    if (!weapon || !mecanica) return;
+    const { montagem, sairam } = soltarIncompativeis(mecanica, chosen);
+    if (sairam.length) setAttachments(alvo, montagem, avisoDeSaida(sairam, weapon));
+  }, [alvo, weapon, mecanica, chosen, setAttachments]);
+
+  return (slot: SlotId, id: string | null) => {
+    if (!weapon) return;
+    if (mecanica) {
+      const { montagem, sairam } = encaixar(mecanica, chosen, slot, id);
+      setAttachments(alvo, montagem, avisoDeSaida(sairam, weapon));
+      return;
+    }
+    const nova = { ...chosen };
+    if (id) nova[slot] = id;
+    else delete nova[slot];
+    setAttachments(alvo, nova, null);
+  };
+}
+
 function BuilderPage() {
 
   const loadout = useLoadout((s) => s.loadout);
   const compareWithBase = useLoadout((s) => s.compareWithBase);
   const setWeapon = useLoadout((s) => s.setWeapon);
-  const setAttachment = useLoadout((s) => s.setAttachment);
+  const setAttachments = useLoadout((s) => s.setAttachments);
+  const avisos = useLoadout((s) => s.avisos);
   const setPlayerClass = useLoadout((s) => s.setPlayerClass);
   const setSidearm = useLoadout((s) => s.setSidearm);
-  const setSidearmAttachment = useLoadout((s) => s.setSidearmAttachment);
   const setGadget = useLoadout((s) => s.setGadget);
   const setThrowable = useLoadout((s) => s.setThrowable);
   const toggleBaseComparison = useLoadout((s) => s.toggleBaseComparison);
@@ -103,22 +155,27 @@ function BuilderPage() {
     () => loadoutAttachments(loadout.sidearmAttachments, sidearm),
     [loadout.sidearmAttachments, sidearm],
   );
-  const sidearmStats = useMemo(
-    () => (sidearm ? calculateStats(sidearm, sidearmAttachments) : null),
-    [sidearm, sidearmAttachments],
+  const mecanicaDaSecundaria = useMecanica(sidearm?.id ?? null);
+  const { stats: sidearmStats, base: sidearmBase } = useMemo(
+    () => (sidearm ? numerosDaMontagem(sidearm, sidearmAttachments, mecanicaDaSecundaria) : { stats: null, base: null }),
+    [sidearm, sidearmAttachments, mecanicaDaSecundaria],
   );
-  const sidearmBase = useMemo(() => (sidearm ? baseStats(sidearm) : null), [sidearm]);
   const sidearmBudget = useMemo(
     () =>
       calculateBudget(sidearmAttachments, sidearm ? budgetFor(sidearm.category) : POINT_BUDGET, sidearm),
     [sidearmAttachments, sidearm],
   );
-  const stats = useMemo(() => (weapon ? calculateStats(weapon, attachments) : null), [weapon, attachments]);
-  const base = useMemo(() => (weapon ? baseStats(weapon) : null), [weapon]);
+  const mecanica = useMecanica(weapon?.id ?? null);
+  const { stats, base } = useMemo(
+    () => (weapon ? numerosDaMontagem(weapon, attachments, mecanica) : { stats: null, base: null }),
+    [weapon, attachments, mecanica],
+  );
   const budget = useMemo(
     () => calculateBudget(attachments, weapon ? budgetFor(weapon.category) : POINT_BUDGET, weapon),
     [attachments, weapon],
   );
+  const trocarPeca = useEncaixe('principal', weapon, loadout.attachments, mecanica);
+  const trocarPecaDaSecundaria = useEncaixe('secundaria', sidearm, loadout.sidearmAttachments, mecanicaDaSecundaria);
   const distance = useMemo(() => (stats ? analysisDistance(stats) : 100), [stats]);
   const approximate = weapon ? hasApproximateValue(weapon, attachments) : false;
 
@@ -132,7 +189,7 @@ function BuilderPage() {
   // ela não citou volta a vazio, para a montagem ser a recomendada, inteira.
   function applyRecommendation(recommended: Partial<Record<SlotId, string>>) {
     if (!weapon) return;
-    for (const slot of weapon.slots) setAttachment(slot, recommended[slot] ?? null);
+    setAttachments('principal', Object.fromEntries(weapon.slots.flatMap((slot) => (recommended[slot] ? [[slot, recommended[slot]]] : []))), null);
   }
 
   return (
@@ -219,6 +276,20 @@ function BuilderPage() {
             {weapon ? (
               <div className="space-y-3">
                 <Panel>
+                  {/* Arma nova chega ao site antes de o jogo dela ser lido; até lá não há ficha. */}
+                  {indiceDeMecanicas.includes(weapon.id) && (
+                  <Link
+                    href={`/armas/${weapon.id}/?${LOADOUT_PARAM}=${encodeLoadout(loadout)}`}
+                    className="bevel-sm touch mb-3 flex items-center justify-between gap-3 px-3 py-2 text-sm"
+                    style={{ background: 'color-mix(in oklab, var(--accent) 12%, var(--surface-raised))', border: '1px solid var(--accent)' }}
+                  >
+                    <span>
+                      <strong>Entenda esta montagem</strong>
+                      <span className="block text-[12px]" style={{ color: 'var(--text-soft)' }}>Recuo, alvo de treino e o efeito exato de cada peça</span>
+                    </span>
+                    <span aria-hidden style={{ color: 'var(--accent)' }}>▸</span>
+                  </Link>
+                  )}
                   <BudgetBar budget={budget} />
                   <div className="mt-2 flex items-center justify-between gap-2">
                     <p className="text-[12px] leading-snug" style={{ color: 'var(--text-soft)' }}>
@@ -248,8 +319,10 @@ function BuilderPage() {
                 <SlotsPanel
                   weapon={weapon}
                   chosen={loadout.attachments}
-                  onSelect={setAttachment}
+                  onSelect={trocarPeca}
                   currentSpend={budget.spent}
+                  mecanica={mecanica}
+                  aviso={avisos.principal}
                 />
 
                 {/*
@@ -262,7 +335,9 @@ function BuilderPage() {
                   chosen={loadout.sidearmAttachments}
                   budget={sidearmBudget}
                   onOpenPicker={() => setChoosingSidearm(true)}
-                  onSelectAttachment={setSidearmAttachment}
+                  onSelectAttachment={trocarPecaDaSecundaria}
+                  mecanica={mecanicaDaSecundaria}
+                  aviso={avisos.secundaria}
                   onClear={clearSidearmAttachments}
                 />
               </div>
@@ -520,6 +595,8 @@ function SidearmSection({
   budget,
   onOpenPicker,
   onSelectAttachment,
+  mecanica,
+  aviso,
   onClear,
 }: {
   sidearm: Weapon | null;
@@ -527,6 +604,8 @@ function SidearmSection({
   budget: Budget;
   onOpenPicker: () => void;
   onSelectAttachment: (slot: SlotId, id: string | null) => void;
+  mecanica: MecanicaDaArma | null;
+  aviso: string | null;
   onClear: () => void;
 }) {
   /*
@@ -603,6 +682,8 @@ function SidearmSection({
           weapon={sidearm}
           chosen={chosen}
           onSelect={onSelectAttachment}
+            mecanica={mecanica}
+            aviso={aviso}
           currentSpend={budget.spent}
           compact
         />

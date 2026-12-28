@@ -15,6 +15,8 @@ import { budgetFor, SLOTS_BY_ID } from '@/data/classes';
 import type { Attachment, Weapon, StatKey, SlotId } from '@/data/types';
 import { LOWER_IS_BETTER, type Budget } from '@/lib/stats';
 import { attachmentCost, attachmentName, factoryAttachments } from '@/lib/loadout';
+import { textoDaExigencia } from '@/lib/exigencias';
+import { faltaPara, type MecanicaDaArma } from '@/lib/mecanicas';
 import { AttachmentIcon } from '@/components/icons/attachment-icon';
 import { AttachmentThumb } from './attachment-thumb';
 
@@ -220,12 +222,18 @@ export function SlotsPanel({
   chosen,
   onSelect,
   currentSpend,
+  mecanica = null,
+  aviso = null,
   compact = false,
 }: {
   weapon: Weapon;
   chosen: Partial<Record<SlotId, string>>;
   onSelect: (slot: SlotId, id: string | null) => void;
   currentSpend: number;
+  /** As regras de encaixe do jogo; sem elas, nada é bloqueado. */
+  mecanica?: MecanicaDaArma | null;
+  /** A peça que acabou de sair por não encaixar. */
+  aviso?: string | null;
   /** Blocos menores, para a arma secundária. */
   compact?: boolean;
 }) {
@@ -278,6 +286,11 @@ export function SlotsPanel({
       : Math.min(orderedSlots.length - 1, (Math.floor(mountedIndex / columns) + 1) * columns - 1);
 
   return (
+    <>
+    {/* Com um slot aberto o aviso vai para dentro dele, onde foi o clique. */}
+    <p role="status" className={aviso && !open ? 'card bevel-sm mb-2 px-3 py-2 text-[13px]' : 'sr-only'} style={aviso && !open ? { borderColor: 'var(--accent)' } : undefined}>
+      {open ? null : aviso}
+    </p>
     <div
       ref={gridRef}
       className={
@@ -359,6 +372,8 @@ export function SlotsPanel({
                     options={bySlot.get(mounted)!}
                     chosenId={chosen[mounted] ?? null}
                     currentSpend={currentSpend}
+                    aviso={aviso}
+                    impedimento={(id) => (mecanica ? faltaPara(mecanica, id, chosen).map((lista) => textoDaExigencia(lista, weapon)) : [])}
                     budgetTotal={budgetFor(weapon.category)}
                     onSelect={(id) => onSelect(mounted, id)}
                     onClose={() => setOpen(null)}
@@ -370,6 +385,7 @@ export function SlotsPanel({
         );
       })}
     </div>
+    </>
   );
 }
 
@@ -392,6 +408,8 @@ function SlotOptions({
   chosenId,
   currentSpend,
   budgetTotal,
+  aviso,
+  impedimento,
   onSelect,
   onClose,
 }: {
@@ -402,6 +420,9 @@ function SlotOptions({
   chosenId: string | null;
   currentSpend: number;
   budgetTotal: number;
+  aviso: string | null;
+  /** Por que a peça não encaixa na montagem de agora; vazio quando encaixa. */
+  impedimento: (id: string) => string[];
   onSelect: (id: string | null) => void;
   onClose: () => void;
 }) {
@@ -410,6 +431,7 @@ function SlotOptions({
 
   const chosen = options.find((o) => o.id === chosenId) ?? null;
   const preview = options.find((o) => o.id === hovered) ?? chosen;
+  const motivos = preview && preview.id !== chosenId ? impedimento(preview.id) : [];
   const spendWithout = currentSpend - (chosen ? attachmentCost(chosen, weapon) : 0);
 
   return (
@@ -463,6 +485,16 @@ function SlotOptions({
             </span>
           )}
         </p>
+        {aviso && !motivos.length && (
+          <p role="status" className="mt-1 text-[13px] leading-snug font-medium" style={{ color: 'var(--accent)' }}>
+            {aviso}
+          </p>
+        )}
+        {motivos.map((motivo) => (
+          <p key={motivo} role="status" className="mt-1 text-[13px] leading-snug font-medium" style={{ color: 'var(--color-negative)' }}>
+            {motivo}.
+          </p>
+        ))}
         {preview && (
           <p className="mt-1 flex flex-wrap gap-x-3 gap-y-0.5 font-mono text-[11px]">
             {summarizeEffects(preview).map((effect) => (
@@ -511,6 +543,7 @@ function SlotOptions({
               weapon={weapon}
               attachment={option}
               active={option.id === chosenId}
+              encaixa={option.id === chosenId || !impedimento(option.id).length}
               fits={spendWithout + attachmentCost(option, weapon) <= budgetTotal}
               onSelect={() => onSelect(option.id)}
               onFocus={() => setHovered(option.id)}
@@ -536,6 +569,7 @@ function OptionTile({
   attachment,
   active,
   fits = true,
+  encaixa = true,
   onSelect,
   onFocus,
 }: {
@@ -545,23 +579,32 @@ function OptionTile({
   attachment?: Attachment;
   active: boolean;
   fits?: boolean;
+  /** `false`: o jogo não deixa montar com as peças de agora. */
+  encaixa?: boolean;
   onSelect: () => void;
   onFocus: () => void;
 }) {
   const disabled = !fits && !active;
+  /*
+    A peça que não encaixa continua clicável, e o clique só mostra o motivo.
+    Botão desligado não recebe toque nem ponteiro: no celular ela ficaria
+    apagada sem dizer por quê.
+  */
+  const travada = !encaixa && !active;
 
   return (
     <Hint
-      label={attachment ? `${attachmentName(attachment, weapon)} · ${attachmentCost(attachment, weapon)} pts` : 'Sem acessório'}
+      label={attachment ? `${attachmentName(attachment, weapon)} · ${attachmentCost(attachment, weapon)} pts${travada ? ' · não encaixa com as peças de agora' : ''}` : 'Sem acessório'}
     >
       <button
         type="button"
-        onClick={onSelect}
+        onClick={travada ? onFocus : onSelect}
+        aria-disabled={travada || undefined}
         onMouseEnter={onFocus}
         onFocus={onFocus}
         disabled={disabled}
         aria-pressed={active}
-        className="tile tile-glass bevel-sm flex aspect-square w-full flex-col items-center justify-between p-1.5 text-center"
+        className="tile tile-glass bevel-sm relative flex aspect-square w-full flex-col items-center justify-between p-1.5 text-center"
         /*
          * A grade chega a 152 peças de uma vez, e cada cartão é pequeno: a
          * borda quase invisível de antes fazia o conjunto ler como uma mancha
@@ -574,7 +617,7 @@ function OptionTile({
               ? 'color-mix(in oklab, var(--accent) 22%, var(--surface))'
               : 'var(--surface-raised)',
             border: `1px solid ${active ? 'var(--accent)' : 'var(--border)'}`,
-            opacity: disabled ? 0.45 : 1,
+            opacity: disabled || travada ? 0.45 : 1,
           } as CSSProperties
         }
       >
@@ -600,6 +643,12 @@ function OptionTile({
         >
           {attachment ? attachmentCost(attachment, weapon) : 0}
         </span>
+        {travada && (
+          <svg aria-hidden viewBox="0 0 16 16" width={14} height={14} className="absolute top-1.5 right-1.5" fill="none" stroke="var(--color-negative)" strokeWidth={1.8}>
+            <rect x={3} y={7} width={10} height={7} />
+            <path d="M5 7V5a3 3 0 0 1 6 0v2" />
+          </svg>
+        )}
 
         <span
           style={{

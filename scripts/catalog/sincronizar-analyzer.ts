@@ -1975,14 +1975,16 @@ function commitLocal(dir: string): { commit: string | null; data: string | null 
   return { commit: process.env.ANALYZER_COMMIT ?? commit, data: process.env.ANALYZER_COMMIT_DATE ?? data };
 }
 
-export async function lerAnalyzer(): Promise<Leitura> {
+/** `extras`: arquivos de `data/` além dos da sincronização — as mecânicas (`gerar-mecanicas.ts`) usam três a mais. */
+export async function lerAnalyzer(extras: string[] = []): Promise<Leitura> {
+  const nomes = [...ARQUIVOS_DO_ANALYZER, ...extras];
   const { repo, branch = 'main' } = fonteAtiva('numeros_de_simulacao');
   if (!repo) throw new Error('a fonte de numeros_de_simulacao não declara `repo` em data/sources/registry.json');
 
   const dir = process.env.ANALYZER_DIR;
   if (dir) {
     const arquivos: Record<string, unknown> = {};
-    for (const nome of ARQUIVOS_DO_ANALYZER) {
+    for (const nome of nomes) {
       arquivos[`data/${nome}`] = JSON.parse(readFileSync(join(dir, 'data', nome), 'utf8'));
     }
     const { commit, data } = commitLocal(dir);
@@ -2007,7 +2009,7 @@ export async function lerAnalyzer(): Promise<Leitura> {
   const base = `https://raw.githubusercontent.com/${repo}/${head.sha}/data`;
   const arquivos: Record<string, unknown> = {};
   await Promise.all(
-    ARQUIVOS_DO_ANALYZER.map(async (nome) => {
+    nomes.map(async (nome) => {
       arquivos[`data/${nome}`] = await fetchJson(`${base}/${nome}`);
     }),
   );
