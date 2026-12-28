@@ -3963,7 +3963,7 @@ export const ATTACHMENTS_CURADOS: Attachment[] = [
   },
   {
     id: 'underbarrel-laser-light-combo-red',
-    name: 'TODO: traduzir',
+    name: 'Combo Laser/Lanterna Vermelho',
     originalName: 'Laser Light Combo Red',
     slot: 'underbarrel',
     cost: 20,
@@ -3974,7 +3974,7 @@ export const ATTACHMENTS_CURADOS: Attachment[] = [
   },
   {
     id: 'underbarrel-laser-light-combo-green',
-    name: 'TODO: traduzir',
+    name: 'Combo Laser/Lanterna Verde',
     originalName: 'Laser Light Combo Green',
     slot: 'underbarrel',
     cost: 20,

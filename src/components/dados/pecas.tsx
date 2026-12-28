@@ -5,7 +5,7 @@ import { AttachmentThumb } from '@/components/attachment-thumb';
 import { SLOTS } from '@/data/classes';
 import { ATTACHMENTS_BY_ID, attachmentsForWeapon } from '@/data/attachments';
 import type { Attachment, SlotId, Weapon } from '@/data/types';
-import { attachmentCost, attachmentName } from '@/lib/loadout';
+import { attachmentCost, attachmentGameName } from '@/lib/loadout';
 import { encaixar, faltaPara, montar, type ArmaMontada, type MecanicaDaArma, type Tabelas } from '@/lib/mecanicas';
 import { avisoDeSaida, textoDaExigencia } from '@/lib/exigencias';
 import { EXTRAS, mudancas, type Mudanca } from '@/lib/metricas';
@@ -77,7 +77,7 @@ export function EditorDePecas({
                 <AttachmentThumb attachment={peca} slot={s.id} size={38} />
                 <span className="min-w-0 flex-1">
                   <span className="block text-[12px]" style={{ color: 'var(--text-dim)' }}>{s.name}</span>
-                  <span className="block truncate text-sm font-medium">{peca ? attachmentName(peca, weapon) : 'Vazio'}</span>
+                  <span className="block truncate text-sm font-medium">{peca ? attachmentGameName(peca, weapon) : 'Vazio'}</span>
                 </span>
                 {peca && <span className="shrink-0 text-[13px] tabular-nums" style={{ color: 'var(--text-dim)' }}>{attachmentCost(peca, weapon)} pts</span>}
                 <span aria-hidden className={`shrink-0 transition-transform ${esta ? 'rotate-90' : ''}`} style={{ color: 'var(--accent)' }}>▸</span>
@@ -142,7 +142,7 @@ function Opcoes({ slot, lista, weapon, mecanica, tabelas, montagem, atual, aoEsc
               style={{ border: `1px solid ${marcada ? 'var(--accent)' : 'var(--border-soft)'}`, background: marcada ? 'color-mix(in oklab, var(--accent) 12%, var(--surface-raised))' : 'var(--surface-raised)' }}
             >
               <span className="mb-1 flex items-baseline justify-between gap-2">
-                <span className="text-sm leading-tight font-medium">{peca ? attachmentName(peca, weapon) : 'Deixar vazio'}</span>
+                <span className="text-sm leading-tight font-medium">{peca ? attachmentGameName(peca, weapon) : 'Deixar vazio'}</span>
                 {peca && <span className="shrink-0 text-[12px] tabular-nums" style={{ color: 'var(--text-soft)' }}>{attachmentCost(peca, weapon)} pts</span>}
               </span>
               {marcada ? (

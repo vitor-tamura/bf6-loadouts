@@ -4,7 +4,7 @@ import { Button, Tag, Typography } from 'antd';
 import { ATTACHMENTS_BY_ID } from '@/data/attachments';
 import { SLOTS_BY_ID } from '@/data/classes';
 import type { SlotId, Weapon } from '@/data/types';
-import { attachmentName } from '@/lib/loadout';
+import { attachmentGameName, attachmentSubtitle } from '@/lib/loadout';
 import type { LoadoutAdvice, RecommendationConfidence, RecommendationStatus } from '@/lib/recommend';
 
 /**
@@ -86,7 +86,7 @@ function Pecas({
       const id = attachments[slot];
       const part = id ? ATTACHMENTS_BY_ID.get(id) : undefined;
       return part
-        ? { slot, name: attachmentName(part, weapon), original: part.originalName, note: why[slot] }
+        ? { slot, name: attachmentGameName(part, weapon), apoio: attachmentSubtitle(part, weapon), note: why[slot] }
         : null;
     })
     .filter((linha) => linha !== null);
@@ -102,10 +102,9 @@ function Pecas({
             {SLOTS_BY_ID.get(linha.slot)?.name ?? linha.slot}
           </span>
           <span className="font-semibold">{linha.name}</span>
-          {/* O nome em inglês, ao lado e apagado: é por ele que a peça é
-              reconhecida em guia e discussão de fora. */}
+          {/* O nome em português, ao lado e apagado: diz o papel da peça. */}
           <span className="text-[11px]" style={{ color: 'var(--text-dim)' }}>
-            {linha.original}
+            {linha.apoio}
           </span>
           {linha.note && (
             <span className="basis-full pl-20 text-[11px]" style={{ color: 'var(--text-dim)' }}>

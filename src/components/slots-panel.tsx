@@ -14,7 +14,7 @@ import { attachmentsForWeapon } from '@/data/attachments';
 import { budgetFor, SLOTS_BY_ID } from '@/data/classes';
 import type { Attachment, Weapon, StatKey, SlotId } from '@/data/types';
 import { LOWER_IS_BETTER, type Budget } from '@/lib/stats';
-import { attachmentCost, attachmentName, factoryAttachments } from '@/lib/loadout';
+import { attachmentCost, attachmentGameName, attachmentSubtitle, factoryAttachments } from '@/lib/loadout';
 import { textoDaExigencia } from '@/lib/exigencias';
 import { faltaPara, type MecanicaDaArma } from '@/lib/mecanicas';
 import { AttachmentIcon } from '@/components/icons/attachment-icon';
@@ -337,17 +337,17 @@ export function SlotsPanel({
                 className={`w-full leading-tight ${compact ? 'line-clamp-1 text-[10px]' : 'line-clamp-2 text-[12px]'}`}
                 style={{ color: current ? 'var(--text)' : 'var(--text-dim)' }}
               >
-                {current ? attachmentName(current, weapon) : 'Vazio'}
+                {current ? attachmentGameName(current, weapon) : 'Vazio'}
               </span>
 
-              {/* O nome em inglês só cabe no cartão inteiro; no compacto, o
+              {/* O nome em português só cabe no cartão inteiro; no compacto, o
                   espaço mal comporta o nome principal. */}
-              {!compact && current && (
+              {!compact && current && attachmentSubtitle(current, weapon) && (
                 <span
                   className="line-clamp-1 w-full text-[10px] leading-tight"
                   style={{ color: 'var(--text-dim)' }}
                 >
-                  {current.originalName}
+                  {attachmentSubtitle(current, weapon)}
                 </span>
               )}
 
@@ -458,17 +458,17 @@ function SlotOptions({
           ponteiro pela grade não empurre a grade para cima e para baixo. */}
       <div className="mb-3 min-h-[4.5rem]">
         <h4 className="font-display text-lg leading-tight font-semibold tracking-wide">
-          {preview ? attachmentName(preview, weapon) : 'Sem acessório'}
+          {preview ? attachmentGameName(preview, weapon) : 'Sem acessório'}
         </h4>
         {/*
-          O nome em inglês, embaixo e apagado.
-          Metade das discussões sobre build está em inglês, e quem joga com o
-          jogo em inglês reconhece a peça por este nome. Ele fica abaixo e sem
-          destaque para não competir com o nome que a tela usa.
+          O nome em português, embaixo e apagado.
+          O destaque é do nome que o jogo escreve, que é por onde se acha a peça
+          lá e nas discussões de build. O português diz o papel dela — "Cano
+          Curto" —, e some quando seria o mesmo texto repetido.
         */}
-        {preview && (
+        {preview && attachmentSubtitle(preview, weapon) && (
           <p className="text-[11px] leading-tight" style={{ color: 'var(--text-dim)' }}>
-            {preview.originalName}
+            {attachmentSubtitle(preview, weapon)}
           </p>
         )}
         <p className="mt-0.5 text-[12px] leading-snug" style={{ color: 'var(--text-soft)' }}>
@@ -594,7 +594,7 @@ function OptionTile({
 
   return (
     <Hint
-      label={attachment ? `${attachmentName(attachment, weapon)} · ${attachmentCost(attachment, weapon)} pts${travada ? ' · não encaixa com as peças de agora' : ''}` : 'Sem acessório'}
+      label={attachment ? `${attachmentGameName(attachment, weapon)} · ${attachmentCost(attachment, weapon)} pts${travada ? ' · não encaixa com as peças de agora' : ''}` : 'Sem acessório'}
     >
       <button
         type="button"
@@ -669,15 +669,15 @@ function OptionTile({
           className="line-clamp-2 w-full text-[10px] leading-tight"
           style={{ color: active ? 'var(--text)' : 'var(--text-soft)' }}
         >
-          {attachment ? attachmentName(attachment, weapon) : 'Vazio'}
+          {attachment ? attachmentGameName(attachment, weapon) : 'Vazio'}
         </span>
 
-        {attachment && (
+        {attachment && attachmentSubtitle(attachment, weapon) && (
           <span
             className="line-clamp-1 w-full text-[9px] leading-tight"
             style={{ color: 'var(--text-dim)' }}
           >
-            {attachment.originalName}
+            {attachmentSubtitle(attachment, weapon)}
           </span>
         )}
       </button>
