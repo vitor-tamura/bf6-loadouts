@@ -15,7 +15,8 @@ import { buildCost, type CombatRange, type LoadoutAdvice } from './recommend';
  */
 
 export interface MontagemLida {
-  mapa: 'grande' | 'pequeno';
+  /** `qualquer`: a leitura não separa por tamanho de mapa. */
+  mapa: 'grande' | 'pequeno' | 'qualquer';
   pecas: Partial<Record<SlotId, string>>;
   /** Peças que a página cita e o catálogo não tem. */
   fora: string[];
@@ -26,9 +27,11 @@ export interface MontagensDaArma {
   nome: string;
   lidaEm: string;
   opcoes: MontagemLida[];
+  /** As peças saíram de um texto sobre a arma, e não de uma lista: a página dela ainda não existe. */
+  doTexto?: boolean;
 }
 
-const TITULO = { grande: 'mapas grandes', pequeno: 'mapas pequenos' } as const;
+const TITULO = { grande: 'mapas grandes', pequeno: 'mapas pequenos', qualquer: 'qualquer mapa' } as const;
 
 /** Slots que se sacrificam primeiro quando a conta não fecha, do menos ao mais importante. */
 const DISPENSAVEIS: SlotId[] = ['opticAccessory', 'leftRail', 'rightRail', 'ergonomics', 'magazine', 'underbarrel', 'muzzle'];
@@ -99,9 +102,11 @@ export function sugestaoDaComunidade(
     attachments: principal.attachments,
     why: {},
     reason: [
-      repete
-        ? 'É a montagem que a comunidade usa tanto em mapas grandes quanto em pequenos.'
-        : `É a montagem que a comunidade usa em ${TITULO[principal.mapa]}.`,
+      lidas.doTexto
+        ? 'Arma nova: a comunidade ainda não publicou a lista de peças. Esta montagem sai do que já se escreveu sobre ela.'
+        : repete
+          ? 'É a montagem que a comunidade usa tanto em mapas grandes quanto em pequenos.'
+          : `É a montagem que a comunidade usa em ${TITULO[principal.mapa]}.`,
       ...principal.ajustes.map((ajuste) => `${ajuste}.`),
     ].join(' '),
     playstyle: null,

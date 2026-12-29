@@ -1690,6 +1690,26 @@
       ],
       "lidaEm": "2026-12-29"
     },
+    "mk-1-mod-0": {
+      "url": "https://unplayed.gg/blog/bf6-mk-1-mod-0",
+      "nome": "unplayed.gg — Mk 1 Mod 0",
+      "opcoes": [
+        {
+          "mapa": "qualquer",
+          "pecas": {
+            "muzzle": "muzzle-lightened-suppressor",
+            "barrel": "barrel-20-factory-mk-1-mod-0",
+            "underbarrel": "underbarrel-slim-angled",
+            "magazine": "magazine-15rnd-magazine-mk-1-mod-0",
+            "ammo": "ammo-fmj",
+            "sight": "sight-pvq-31-4-00x"
+          },
+          "fora": []
+        }
+      ],
+      "lidaEm": "2026-12-29",
+      "doTexto": true
+    },
     "mk-24": {
       "url": "https://wzstats.gg/battlefield-6/best-loadouts/mk-24",
       "nome": "wzstats.gg — montagens da Mk 24",
@@ -1720,6 +1740,26 @@
         }
       ],
       "lidaEm": "2026-12-29"
+    },
+    "nsw4": {
+      "url": "https://battlefinity.gg/weapon/BF6/nsw4",
+      "nome": "battlefinity.gg — NSW4",
+      "opcoes": [
+        {
+          "mapa": "qualquer",
+          "pecas": {
+            "muzzle": "muzzle-long-suppressor",
+            "barrel": "barrel-cryogenic",
+            "underbarrel": "underbarrel-slim-angled",
+            "magazine": "magazine-30rnd-magazine",
+            "ammo": "ammo-supersonic-fmj",
+            "sight": "sight-ro-m-1-75x"
+          },
+          "fora": []
+        }
+      ],
+      "lidaEm": "2026-12-29",
+      "doTexto": true
     },
     "nvo-228e": {
       "url": "https://wzstats.gg/battlefield-6/best-loadouts/nvo-228e",

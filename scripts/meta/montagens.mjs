@@ -273,6 +273,78 @@ export async function lerMontagens(armas, { hoje }) {
   return material;
 }
 
+/** De quantos em quantos dias a montagem tirada de texto é refeita. */
+const VALIDADE_DO_TEXTO = 14;
+
+/**
+ * As armas que têm leitura em texto e nenhuma página com as peças.
+ *
+ * É a arma recém-lançada: a comunidade já escreve sobre ela e a página de
+ * montagem ainda não saiu. A que já foi tirada do texto só volta à lista depois
+ * de duas semanas — o texto muda de palavras a cada leitura, e refazer sempre
+ * trocaria a montagem do botão sem a comunidade ter mudado de ideia.
+ */
+export function armasSoComTexto(armas, builds, montagens, hoje) {
+  const dias = (de) => (Date.parse(hoje) - Date.parse(de)) / 86_400_000;
+  return armas.flatMap((arma) => {
+    const atual = montagens[arma.id];
+    if (atual && !(atual.doTexto && dias(atual.lidaEm) >= VALIDADE_DO_TEXTO)) return [];
+    const leitura = builds.find((item) => item.weapon === arma.id);
+    return leitura?.source ? [{ arma, leitura }] : [];
+  });
+}
+
+/**
+ * Pede ao modelo que troque o texto pelos nomes do catálogo — e só isso.
+ *
+ * As peças vão da mais usada nas outras armas para a menos: quando o texto diz
+ * só "mira de 1,75x" e há três, a primeira da lista é a que a comunidade monta.
+ */
+export function promptDoTexto(arma, texto, montagens = {}) {
+  const uso = new Map();
+  for (const { opcoes } of Object.values(montagens)) {
+    for (const id of opcoes.flatMap((opcao) => Object.values(opcao.pecas))) uso.set(id, (uso.get(id) ?? 0) + 1);
+  }
+  const cardapio = [...attachmentsForWeapon(arma)].map(([slot, pecas]) => {
+    const porUso = [...pecas].sort((a, b) => (uso.get(b.id) ?? 0) - (uso.get(a.id) ?? 0));
+    const nomes = porUso.map((peca) => nomesDoJogo.porArma[arma.id]?.[peca.id] ?? nomesDoJogo.geral[peca.id] ?? peca.originalName);
+    return `- ${slot} (${SLOTS_BY_ID.get(slot).name}): ${[...new Set(nomes)].join(' | ')}`;
+  });
+
+  return `Abaixo está o que a comunidade de Battlefield 6 escreve sobre a montagem da ${arma.name}. Troque cada peça citada pelo nome dela no catálogo.
+
+## Texto
+"""
+${texto}
+"""
+
+## Catálogo, no formato "slot (nome): peças"
+${cardapio.join('\n')}
+
+## Regras
+- Se o texto traz mais de uma montagem, use a primeira, que é a principal.
+- Só entra peça que o texto cita. Slot de que ele não fala fica fora: não complete a montagem por conta própria.
+- Uma peça por slot, com o nome copiado exatamente do catálogo.
+- Se o texto cita só o tipo ("mira de 1,75x") e o catálogo tem várias iguais, escolha a primeira da lista.
+
+Responda SOMENTE com este JSON, sem cercas de código:
+
+{"pecas":{"slot":"NOME DO CATÁLOGO"}}`;
+}
+
+/** Menos que isto não é uma montagem: é uma peça solta citada de passagem. */
+const MINIMO_DO_TEXTO = 3;
+
+/** A resposta conferida contra o catálogo; `null` quando sobra pouco para chamar de montagem. */
+export function pecasDoTexto(arma, escolhas) {
+  const pecas = {};
+  for (const [slot, nome] of Object.entries(escolhas ?? {})) {
+    const peca = arma.slots.includes(slot) && typeof nome === 'string' ? pecaPorNome(arma, slot, nome) : null;
+    if (peca) pecas[peca.slot] = peca.id;
+  }
+  return Object.keys(pecas).length >= MINIMO_DO_TEXTO ? pecas : null;
+}
+
 /**
  * As montagens da rodada por cima das anteriores.
  *

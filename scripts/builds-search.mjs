@@ -34,7 +34,9 @@
  * ## As peças, sem modelo
  *
  * A mesma página lista a peça de cada slot, e `lerPecas` as casa com o catálogo
- * por nome. Isso vai em `montagens` e é o que o botão aplica.
+ * por nome. Isso vai em `montagens` e é o que o botão aplica. Arma nova, que
+ * ainda não tem a página, tem as peças tiradas do texto que se escreveu sobre
+ * ela — aí sim por um modelo, uma vez, e não a cada clique.
  *
  * ## O que entra no arquivo
  *
@@ -48,7 +50,7 @@ import { readFileSync, writeFileSync } from 'node:fs';
 import { WEAPONS } from '../src/data/weapons.ts';
 import { SHORT_CATEGORY_NAMES } from '../src/data/classes.ts';
 import { armaPorNome, extrairJson } from './meta/leitura.mjs';
-import { juntarMontagens, lerMontagens } from './meta/montagens.mjs';
+import { armasSoComTexto, juntarMontagens, lerMontagens, pecasDoTexto, promptDoTexto } from './meta/montagens.mjs';
 import {
   candidatos,
   filaEsgotada,
@@ -181,7 +183,7 @@ Responda SOMENTE com este JSON, sem cercas de código:
  * Sem busca a fila começa pelos gratuitos do OpenRouter e termina no Gemini
  * gratuito (`meta/provedores.mjs`).
  */
-async function perguntarSemMaterialDeFora(prompt) {
+async function perguntarSemMaterialDeFora(prompt, serve = (dados) => dados?.builds?.length > 0) {
   let ultimoErro = null;
 
   for await (const candidato of candidatos(MODELOS, { busca: false })) {
@@ -191,7 +193,7 @@ async function perguntarSemMaterialDeFora(prompt) {
         tentativas: MAX_TENTATIVAS,
       });
       const dados = extrairJson(resposta.texto);
-      if (!dados?.builds?.length) throw new Error('resposta sem JSON utilizável');
+      if (!serve(dados)) throw new Error('resposta sem JSON utilizável');
       return { dados, modelo: resposta.modelo };
     } catch (erro) {
       ultimoErro = erro;
@@ -474,6 +476,33 @@ async function main() {
 
   const mantidas = [...porArma.values()];
   const comLeitura = new Set(mantidas.map((item) => item.weapon));
+
+  /*
+   * 3. As peças da arma que só tem texto.
+   *
+   * Era o clique no botão que esperava um modelo escolher, por até vinte
+   * segundos, e às vezes nenhum respondia. Feita aqui, a escolha é uma só para
+   * todo mundo e o botão responde na hora.
+   */
+  for (const { arma, leitura } of armasSoComTexto(armas, mantidas, montagens, HOJE)) {
+    try {
+      const { dados, modelo } = await perguntarSemMaterialDeFora(
+        promptDoTexto(arma, leitura.advice, montagens),
+        (resposta) => pecasDoTexto(arma, resposta?.pecas) !== null,
+      );
+      const pecas = pecasDoTexto(arma, dados.pecas);
+      montagens[arma.id] = {
+        url: leitura.source,
+        nome: `${new URL(leitura.source).hostname.replace(/^www\./, '')} — ${arma.name}`,
+        opcoes: [{ mapa: 'qualquer', pecas, fora: [] }],
+        lidaEm: HOJE,
+        doTexto: true,
+      };
+      console.log(`[builds] ${arma.name}: ${Object.keys(pecas).length} peças tiradas do texto (${modelo})`);
+    } catch (erro) {
+      console.warn(`[builds] ${arma.name}: não deu para tirar as peças do texto — ${erro.message}`);
+    }
+  }
 
   const conteudo = {
     readAt: HOJE,

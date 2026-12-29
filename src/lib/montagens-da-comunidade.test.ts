@@ -53,6 +53,14 @@ describe('sugestão da comunidade', () => {
     expect(sugestao.reason).toContain('PEÇA NOVA (Cano)');
   });
 
+  it('avisa quando as peças saíram de um texto', () => {
+    const pecas = { muzzle: daArma('muzzle')[0].id };
+    const sugestao = sugestaoDaComunidade(arma, 'curta', { ...lida([{ mapa: 'qualquer', pecas, fora: [] }]), doTexto: true })!;
+    expect(sugestao.attachments.muzzle).toBe(pecas.muzzle);
+    expect(sugestao.reason).toContain('Arma nova');
+    expect(sugestao.alternative).toBeNull();
+  });
+
   it('arma sem página fica sem sugestão, para quem chama decidir', () => {
     expect(sugestaoDaComunidade(arma, 'media', undefined)).toBeNull();
   });

@@ -1,7 +1,17 @@
 import { describe, expect, it } from 'vitest';
 import { attachmentsForWeapon } from '../../src/data/attachments.ts';
 import { WEAPONS_BY_ID } from '../../src/data/weapons.ts';
-import { ehModoDoMultiplayer, enderecoPresumido, juntarMontagens, lerPecas, linksDeMontagem, recortarMontagens } from './montagens.mjs';
+import {
+  armasSoComTexto,
+  ehModoDoMultiplayer,
+  enderecoPresumido,
+  juntarMontagens,
+  lerPecas,
+  linksDeMontagem,
+  pecasDoTexto,
+  promptDoTexto,
+  recortarMontagens,
+} from './montagens.mjs';
 
 describe('linksDeMontagem', () => {
   it('casa o slug da página com a arma do arsenal', () => {
@@ -93,5 +103,40 @@ describe('juntarMontagens', () => {
     expect(Object.keys(ontem)).toEqual(['ef88', 'm16a4']);
     expect(juntarMontagens(ontem, pagina('2026-01-03'))).toEqual(ontem);
     expect(juntarMontagens(ontem, pagina('2026-01-03', [])).m16a4).toEqual(ontem.m16a4);
+  });
+});
+
+describe('arma que só tem texto', () => {
+  const arma = WEAPONS_BY_ID.get('m16a4');
+  const builds = [{ weapon: 'm16a4', advice: 'Supressor longo e mira de 1,75x.', source: 'https://exemplo.com/m16a4' }];
+
+  it('entra na lista só enquanto não há página, e volta depois de duas semanas', () => {
+    const deTexto = { url: 'u', nome: 'n', opcoes: [], doTexto: true, lidaEm: '2026-01-01' };
+    const quem = (montagens, hoje) => armasSoComTexto([arma], builds, montagens, hoje).map((item) => item.arma.id);
+    expect(quem({}, '2026-01-02')).toEqual(['m16a4']);
+    expect(quem({ m16a4: deTexto }, '2026-01-10')).toEqual([]);
+    expect(quem({ m16a4: deTexto }, '2026-01-15')).toEqual(['m16a4']);
+    expect(quem({ m16a4: { ...deTexto, doTexto: undefined } }, '2026-03-01')).toEqual([]);
+    expect(armasSoComTexto([arma], [{ ...builds[0], source: null }], {}, '2026-01-02')).toEqual([]);
+  });
+
+  it('a página, quando sai, toma o lugar do texto', () => {
+    const opcoes = [{ mapa: 'grande', pecas: { ammo: 'ammo-fmj' }, fora: [] }];
+    const antes = { m16a4: { url: 'u', nome: 'n', opcoes: [], doTexto: true, lidaEm: '2026-01-01' } };
+    const depois = juntarMontagens(antes, new Map([['m16a4', { url: 'p', name: 'P', date: '2026-01-05', pecas: opcoes }]]));
+    expect(depois.m16a4).toEqual({ url: 'p', nome: 'P', opcoes, lidaEm: '2026-01-05' });
+  });
+
+  it('põe a peça mais usada na frente no catálogo do pedido', () => {
+    const ultima = attachmentsForWeapon(arma).get('sight').at(-1);
+    const primeira = (montagens) => promptDoTexto(arma, 'texto', montagens).match(/- sight \(Mira\): ([^|]+) \|/)[1];
+    expect(primeira({ x: { opcoes: [{ pecas: { sight: ultima.id } }] } })).not.toBe(primeira({}));
+  });
+
+  it('descarta nome inventado, e não chama duas peças de montagem', () => {
+    const escolhas = { ammo: 'FMJ', underbarrel: 'Slim Handstop', sight: 'RO-M 1.75x', muzzle: 'Supressor que não existe' };
+    expect(Object.keys(pecasDoTexto(arma, escolhas)).sort()).toEqual(['ammo', 'sight', 'underbarrel']);
+    expect(pecasDoTexto(arma, { ammo: 'FMJ', sight: 'RO-M 1.75x' })).toBeNull();
+    expect(pecasDoTexto(arma, undefined)).toBeNull();
   });
 });
