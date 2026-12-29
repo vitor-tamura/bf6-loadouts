@@ -1,14 +1,14 @@
 {
   "fonte": {
     "repo": "raymdl/BF6-Weapon-Analyzer",
-    "commit": "bf432927520621ff7a84e994df5f84d3a4eae70b",
-    "data": "2026-12-28T15:36:38Z",
+    "commit": "8006a711585300a24108816661ff2549074c923d",
+    "data": "2026-12-29T18:55:52Z",
     "versaoDeclarada": "2.1.3.0"
   },
   "ultimaLeitura": {
     "repo": "raymdl/BF6-Weapon-Analyzer",
-    "commit": "bf432927520621ff7a84e994df5f84d3a4eae70b",
-    "data": "2026-12-28T15:36:38Z",
+    "commit": "8006a711585300a24108816661ff2549074c923d",
+    "data": "2026-12-29T18:55:52Z",
     "versaoDeclarada": "2.1.3.0"
   },
   "resumo": {
@@ -23,7 +23,7 @@
     "pecasDoSiteSemPar": 4,
     "pecasSemArma": 49,
     "carregadoresAmbiguos": 1,
-    "canosParaRevisar": 1
+    "canosParaRevisar": 0
   },
   "armas": [
     {
@@ -9475,27 +9475,7 @@
         "papel": "light"
       }
     ],
-    "revisar": [
-      {
-        "arma": "vssm",
-        "motivo": "o Analyzer usa papel sem nome na tela de seleção (ou dois papéis com o mesmo nome)",
-        "papeisDoJogo": ["vssm_suppressed", "vssm_suppressed_asm"],
-        "noSite": [
-          {
-            "peca": "barrel-21-5-factory",
-            "papel": "Cano Básico"
-          },
-          {
-            "peca": "barrel-21-5-fluted",
-            "papel": "Cano Leve"
-          },
-          {
-            "peca": "barrel-24-extended",
-            "papel": "Cano Estendido"
-          }
-        ]
-      }
-    ],
+    "revisar": [],
     "duplicados": [],
     "custoPorPapel": [
       {
@@ -9542,6 +9522,16 @@
         "papel": "Cano Curto Leve",
         "site": 25,
         "jogo": 25
+      },
+      {
+        "papel": "Cano com Supressor",
+        "site": 30,
+        "jogo": 30
+      },
+      {
+        "papel": "Cano com Supressor ASM",
+        "site": 20,
+        "jogo": 20
       }
     ],
     "pelosNomes": [
