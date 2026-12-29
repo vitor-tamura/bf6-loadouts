@@ -19,6 +19,9 @@
  * devolve o que conseguiu, e arma sem material volta para a pergunta com busca.
  */
 
+import { readFileSync } from 'node:fs';
+import { attachmentsForWeapon } from '../../src/data/attachments.ts';
+import { SLOTS_BY_ID } from '../../src/data/classes.ts';
 import { WEAPONS } from '../../src/data/weapons.ts';
 import { htmlToText } from '../catalog/lib/http.ts';
 import { chave } from './leitura.mjs';
@@ -94,6 +97,139 @@ export function recortarMontagens(textoDaPagina) {
     .filter(({ modo }) => ehModoDoMultiplayer(modo));
 }
 
+/** O slot como a página o escreve → o nosso. */
+const SLOT_DA_PAGINA = {
+  Barrel: 'barrel',
+  Muzzle: 'muzzle',
+  Underbarrel: 'underbarrel',
+  Magazine: 'magazine',
+  Ammunition: 'ammo',
+  Ergonomics: 'ergonomics',
+  Scope: 'sight',
+  'Optic Accessory': 'opticAccessory',
+  'Left Accessory': 'leftRail',
+  'Right Accessory': 'rightRail',
+  'Top Accessory': 'rightRail',
+};
+
+const nomesDoJogo = JSON.parse(readFileSync(new URL('../../src/data/nomes-do-jogo.json', import.meta.url), 'utf8'));
+
+/**
+ * O nome da peça, do jeito que serve para comparar.
+ *
+ * A página escreve "HYBRID SUPPRESSOR [S]", "30RND FAST MAG" e `8.37" LONG`; o
+ * catálogo, "Hybrid Suppressor (S)" e "30rnd Fast Mag". Sem caixa e sem
+ * pontuação são a mesma peça. O ponto entre números fica: `1.00X` e `10.0X`
+ * são miras diferentes.
+ */
+export const chaveDaPeca = (nome) =>
+  String(nome ?? '')
+    .toLowerCase()
+    .replace(/(\d)\.(\d)/g, '$1_$2')
+    .replace(/[^a-z0-9_]/g, '');
+
+/** Erros de digitação que a página repete em toda arma. */
+const GRAFIAS = [
+  [/extented/i, 'extended'],
+  [/prisim/i, 'prism'],
+  [/reciever/i, 'receiver'],
+];
+
+/**
+ * A peça do catálogo com aquele nome, naquele slot daquela arma.
+ *
+ * Devolve a peça ou `null`: em dúvida entre duas, nenhuma serve.
+ */
+function pecaPorNome(arma, slot, escrito) {
+  const nome = GRAFIAS.reduce((texto, [errado, certo]) => texto.replace(errado, certo), String(escrito ?? ''));
+  const procurada = chaveDaPeca(nome);
+  const porSlot = attachmentsForWeapon(arma);
+  const nomes = (peca) => [
+    nomesDoJogo.porArma[arma.id]?.[peca.id],
+    nomesDoJogo.geral[peca.id],
+    peca.originalName,
+  ];
+  // O nome desta arma manda sobre o geral: o mesmo cano muda de nome entre elas.
+  const unica = (pecas) => {
+    for (const qual of [0, 1, 2]) {
+      const achadas = pecas.filter((peca) => chaveDaPeca(nomes(peca)[qual]) === procurada);
+      if (achadas.length === 1) return achadas[0];
+    }
+    return null;
+  };
+
+  const doSlot = porSlot.get(slot) ?? [];
+  const exata = unica(doSlot);
+  if (exata) return exata;
+
+  // "36 RND" e "20 FAST": o carregador abreviado, que é o comum ou o rápido.
+  const abreviado = slot === 'magazine' && nome.match(/^(\d+) ?(RND|FAST)$/i);
+  if (abreviado) {
+    const rapido = /fast/i.test(abreviado[2]);
+    const achadas = doSlot.filter((peca) => {
+      const chave = chaveDaPeca(nomes(peca).find(Boolean));
+      return chave.startsWith(`${abreviado[1]}rnd`) && /fast/.test(chave) === rapido;
+    });
+    if (achadas.length === 1) return achadas[0];
+  }
+
+  // "BASIC" numa arma de um cano só é aquele cano.
+  if (slot === 'barrel' && doSlot.length === 1) return doSlot[0];
+
+  // O laser aparece como "Top", "Left" e até "Underbarrel" conforme a arma;
+  // aqui ele mora sempre no mesmo trilho, e o nome basta para achá-lo.
+  return unica([...porSlot.values()].flat());
+}
+
+/**
+ * As montagens do multiplayer, peça por peça, com os ids do nosso catálogo.
+ *
+ * É a parte que não precisa de modelo nenhum. A página já lista a peça de cada
+ * slot pelo nome que o jogo usa, e casar nome com nome é conta exata. Pedir a
+ * um modelo que lesse o texto e outro que escolhesse as peças de novo devolvia
+ * uma montagem parecida, e não a da página: para a B36A4 a comunidade usa o
+ * cano 510mm DMR, e o botão montava o 480mm MG.
+ *
+ * Montagem com peça que não casou fica com `fora` preenchido. Quem chama decide;
+ * aqui ninguém troca uma peça desconhecida pela mais parecida.
+ */
+export function lerPecas(html, arma) {
+  const linhas = String(html ?? '')
+    .replace(/<(script|style)[\s\S]*?<\/\1>/gi, ' ')
+    .replace(/<!--[\s\S]*?-->/g, ' ')
+    .replace(/<[^>]+>/g, '\n')
+    .replace(/&nbsp;|&#160;/g, ' ')
+    .replace(/&quot;|&#34;/g, '"')
+    .replace(/&#39;|&apos;/g, "'")
+    .replace(/&amp;/g, '&')
+    .split('\n')
+    .map((linha) => linha.replace(/\s+/g, ' ').trim())
+    .filter(Boolean);
+
+  const montagens = [];
+  let atual = null;
+
+  for (const [i, linha] of linhas.entries()) {
+    const cabecalho = linha.match(/^Best .{1,40}? Loadout for Battlefield 6 (.{1,30}?) in Season \d+$/i);
+    if (cabecalho) {
+      const mapa = /big/i.test(cabecalho[1]) ? 'grande' : /small/i.test(cabecalho[1]) ? 'pequeno' : null;
+      atual = mapa && ehModoDoMultiplayer(cabecalho[1]) ? { mapa, pecas: {}, fora: [] } : null;
+      if (atual) montagens.push(atual);
+      continue;
+    }
+    // Depois das montagens vêm a posição da arma e a lista de todas as peças.
+    if (/^(Ranking|Stats) of the /i.test(linha)) atual = null;
+    // Nome, slot, custo: é o custo em seguida que distingue a peça montada de um título.
+    if (!atual || !/^\d+$/.test(linhas[i + 1] ?? '') || !SLOT_DA_PAGINA[linha]) continue;
+
+    const peca = pecaPorNome(arma, SLOT_DA_PAGINA[linha], linhas[i - 1]);
+    if (peca) atual.pecas[peca.slot] = peca.id;
+    else atual.fora.push(`${linhas[i - 1]} (${SLOTS_BY_ID.get(SLOT_DA_PAGINA[linha]).name})`);
+  }
+
+  return montagens.filter((montagem) => Object.keys(montagem.pecas).length > 0);
+}
+
 async function baixar(url) {
   const resposta = await fetch(url, { headers: { 'user-agent': USER_AGENT }, signal: AbortSignal.timeout(30_000) });
   if (!resposta.ok) throw new Error(`${resposta.status} ${resposta.statusText}`);
@@ -120,10 +256,11 @@ export async function lerMontagens(armas, { hoje }) {
       armas.slice(i, i + EM_PARALELO).map(async (arma) => {
         const url = links.get(arma.id) ?? enderecoPresumido(arma);
         try {
-          const montagens = recortarMontagens(htmlToText(await baixar(url)));
+          const html = await baixar(url);
+          const montagens = recortarMontagens(htmlToText(html));
           if (!montagens.length) throw new Error('nenhuma montagem do multiplayer na página');
           const texto = montagens.map((m) => m.texto).join('\n').slice(0, MAX_POR_ARMA);
-          material.set(arma.id, { url, name: `wzstats.gg — montagens da ${arma.name}`, date: hoje, texto });
+          material.set(arma.id, { url, name: `wzstats.gg — montagens da ${arma.name}`, date: hoje, texto, pecas: lerPecas(html, arma) });
         } catch (erro) {
           console.warn(`[builds] sem material para ${arma.name} — ${url}: ${erro.message}`);
         }
@@ -134,4 +271,24 @@ export async function lerMontagens(armas, { hoje }) {
   }
 
   return material;
+}
+
+/**
+ * As montagens da rodada por cima das anteriores.
+ *
+ * Arma cuja página não abriu hoje fica com a de ontem. `lidaEm` só anda quando a
+ * montagem muda, para o arquivo não ganhar 69 linhas de diferença por dia.
+ */
+export function juntarMontagens(anteriores, material) {
+  const juntas = { ...anteriores };
+  for (const [id, { url, name, date, pecas }] of material) {
+    if (!pecas?.length) continue;
+    const nova = { url, nome: name, opcoes: pecas };
+    const { lidaEm, ...velha } = juntas[id] ?? {};
+    for (const { mapa, fora } of pecas) {
+      if (fora.length) console.warn(`[builds] ${id} (${mapa}): fora do catálogo — ${fora.join(', ')}`);
+    }
+    juntas[id] = JSON.stringify(velha) === JSON.stringify(nova) ? { ...nova, lidaEm } : { ...nova, lidaEm: date };
+  }
+  return Object.fromEntries(Object.entries(juntas).sort(([a], [b]) => a.localeCompare(b)));
 }

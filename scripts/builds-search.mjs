@@ -31,6 +31,11 @@
  * Na leitura sem busca a fonte de cada arma é a página baixada, e não a que o
  * modelo declarar: endereço que o script não abriu não sustenta nada.
  *
+ * ## As peças, sem modelo
+ *
+ * A mesma página lista a peça de cada slot, e `lerPecas` as casa com o catálogo
+ * por nome. Isso vai em `montagens` e é o que o botão aplica.
+ *
  * ## O que entra no arquivo
  *
  * Só o que a busca sustentou: a arma, uma frase do que a comunidade monta nela,
@@ -43,7 +48,7 @@ import { readFileSync, writeFileSync } from 'node:fs';
 import { WEAPONS } from '../src/data/weapons.ts';
 import { SHORT_CATEGORY_NAMES } from '../src/data/classes.ts';
 import { armaPorNome, extrairJson } from './meta/leitura.mjs';
-import { lerMontagens } from './meta/montagens.mjs';
+import { juntarMontagens, lerMontagens } from './meta/montagens.mjs';
 import {
   candidatos,
   filaEsgotada,
@@ -249,11 +254,6 @@ async function main() {
     return;
   }
 
-  if (!temAlgumaChave()) {
-    console.error('Falta ANTHROPIC_API_KEY, OPENROUTER_API_KEY ou GEMINI_API_KEY.');
-    process.exit(1);
-  }
-
   const anterior = leituraAnterior();
   const jaLidas = new Set((anterior.builds ?? []).map((item) => item.weapon));
   const soFaltantes = process.argv.includes('--faltantes');
@@ -346,6 +346,24 @@ async function main() {
    */
   const material = process.env.BUILDS_SO_BUSCA === '1' ? new Map() : await lerMontagens(armas, { hoje: HOJE });
   console.log(`[builds] material baixado para ${material.size} de ${armas.length} armas.`);
+
+  /*
+   * As peças são gravadas já, antes de perguntar a quem quer que seja.
+   *
+   * Elas saem da página por conta exata e são o que o botão "Sugestão da
+   * comunidade" monta. Um dia sem modelo nenhum respondendo não pode impedir
+   * que cheguem ao site: só a frase sobre a montagem depende de modelo.
+   */
+  const montagens = juntarMontagens(anterior.montagens, material);
+  if (JSON.stringify(montagens) !== JSON.stringify(anterior.montagens ?? {})) {
+    writeFileSync(DESTINO, `${JSON.stringify({ ...anterior, montagens }, null, 2)}\n`, 'utf8');
+    console.log(`[builds] montagens peça por peça: ${Object.keys(montagens).length} armas.`);
+  }
+
+  if (!temAlgumaChave()) {
+    console.error('Falta ANTHROPIC_API_KEY, OPENROUTER_API_KEY ou GEMINI_API_KEY: a frase sobre cada montagem fica como estava.');
+    process.exit(1);
+  }
 
   const comMaterial = armas.filter((arma) => material.has(arma.id));
   for (let inicio = 0; inicio < comMaterial.length; inicio += LOTE) {
@@ -466,6 +484,7 @@ async function main() {
       .filter((fonte, i, todas) => todas.findIndex((f) => f.url === fonte.url) === i)
       .slice(0, MAX_FONTES),
     withoutEvidence: arsenal.map((arma) => arma.id).filter((id) => !comLeitura.has(id)),
+    montagens,
   };
 
   const anteriorBruto = (() => {

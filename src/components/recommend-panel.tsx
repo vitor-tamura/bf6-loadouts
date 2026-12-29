@@ -248,8 +248,8 @@ export function RecommendPanel({
         className="mt-4 mb-0 text-[11px]"
         style={{ color: 'var(--text-dim)' }}
       >
-        Leitura automática de guias e discussões recentes — ninguém revisou antes de aparecer aqui.
-        As peças e o orçamento, esses o site confere contra o arsenal da {weapon.name}.
+        Leitura automática, sem revisão de ninguém antes de aparecer aqui. As peças e o orçamento o
+        site confere contra o arsenal da {weapon.name}.
       </Typography.Paragraph>
     </div>
   );

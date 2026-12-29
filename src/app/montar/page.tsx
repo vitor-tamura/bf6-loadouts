@@ -205,23 +205,16 @@ function BuilderPage() {
       />
 
       <main className="mx-auto max-w-[1600px] px-3 py-3">
-        {/* Preview: sempre visível, é a resposta imediata a cada acessório. */}
-        {weapon && (
-          /*
-            `sticky!` com o important: o `.ant-card` traz `position: relative` na
-            mesma especificidade da classe do Tailwind e ganhava por ordem no
-            arquivo. O `top-[64px]` continuava valendo, e um elemento `relative`
-            deslocado ocupa o lugar antigo no fluxo e é pintado 64px abaixo — o
-            preview passou a cobrir a faixa de busca inteira.
-          */
-          <Panel className="sticky! top-[64px] z-20 mb-3 lg:static!" padding={8}>
-            {/* Largura limitada: com a proporção 8:3 do quadro, deixar o preview
-                ocupar 1600 px transformaria a arma em um painel de 600 px de
-                altura e empurraria todo o resto para fora da tela. */}
+        {/* No celular, a arma acompanha as abas. Na de montar ela já é o centro da
+            tela, e no computador essa coluna está sempre à vista. */}
+        {weapon && tab !== 'montar' && (
+          // `sticky!`: o `.ant-card` traz `position: relative` na mesma
+          // especificidade da classe do Tailwind, e ganhava por ordem no arquivo.
+          <Panel className="sticky! top-[64px] z-20 mb-3 lg:hidden!" padding={8}>
             <WeaponPreview
               weapon={weapon}
               withLabel
-              className="mx-auto w-full max-w-[560px] lg:max-w-[760px]"
+              className="mx-auto w-full max-w-[560px]"
             />
           </Panel>
         )}
@@ -276,25 +269,13 @@ function BuilderPage() {
             {weapon ? (
               <div className="space-y-3">
                 <Panel>
-                  {/* Arma nova chega ao site antes de o jogo dela ser lido; até lá não há ficha. */}
-                  {indiceDeMecanicas.includes(weapon.id) && (
-                  <Link
-                    href={`/armas/${weapon.id}/?${LOADOUT_PARAM}=${encodeLoadout(loadout)}`}
-                    className="vai bevel-sm touch mb-3 flex items-center justify-between gap-3 px-3 py-2 text-sm"
-                    style={{ background: 'color-mix(in oklab, var(--accent) 12%, var(--surface-raised))', border: '1px solid var(--accent)' }}
-                  >
-                    <span>
-                      <strong>Entenda esta montagem</strong>
-                      <span className="block text-[12px]" style={{ color: 'var(--text-soft)' }}>Recuo, alvo de treino e o efeito exato de cada peça</span>
-                    </span>
-                    <span aria-hidden className="vai__seta" style={{ color: 'var(--accent)' }}>▸</span>
-                  </Link>
-                  )}
-                  <BudgetBar budget={budget} />
-                  <div className="mt-2 flex items-center justify-between gap-2">
-                    <p className="text-[12px] leading-snug" style={{ color: 'var(--text-soft)' }}>
-                      {weapon.summary}
-                    </p>
+                  <div className="mb-3 flex items-start justify-between gap-3">
+                    <div className="min-w-0">
+                      <h2 className="font-display text-2xl leading-none font-semibold tracking-wide">{weapon.name}</h2>
+                      <p className="mt-1 text-[12px] leading-snug" style={{ color: 'var(--text-soft)' }}>
+                        {weapon.summary}
+                      </p>
+                    </div>
                     <Button
                       type="link"
                       size="small"
@@ -305,25 +286,42 @@ function BuilderPage() {
                       Limpar
                     </Button>
                   </div>
+                  <BudgetBar budget={budget} />
                   {/* A montagem pronta antes da manual: quem não quer decidir
                       slot a slot resolve num clique. */}
-                  <div className="mt-2 border-t pt-2" style={{ borderColor: 'var(--border-soft)' }}>
+                  <div className="mt-3 mb-4">
                     <RecommendButton
                       key={weapon.id}
                       weapon={weapon}
                       onLoadout={applyRecommendation}
                     />
                   </div>
+
+                  <SlotsPanel
+                    key={weapon.id}
+                    weapon={weapon}
+                    chosen={loadout.attachments}
+                    onSelect={trocarPeca}
+                    currentSpend={budget.spent}
+                    mecanica={mecanica}
+                    aviso={avisos.principal}
+                  />
                 </Panel>
 
-                <SlotsPanel
-                  weapon={weapon}
-                  chosen={loadout.attachments}
-                  onSelect={trocarPeca}
-                  currentSpend={budget.spent}
-                  mecanica={mecanica}
-                  aviso={avisos.principal}
-                />
+                {/* Arma nova chega ao site antes de o jogo dela ser lido; até lá não há ficha. */}
+                {indiceDeMecanicas.includes(weapon.id) && (
+                  <Link
+                    href={`/armas/${weapon.id}/?${LOADOUT_PARAM}=${encodeLoadout(loadout)}`}
+                    className="vai bevel-sm touch flex items-center justify-between gap-3 px-3 py-2 text-sm"
+                    style={{ background: 'color-mix(in oklab, var(--accent) 12%, var(--surface-raised))', border: '1px solid var(--accent)' }}
+                  >
+                    <span>
+                      <strong>Entenda esta montagem</strong>
+                      <span className="block text-[12px]" style={{ color: 'var(--text-soft)' }}>Recuo, alvo de treino e o efeito exato de cada peça</span>
+                    </span>
+                    <span aria-hidden className="vai__seta" style={{ color: 'var(--accent)' }}>▸</span>
+                  </Link>
+                )}
 
                 {/*
                   A secundária tem seção própria porque ela é uma arma inteira:
@@ -678,15 +676,18 @@ function SidearmSection({
       </Panel>
 
       {sidearm && (
+        <Panel padding={10}>
         <SlotsPanel
+          key={sidearm.id}
           weapon={sidearm}
           chosen={chosen}
           onSelect={onSelectAttachment}
-            mecanica={mecanica}
-            aviso={aviso}
+          mecanica={mecanica}
+          aviso={aviso}
           currentSpend={budget.spent}
           compact
         />
+        </Panel>
       )}
     </section>
   );

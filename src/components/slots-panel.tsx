@@ -2,14 +2,7 @@
 
 import { Hint } from '@/components/hint';
 import { Alert, Button, Card, Empty } from 'antd';
-import {
-  useEffect,
-  useLayoutEffect,
-  useRef,
-  useState,
-  type CSSProperties,
-  type RefObject,
-} from 'react';
+import { useEffect, useRef, useState, type CSSProperties } from 'react';
 import { attachmentsForWeapon } from '@/data/attachments';
 import { budgetFor, SLOTS_BY_ID } from '@/data/classes';
 import type { Attachment, Weapon, StatKey, SlotId } from '@/data/types';
@@ -18,14 +11,14 @@ import { attachmentCost, attachmentGameName, attachmentSubtitle, factoryAttachme
 import { textoDaExigencia } from '@/lib/exigencias';
 import { faltaPara, type MecanicaDaArma } from '@/lib/mecanicas';
 import { AttachmentIcon } from '@/components/icons/attachment-icon';
-import { AttachmentThumb } from './attachment-thumb';
+import { PalcoDaArma } from './palco-da-arma';
 
 /**
  * Montagem da arma.
  *
- * Os dez slots aparecem como blocos, cada um mostrando a peça encaixada — o
- * jogador reconhece a montagem inteira de relance, sem abrir nada. Ao abrir um
- * bloco, as opções também vêm com miniatura, custo em pontos e efeito.
+ * A arma aparece inteira, com uma linha para cada lugar que recebe peça (ver
+ * `palco-da-arma.tsx`). Abrir um lugar mostra as peças dele logo abaixo, com
+ * miniatura, custo em pontos e efeito.
  *
  * Peça que não cabe no orçamento continua visível, porém desabilitada: esconder
  * a opção deixaria o jogador sem entender por que ela sumiu.
@@ -234,14 +227,27 @@ export function SlotsPanel({
   mecanica?: MecanicaDaArma | null;
   /** A peça que acabou de sair por não encaixar. */
   aviso?: string | null;
-  /** Blocos menores, para a arma secundária. */
+  /** Chamadas menores, para a arma secundária. */
   compact?: boolean;
 }) {
   const [open, setOpen] = useState<SlotId | null>(null);
   const mounted = useCollapse(open);
-  const gridRef = useRef<HTMLDivElement>(null);
-  const columns = useGridColumns(gridRef);
+  const palcoRef = useRef<HTMLDivElement>(null);
+  const opcoesRef = useRef<HTMLDivElement>(null);
   const bySlot = attachmentsForWeapon(weapon);
+
+  /*
+   * As peças abrem embaixo da arma, e em tela baixa isso é fora da vista.
+   *
+   * Sobe só o que falta para a arma encostar no topo: as duas ficam na tela, e
+   * quem já via as peças não vê a página se mexer.
+   */
+  useEffect(() => {
+    if (!open) return;
+    const topo = opcoesRef.current?.getBoundingClientRect().top ?? 0;
+    if (topo < window.innerHeight - 320) return;
+    palcoRef.current?.scrollIntoView({ block: 'start', behavior: 'smooth' });
+  }, [open]);
 
   if (bySlot.size === 0) {
     return (
@@ -267,124 +273,53 @@ export function SlotsPanel({
     (a, b) => (SLOTS_BY_ID.get(a)?.order ?? 99) - (SLOTS_BY_ID.get(b)?.order ?? 99),
   );
 
-  /*
-   * A lista abre depois da **linha inteira**, não logo depois do bloco clicado.
-   *
-   * Um elemento de largura total no meio de uma linha empurra os blocos
-   * seguintes para baixo dele e deixa buracos onde eles estavam — a grade toda
-   * se remonta a cada clique. Emendando a lista no fim da linha, os blocos
-   * ficam onde estavam e só o espaço abaixo se abre.
-   *
-   * Qual é o último bloco da linha depende de quantas colunas a grade tem
-   * naquele momento, e isso muda com o breakpoint; daí a medição em vez de um
-   * número fixo.
-   */
-  const mountedIndex = mounted ? orderedSlots.indexOf(mounted) : -1;
-  const panelAfter =
-    mountedIndex < 0
-      ? -1
-      : Math.min(orderedSlots.length - 1, (Math.floor(mountedIndex / columns) + 1) * columns - 1);
+  const pecas = Object.fromEntries(
+    orderedSlots.flatMap((slot) => {
+      const peca = bySlot.get(slot)!.find((o) => o.id === chosen[slot]);
+      return peca ? [[slot, peca]] : [];
+    }),
+  );
 
   return (
-    <>
-    {/* Com um slot aberto o aviso vai para dentro dele, onde foi o clique. */}
-    {aviso && !open && <Alert key={aviso} type="warning" showIcon title={aviso} className="surge bevel-sm mb-2" />}
-    <div
-      ref={gridRef}
-      className={
-        compact
-          ? 'grid auto-rows-min grid-cols-3 content-start gap-1.5 sm:grid-cols-4 lg:grid-cols-6'
-          : 'grid auto-rows-min grid-cols-2 content-start gap-2 sm:grid-cols-3 lg:grid-cols-4'
-      }
-    >
-      {orderedSlots.map((slot, index) => {
-        const definition = SLOTS_BY_ID.get(slot)!;
-        const options = bySlot.get(slot)!;
-        const currentId = chosen[slot];
-        const current = options.find((o) => o.id === currentId) ?? null;
-        const expanded = open === slot;
+    <div ref={palcoRef} className="scroll-mt-[72px]">
+      {/* Com um slot aberto o aviso vai para dentro dele, onde foi o clique. */}
+      {aviso && !open && <Alert key={aviso} type="warning" showIcon title={aviso} className="surge bevel-sm mb-2" />}
 
-        return (
-          <div key={slot} className="contents">
-            <button
-              type="button"
-              onClick={() => setOpen(expanded ? null : slot)}
-              aria-expanded={expanded}
-              className="card bevel-sm flex flex-col items-center gap-1 p-2 text-center"
-              style={{
-                borderColor: expanded
-                  ? 'var(--accent)'
-                  : current
-                    ? 'color-mix(in oklab, var(--accent) 45%, var(--border-soft))'
-                    : 'var(--border-soft)',
-                // Os dez slots são a fila de decisões da tela: a sombra os põe
-                // um passo à frente do fundo, no mesmo tom das peças da grade.
-                boxShadow: expanded ? undefined : 'var(--card-shadow)',
-              }}
-            >
-              <span className="label w-full truncate">{definition.name}</span>
+      <PalcoDaArma
+        weapon={weapon}
+        slots={orderedSlots}
+        pecas={pecas}
+        aberto={open}
+        onAbrir={(slot) => setOpen(open === slot ? null : slot)}
+        compact={compact}
+      />
 
-              <span
-                className={`flex w-full items-center justify-center ${compact ? 'h-10' : 'h-14'}`}
-                style={{ background: 'var(--surface-raised)' }}
-              >
-                <AttachmentThumb attachment={current} slot={slot} size={compact ? 36 : 52} />
-              </span>
-
-              <span
-                className={`w-full leading-tight ${compact ? 'line-clamp-1 text-[10px]' : 'line-clamp-2 text-[12px]'}`}
-                style={{ color: current ? 'var(--text)' : 'var(--text-dim)' }}
-              >
-                {current ? attachmentGameName(current, weapon) : 'Vazio'}
-              </span>
-
-              {/* O nome em português só cabe no cartão inteiro; no compacto, o
-                  espaço mal comporta o nome principal. */}
-              {!compact && current && attachmentSubtitle(current, weapon) && (
-                <span
-                  className="line-clamp-1 w-full text-[10px] leading-tight"
-                  style={{ color: 'var(--text-dim)' }}
-                >
-                  {attachmentSubtitle(current, weapon)}
-                </span>
-              )}
-
-              {!compact && (
-                <span className="font-mono text-[11px]" style={{ color: 'var(--text-dim)' }}>
-                  {current ? `${attachmentCost(current, weapon)} pts` : '—'}
-                </span>
-              )}
-            </button>
-
-            {/*
-              A lista fica montada durante a saída — daí `mounted` em vez de
-              `open` — para que fechar seja tão animado quanto abrir. Só o slot
-              aberto ou o que está saindo existe no DOM, nunca os dois.
-            */}
-            {index === panelAfter && mounted && (
-              <div className="disclosure col-span-full" data-open={open === mounted}>
-                {/* A `key` faz a lista entrar de novo ao pular de um slot para outro da mesma linha. */}
-                <div key={mounted} className="surge">
-                  <SlotOptions
-                    slot={mounted}
-                    weapon={weapon}
-                    options={bySlot.get(mounted)!}
-                    chosenId={chosen[mounted] ?? null}
-                    currentSpend={currentSpend}
-                    aviso={aviso}
-                    impedimento={(id) => (mecanica ? faltaPara(mecanica, id, chosen).map((lista) => textoDaExigencia(lista, weapon)) : [])}
-                    budgetTotal={budgetFor(weapon.category)}
-                    onSelect={(id) => onSelect(mounted, id)}
-                    onClose={() => setOpen(null)}
-                  />
-                </div>
-              </div>
-            )}
+      {/*
+        A lista fica montada durante a saída — daí `mounted` em vez de `open` —
+        para que fechar seja tão animado quanto abrir.
+      */}
+      <div ref={opcoesRef}>
+        {mounted && (
+          <div className="disclosure" data-open={open === mounted}>
+            {/* A `key` faz a lista entrar de novo ao pular de um slot para outro. */}
+            <div key={mounted} className="surge">
+              <SlotOptions
+                slot={mounted}
+                weapon={weapon}
+                options={bySlot.get(mounted)!}
+                chosenId={chosen[mounted] ?? null}
+                currentSpend={currentSpend}
+                aviso={aviso}
+                impedimento={(id) => (mecanica ? faltaPara(mecanica, id, chosen).map((lista) => textoDaExigencia(lista, weapon)) : [])}
+                budgetTotal={budgetFor(weapon.category)}
+                onSelect={(id) => onSelect(mounted, id)}
+                onClose={() => setOpen(null)}
+              />
+            </div>
           </div>
-        );
-      })}
+        )}
+      </div>
     </div>
-    </>
   );
 }
 
@@ -678,35 +613,6 @@ function OptionTile({
       </button>
     </Hint>
   );
-}
-
-/**
- * Quantas colunas a grade tem agora.
- *
- * O número vem das classes responsivas (2, 3 ou 4 conforme a largura), então
- * não dá para fixá-lo no código sem repetir os breakpoints em dois lugares e
- * deixá-los divergir na primeira mudança de layout. Ler do estilo computado
- * mantém uma fonte só — o CSS.
- */
-function useGridColumns(ref: RefObject<HTMLElement | null>): number {
-  const [columns, setColumns] = useState(1);
-
-  useLayoutEffect(() => {
-    const grid = ref.current;
-    if (!grid) return;
-
-    const read = () => {
-      const track = getComputedStyle(grid).gridTemplateColumns;
-      setColumns(Math.max(1, track.split(' ').filter(Boolean).length));
-    };
-
-    read();
-    const observer = new ResizeObserver(read);
-    observer.observe(grid);
-    return () => observer.disconnect();
-  }, [ref]);
-
-  return columns;
 }
 
 /**

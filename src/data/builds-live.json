@@ -409,5 +409,2155 @@
       "date": "2026-12-28"
     }
   ],
-  "withoutEvidence": []
+  "withoutEvidence": [],
+  "montagens": {
+    "18-5ks-k": {
+      "url": "https://wzstats.gg/battlefield-6/best-loadouts/185ks-k",
+      "nome": "wzstats.gg — montagens da 18.5KS-K",
+      "opcoes": [
+        {
+          "mapa": "grande",
+          "pecas": {
+            "barrel": "barrel-430mm-factory-18-5ks-k",
+            "underbarrel": "underbarrel-slim-handstop",
+            "ammo": "ammo-buckshot",
+            "muzzle": "muzzle-cqb-suppressor",
+            "magazine": "magazine-4rnd-magazine",
+            "rightRail": "rightRail-5-mw-green",
+            "sight": "sight-su-230-lpvo"
+          },
+          "fora": []
+        },
+        {
+          "mapa": "pequeno",
+          "pecas": {
+            "barrel": "barrel-430mm-factory-18-5ks-k",
+            "underbarrel": "underbarrel-slim-handstop",
+            "ammo": "ammo-buckshot",
+            "muzzle": "muzzle-cqb-suppressor",
+            "magazine": "magazine-4rnd-magazine",
+            "rightRail": "rightRail-5-mw-green",
+            "sight": "sight-su-230-lpvo"
+          },
+          "fora": []
+        }
+      ],
+      "lidaEm": "2026-12-29"
+    },
+    "ak-205": {
+      "url": "https://wzstats.gg/battlefield-6/best-loadouts/ak-205",
+      "nome": "wzstats.gg — montagens da AK-205",
+      "opcoes": [
+        {
+          "mapa": "grande",
+          "pecas": {
+            "barrel": "barrel-cryogenic",
+            "ammo": "ammo-synthetic-tip-ak-205",
+            "muzzle": "muzzle-standard-suppressor",
+            "magazine": "magazine-40rnd-magazine",
+            "sight": "sight-ro-m-1-75x"
+          },
+          "fora": []
+        },
+        {
+          "mapa": "pequeno",
+          "pecas": {
+            "barrel": "barrel-cryogenic",
+            "ammo": "ammo-synthetic-tip-ak-205",
+            "muzzle": "muzzle-standard-suppressor",
+            "magazine": "magazine-40rnd-magazine",
+            "sight": "sight-ro-m-1-75x"
+          },
+          "fora": []
+        }
+      ],
+      "lidaEm": "2026-12-29"
+    },
+    "ak4d": {
+      "url": "https://wzstats.gg/battlefield-6/best-loadouts/ak4d",
+      "nome": "wzstats.gg — montagens da AK4D",
+      "opcoes": [
+        {
+          "mapa": "grande",
+          "pecas": {
+            "barrel": "barrel-600mm-fluted-ak4d",
+            "underbarrel": "underbarrel-stippled-stubby",
+            "ammo": "ammo-fmj",
+            "muzzle": "muzzle-hybrid-suppressor-s",
+            "magazine": "magazine-20rnd-magazine",
+            "sight": "sight-ro-m-1-75x"
+          },
+          "fora": []
+        },
+        {
+          "mapa": "pequeno",
+          "pecas": {
+            "barrel": "barrel-600mm-fluted-ak4d",
+            "underbarrel": "underbarrel-stippled-stubby",
+            "ammo": "ammo-fmj",
+            "muzzle": "muzzle-hybrid-suppressor-s",
+            "magazine": "magazine-20rnd-magazine",
+            "sight": "sight-ro-m-1-75x"
+          },
+          "fora": []
+        }
+      ],
+      "lidaEm": "2026-12-29"
+    },
+    "b36a4": {
+      "url": "https://wzstats.gg/battlefield-6/best-loadouts/b36a4",
+      "nome": "wzstats.gg — montagens da B36A4",
+      "opcoes": [
+        {
+          "mapa": "grande",
+          "pecas": {
+            "barrel": "barrel-510mm-dmr-b36a4",
+            "underbarrel": "underbarrel-classic-vertical",
+            "ammo": "ammo-fmj",
+            "muzzle": "muzzle-hybrid-suppressor-l",
+            "ergonomics": "ergonomics-aftermarket-buffer",
+            "magazine": "magazine-30rnd-magazine",
+            "sight": "sight-mini-flex-1-00x"
+          },
+          "fora": []
+        },
+        {
+          "mapa": "pequeno",
+          "pecas": {
+            "barrel": "barrel-510mm-dmr-b36a4",
+            "underbarrel": "underbarrel-classic-vertical",
+            "ammo": "ammo-fmj",
+            "muzzle": "muzzle-hybrid-suppressor-l",
+            "ergonomics": "ergonomics-aftermarket-buffer",
+            "magazine": "magazine-30rnd-magazine",
+            "sight": "sight-mini-flex-1-00x"
+          },
+          "fora": []
+        }
+      ],
+      "lidaEm": "2026-12-29"
+    },
+    "brod-3": {
+      "url": "https://wzstats.gg/battlefield-6/best-loadouts/brod-3",
+      "nome": "wzstats.gg — montagens da BROD 3",
+      "opcoes": [
+        {
+          "mapa": "grande",
+          "pecas": {
+            "barrel": "barrel-14-5-carbine",
+            "underbarrel": "underbarrel-classic-vertical",
+            "ammo": "ammo-fmj",
+            "muzzle": "muzzle-hybrid-suppressor-s",
+            "magazine": "magazine-30rnd-magazine",
+            "sight": "sight-mini-flex-1-00x"
+          },
+          "fora": []
+        },
+        {
+          "mapa": "pequeno",
+          "pecas": {
+            "barrel": "barrel-14-5-carbine",
+            "underbarrel": "underbarrel-classic-vertical",
+            "ammo": "ammo-fmj",
+            "muzzle": "muzzle-hybrid-suppressor-s",
+            "magazine": "magazine-30rnd-magazine",
+            "sight": "sight-mini-flex-1-00x"
+          },
+          "fora": []
+        }
+      ],
+      "lidaEm": "2026-12-29"
+    },
+    "cz3a1": {
+      "url": "https://wzstats.gg/battlefield-6/best-loadouts/cz3a1",
+      "nome": "wzstats.gg — montagens da CZ3A1",
+      "opcoes": [
+        {
+          "mapa": "grande",
+          "pecas": {
+            "barrel": "barrel-16-2-cut",
+            "underbarrel": "underbarrel-slim-angled-cz3a1",
+            "ammo": "ammo-fmj",
+            "muzzle": "muzzle-long-suppressor",
+            "magazine": "magazine-35rnd-magazine",
+            "rightRail": "rightRail-50-mw-green",
+            "sight": "sight-mini-flex-1-00x"
+          },
+          "fora": []
+        },
+        {
+          "mapa": "pequeno",
+          "pecas": {
+            "barrel": "barrel-16-2-cut",
+            "underbarrel": "underbarrel-slim-angled-cz3a1",
+            "ammo": "ammo-fmj",
+            "muzzle": "muzzle-long-suppressor",
+            "magazine": "magazine-35rnd-magazine",
+            "rightRail": "rightRail-50-mw-green",
+            "sight": "sight-mini-flex-1-00x"
+          },
+          "fora": []
+        }
+      ],
+      "lidaEm": "2026-12-29"
+    },
+    "db-12": {
+      "url": "https://wzstats.gg/battlefield-6/best-loadouts/db-12",
+      "nome": "wzstats.gg — montagens da DB-12",
+      "opcoes": [
+        {
+          "mapa": "grande",
+          "pecas": {
+            "barrel": "barrel-18-9-factory",
+            "underbarrel": "underbarrel-factory-angled",
+            "ammo": "ammo-buckshot",
+            "muzzle": "muzzle-cqb-suppressor",
+            "magazine": "magazine-14rnd-magazine-db-12",
+            "rightRail": "rightRail-50-mw-green",
+            "sight": "sight-mini-flex-1-00x"
+          },
+          "fora": []
+        },
+        {
+          "mapa": "pequeno",
+          "pecas": {
+            "barrel": "barrel-18-9-factory",
+            "underbarrel": "underbarrel-factory-angled",
+            "ammo": "ammo-buckshot",
+            "muzzle": "muzzle-cqb-suppressor",
+            "magazine": "magazine-14rnd-magazine-db-12",
+            "rightRail": "rightRail-50-mw-green",
+            "sight": "sight-mini-flex-1-00x"
+          },
+          "fora": []
+        }
+      ],
+      "lidaEm": "2026-12-29"
+    },
+    "drs-iar": {
+      "url": "https://wzstats.gg/battlefield-6/best-loadouts/drs-iar",
+      "nome": "wzstats.gg — montagens da DRS-IAR",
+      "opcoes": [
+        {
+          "mapa": "grande",
+          "pecas": {
+            "barrel": "barrel-20-sdm-r-drs-iar",
+            "underbarrel": "underbarrel-stippled-stubby",
+            "ammo": "ammo-fmj",
+            "muzzle": "muzzle-standard-suppressor",
+            "magazine": "magazine-36rnd-magazine",
+            "ergonomics": "ergonomics-rail-cover",
+            "sight": "sight-ro-m-1-75x"
+          },
+          "fora": []
+        },
+        {
+          "mapa": "pequeno",
+          "pecas": {
+            "barrel": "barrel-20-sdm-r-drs-iar",
+            "underbarrel": "underbarrel-ribbed-vertical",
+            "ammo": "ammo-fmj",
+            "muzzle": "muzzle-hybrid-suppressor-s",
+            "magazine": "magazine-36rnd-magazine",
+            "sight": "sight-mini-flex-1-00x"
+          },
+          "fora": []
+        }
+      ],
+      "lidaEm": "2026-12-29"
+    },
+    "ef88": {
+      "url": "https://wzstats.gg/battlefield-6/best-loadouts/ef88",
+      "nome": "wzstats.gg — montagens da EF88",
+      "opcoes": [
+        {
+          "mapa": "grande",
+          "pecas": {
+            "barrel": "barrel-16-cryogenic-ef88",
+            "underbarrel": "underbarrel-ribbed-stubby",
+            "ammo": "ammo-fmj",
+            "muzzle": "muzzle-lightened-suppressor",
+            "magazine": "magazine-30rnd-magazine",
+            "sight": "sight-ro-m-1-75x"
+          },
+          "fora": []
+        },
+        {
+          "mapa": "pequeno",
+          "pecas": {
+            "barrel": "barrel-16-cryogenic-ef88",
+            "underbarrel": "underbarrel-ribbed-stubby",
+            "ammo": "ammo-fmj",
+            "muzzle": "muzzle-lightened-suppressor",
+            "magazine": "magazine-30rnd-magazine",
+            "sight": "sight-mini-flex-1-00x"
+          },
+          "fora": []
+        }
+      ],
+      "lidaEm": "2026-12-29"
+    },
+    "elr-40": {
+      "url": "https://wzstats.gg/battlefield-6/best-loadouts/elr-40",
+      "nome": "wzstats.gg — montagens da ELR-40",
+      "opcoes": [
+        {
+          "mapa": "grande",
+          "pecas": {
+            "barrel": "barrel-32-custom-elr-40",
+            "underbarrel": "underbarrel-slim-angled-elr-40",
+            "ammo": "ammo-fmj",
+            "muzzle": "muzzle-cqb-suppressor",
+            "magazine": "magazine-single-shot-elr-40",
+            "opticAccessory": "opticAccessory-anti-glare-coating",
+            "ergonomics": "ergonomics-improved-mag-catch",
+            "leftRail": "rightRail-range-finder",
+            "sight": "sight-lert-8-00x"
+          },
+          "fora": []
+        },
+        {
+          "mapa": "pequeno",
+          "pecas": {
+            "barrel": "barrel-32-custom-elr-40",
+            "underbarrel": "underbarrel-slim-angled-elr-40",
+            "ammo": "ammo-fmj",
+            "muzzle": "muzzle-cqb-suppressor",
+            "magazine": "magazine-single-shot-elr-40",
+            "opticAccessory": "opticAccessory-anti-glare-coating",
+            "ergonomics": "ergonomics-improved-mag-catch",
+            "leftRail": "rightRail-range-finder",
+            "sight": "sight-lert-8-00x"
+          },
+          "fora": []
+        }
+      ],
+      "lidaEm": "2026-12-29"
+    },
+    "es-57": {
+      "url": "https://wzstats.gg/battlefield-6/best-loadouts/es57",
+      "nome": "wzstats.gg — montagens da ES 5.7",
+      "opcoes": [
+        {
+          "mapa": "grande",
+          "pecas": {
+            "barrel": "barrel-122mm-factory",
+            "rightRail": "rightRail-5-mw-green",
+            "ammo": "ammo-fmj",
+            "muzzle": "muzzle-standard-suppressor",
+            "ergonomics": "ergonomics-improved-mag-catch",
+            "magazine": "magazine-20rnd-magazine",
+            "sight": "sight-iron-sights"
+          },
+          "fora": []
+        },
+        {
+          "mapa": "pequeno",
+          "pecas": {
+            "barrel": "barrel-122mm-factory",
+            "rightRail": "rightRail-5-mw-green",
+            "ammo": "ammo-fmj",
+            "muzzle": "muzzle-standard-suppressor",
+            "ergonomics": "ergonomics-improved-mag-catch",
+            "magazine": "magazine-20rnd-magazine",
+            "sight": "sight-iron-sights"
+          },
+          "fora": []
+        }
+      ],
+      "lidaEm": "2026-12-29"
+    },
+    "ggh-22": {
+      "url": "https://wzstats.gg/battlefield-6/best-loadouts/ggh-22",
+      "nome": "wzstats.gg — montagens da GGH-22",
+      "opcoes": [
+        {
+          "mapa": "grande",
+          "pecas": {
+            "barrel": "barrel-114mm-factory-ggh-22",
+            "ammo": "ammo-fmj",
+            "muzzle": "muzzle-standard-suppressor",
+            "magazine": "magazine-20rnd-magazine-ggh-22",
+            "sight": "sight-iron-sights"
+          },
+          "fora": []
+        },
+        {
+          "mapa": "pequeno",
+          "pecas": {
+            "barrel": "barrel-114mm-factory-ggh-22",
+            "ammo": "ammo-fmj",
+            "muzzle": "muzzle-standard-suppressor",
+            "magazine": "magazine-20rnd-magazine-ggh-22",
+            "sight": "sight-iron-sights"
+          },
+          "fora": []
+        }
+      ],
+      "lidaEm": "2026-12-29"
+    },
+    "grt-bc": {
+      "url": "https://wzstats.gg/battlefield-6/best-loadouts/grt-bc",
+      "nome": "wzstats.gg — montagens da GRT-BC",
+      "opcoes": [
+        {
+          "mapa": "grande",
+          "pecas": {
+            "barrel": "barrel-10-factory",
+            "underbarrel": "underbarrel-ribbed-stubby",
+            "ammo": "ammo-fmj",
+            "muzzle": "muzzle-linear-comp",
+            "magazine": "magazine-36rnd-magazine",
+            "rightRail": "rightRail-50-mw-violet",
+            "sight": "sight-ro-s-1-25x"
+          },
+          "fora": []
+        },
+        {
+          "mapa": "pequeno",
+          "pecas": {
+            "barrel": "barrel-10-factory",
+            "underbarrel": "underbarrel-ribbed-stubby",
+            "ammo": "ammo-fmj",
+            "muzzle": "muzzle-linear-comp",
+            "magazine": "magazine-36rnd-magazine",
+            "rightRail": "rightRail-50-mw-violet",
+            "sight": "sight-ro-s-1-25x"
+          },
+          "fora": []
+        }
+      ],
+      "lidaEm": "2026-12-29"
+    },
+    "grt-cps": {
+      "url": "https://wzstats.gg/battlefield-6/best-loadouts/grt-cps",
+      "nome": "wzstats.gg — montagens da GRT-CPS",
+      "opcoes": [
+        {
+          "mapa": "grande",
+          "pecas": {
+            "barrel": "barrel-20-factory",
+            "underbarrel": "underbarrel-slim-angled",
+            "ammo": "ammo-fmj",
+            "muzzle": "muzzle-hybrid-suppressor-s",
+            "rightRail": "rightRail-50-mw-violet",
+            "magazine": "magazine-20rnd-magazine",
+            "sight": "sight-baker-3-00x"
+          },
+          "fora": []
+        },
+        {
+          "mapa": "pequeno",
+          "pecas": {
+            "barrel": "barrel-20-factory",
+            "underbarrel": "underbarrel-slim-angled",
+            "ammo": "ammo-fmj",
+            "muzzle": "muzzle-hybrid-suppressor-l",
+            "rightRail": "rightRail-50-mw-green",
+            "magazine": "magazine-20rnd-magazine",
+            "sight": "sight-mini-flex-1-00x"
+          },
+          "fora": []
+        }
+      ],
+      "lidaEm": "2026-12-29"
+    },
+    "interdictor": {
+      "url": "https://wzstats.gg/battlefield-6/best-loadouts/interdictor",
+      "nome": "wzstats.gg — montagens da Interdictor",
+      "opcoes": [
+        {
+          "mapa": "grande",
+          "pecas": {
+            "barrel": "barrel-32-custom-interdictor",
+            "underbarrel": "underbarrel-slim-angled-interdictor",
+            "ammo": "ammo-match-grade",
+            "muzzle": "muzzle-long-suppressor",
+            "ergonomics": "ergonomics-improved-mag-catch",
+            "opticAccessory": "opticAccessory-anti-glare-coating",
+            "leftRail": "rightRail-range-finder",
+            "magazine": "magazine-5rnd-magazine",
+            "sight": "sight-lert-8-00x"
+          },
+          "fora": []
+        },
+        {
+          "mapa": "pequeno",
+          "pecas": {
+            "barrel": "barrel-32-custom-interdictor",
+            "underbarrel": "underbarrel-slim-angled-interdictor",
+            "ammo": "ammo-match-grade",
+            "muzzle": "muzzle-long-suppressor",
+            "ergonomics": "ergonomics-improved-mag-catch",
+            "opticAccessory": "opticAccessory-anti-glare-coating",
+            "leftRail": "rightRail-range-finder",
+            "magazine": "magazine-5rnd-magazine",
+            "sight": "sight-lert-8-00x"
+          },
+          "fora": []
+        }
+      ],
+      "lidaEm": "2026-12-29"
+    },
+    "kord-6p67": {
+      "url": "https://wzstats.gg/battlefield-6/best-loadouts/kord-6p67",
+      "nome": "wzstats.gg — montagens da KORD 6P67",
+      "opcoes": [
+        {
+          "mapa": "grande",
+          "pecas": {
+            "barrel": "barrel-cryogenic",
+            "underbarrel": "underbarrel-slim-handstop",
+            "ammo": "ammo-polymer-case",
+            "muzzle": "muzzle-lightened-suppressor",
+            "magazine": "magazine-36rnd-magazine",
+            "sight": "sight-ro-m-1-75x"
+          },
+          "fora": []
+        },
+        {
+          "mapa": "pequeno",
+          "pecas": {
+            "barrel": "barrel-415mm-prototype-kord-6p67",
+            "underbarrel": "underbarrel-classic-vertical",
+            "ammo": "ammo-fmj",
+            "muzzle": "muzzle-long-suppressor",
+            "magazine": "magazine-36rnd-magazine",
+            "sight": "sight-ro-m-1-75x"
+          },
+          "fora": []
+        }
+      ],
+      "lidaEm": "2026-12-29"
+    },
+    "kts100-mk8": {
+      "url": "https://wzstats.gg/battlefield-6/best-loadouts/kts100-mk8",
+      "nome": "wzstats.gg — montagens da KTS100 MK8",
+      "opcoes": [
+        {
+          "mapa": "grande",
+          "pecas": {
+            "barrel": "barrel-508mm-mk8",
+            "underbarrel": "underbarrel-full-angled",
+            "ammo": "ammo-polymer-case",
+            "muzzle": "muzzle-hybrid-suppressor-s",
+            "magazine": "magazine-60rnd-drum-mag",
+            "sight": "sight-ro-m-1-75x"
+          },
+          "fora": []
+        },
+        {
+          "mapa": "pequeno",
+          "pecas": {
+            "barrel": "barrel-508mm-mk8",
+            "underbarrel": "underbarrel-full-angled",
+            "ammo": "ammo-polymer-case",
+            "muzzle": "muzzle-hybrid-suppressor-s",
+            "magazine": "magazine-60rnd-drum-mag",
+            "sight": "sight-ro-m-1-75x"
+          },
+          "fora": []
+        }
+      ],
+      "lidaEm": "2026-12-29"
+    },
+    "kv9": {
+      "url": "https://wzstats.gg/battlefield-6/best-loadouts/kv9",
+      "nome": "wzstats.gg — montagens da KV9",
+      "opcoes": [
+        {
+          "mapa": "grande",
+          "pecas": {
+            "barrel": "barrel-6-5-extended",
+            "underbarrel": "underbarrel-6h64-vertical",
+            "ammo": "ammo-fmj",
+            "muzzle": "muzzle-lightened-suppressor",
+            "magazine": "magazine-23rnd-magazine",
+            "sight": "sight-ro-s-1-25x"
+          },
+          "fora": []
+        },
+        {
+          "mapa": "pequeno",
+          "pecas": {
+            "barrel": "barrel-6-5-extended",
+            "underbarrel": "underbarrel-6h64-vertical",
+            "ammo": "ammo-fmj",
+            "muzzle": "muzzle-lightened-suppressor",
+            "magazine": "magazine-23rnd-magazine",
+            "sight": "sight-ro-s-1-25x"
+          },
+          "fora": []
+        }
+      ],
+      "lidaEm": "2026-12-29"
+    },
+    "l110": {
+      "url": "https://wzstats.gg/battlefield-6/best-loadouts/l110",
+      "nome": "wzstats.gg — montagens da L110",
+      "opcoes": [
+        {
+          "mapa": "grande",
+          "pecas": {
+            "barrel": "barrel-349mm-fluted",
+            "underbarrel": "underbarrel-full-angled",
+            "ammo": "ammo-fmj",
+            "muzzle": "muzzle-hybrid-suppressor-l",
+            "magazine": "magazine-100rnd-belt-pouch",
+            "sight": "sight-ro-m-1-75x"
+          },
+          "fora": []
+        },
+        {
+          "mapa": "pequeno",
+          "pecas": {
+            "barrel": "barrel-349mm-fluted",
+            "underbarrel": "underbarrel-full-angled",
+            "ammo": "ammo-fmj",
+            "muzzle": "muzzle-hybrid-suppressor-l",
+            "magazine": "magazine-100rnd-belt-pouch",
+            "sight": "sight-ro-m-1-75x"
+          },
+          "fora": []
+        }
+      ],
+      "lidaEm": "2026-12-29"
+    },
+    "l115": {
+      "url": "https://wzstats.gg/battlefield-6/best-loadouts/l115",
+      "nome": "wzstats.gg — montagens da L115",
+      "opcoes": [
+        {
+          "mapa": "grande",
+          "pecas": {
+            "barrel": "barrel-32-custom",
+            "underbarrel": "underbarrel-slim-angled-l115",
+            "ammo": "ammo-match-grade",
+            "muzzle": "muzzle-standard-suppressor",
+            "opticAccessory": "opticAccessory-anti-glare-coating",
+            "ergonomics": "ergonomics-improved-mag-catch",
+            "leftRail": "rightRail-range-finder",
+            "magazine": "magazine-5rnd-magazine",
+            "sight": "sight-ssds-6-00x"
+          },
+          "fora": []
+        },
+        {
+          "mapa": "pequeno",
+          "pecas": {
+            "barrel": "barrel-32-custom",
+            "underbarrel": "underbarrel-slim-angled-l115",
+            "ammo": "ammo-match-grade",
+            "muzzle": "muzzle-standard-suppressor",
+            "opticAccessory": "opticAccessory-anti-glare-coating",
+            "ergonomics": "ergonomics-improved-mag-catch",
+            "leftRail": "rightRail-range-finder",
+            "magazine": "magazine-5rnd-magazine",
+            "sight": "sight-ssds-6-00x"
+          },
+          "fora": []
+        }
+      ],
+      "lidaEm": "2026-12-29"
+    },
+    "l85a3": {
+      "url": "https://wzstats.gg/battlefield-6/best-loadouts/l85a3",
+      "nome": "wzstats.gg — montagens da L85A3",
+      "opcoes": [
+        {
+          "mapa": "grande",
+          "pecas": {
+            "barrel": "barrel-646mm-lsw-l85a3",
+            "underbarrel": "underbarrel-slim-angled",
+            "ammo": "ammo-synthetic-tip",
+            "muzzle": "muzzle-lightened-suppressor",
+            "magazine": "magazine-30rnd-magazine",
+            "sight": "sight-ro-m-1-75x"
+          },
+          "fora": []
+        },
+        {
+          "mapa": "pequeno",
+          "pecas": {
+            "barrel": "barrel-cryogenic",
+            "underbarrel": "underbarrel-low-profile-stubby",
+            "ammo": "ammo-fmj",
+            "muzzle": "muzzle-single-port-brake",
+            "magazine": "magazine-36rnd-magazine",
+            "sight": "sight-ro-m-1-75x"
+          },
+          "fora": []
+        }
+      ],
+      "lidaEm": "2026-12-29"
+    },
+    "lmr27": {
+      "url": "https://wzstats.gg/battlefield-6/best-loadouts/lmr27",
+      "nome": "wzstats.gg — montagens da LMR27",
+      "opcoes": [
+        {
+          "mapa": "grande",
+          "pecas": {
+            "barrel": "barrel-24-extended",
+            "underbarrel": "underbarrel-low-profile-stubby",
+            "ammo": "ammo-fmj",
+            "muzzle": "muzzle-flash-comp",
+            "opticAccessory": "opticAccessory-canted-reflex",
+            "magazine": "magazine-10rnd-magazine",
+            "sight": "sight-st-prism-5-00x"
+          },
+          "fora": []
+        },
+        {
+          "mapa": "pequeno",
+          "pecas": {
+            "barrel": "barrel-24-extended",
+            "underbarrel": "underbarrel-low-profile-stubby",
+            "ammo": "ammo-fmj",
+            "muzzle": "muzzle-flash-comp",
+            "opticAccessory": "opticAccessory-canted-reflex",
+            "magazine": "magazine-10rnd-magazine",
+            "sight": "sight-st-prism-5-00x"
+          },
+          "fora": []
+        }
+      ],
+      "lidaEm": "2026-12-29"
+    },
+    "m1014": {
+      "url": "https://wzstats.gg/battlefield-6/best-loadouts/m1014",
+      "nome": "wzstats.gg — montagens da M1014",
+      "opcoes": [
+        {
+          "mapa": "grande",
+          "pecas": {
+            "barrel": "barrel-18-5-factory",
+            "underbarrel": "underbarrel-slim-handstop",
+            "ammo": "ammo-buckshot",
+            "muzzle": "muzzle-cqb-suppressor",
+            "rightRail": "rightRail-50-mw-green",
+            "sight": "sight-mini-flex-1-00x"
+          },
+          "fora": []
+        },
+        {
+          "mapa": "pequeno",
+          "pecas": {
+            "barrel": "barrel-18-5-factory",
+            "underbarrel": "underbarrel-slim-handstop",
+            "ammo": "ammo-buckshot",
+            "muzzle": "muzzle-cqb-suppressor",
+            "rightRail": "rightRail-50-mw-green",
+            "sight": "sight-mini-flex-1-00x"
+          },
+          "fora": []
+        }
+      ],
+      "lidaEm": "2026-12-29"
+    },
+    "m121-a2": {
+      "url": "https://wzstats.gg/battlefield-6/best-loadouts/m121-a2",
+      "nome": "wzstats.gg — montagens da M121 A2",
+      "opcoes": [
+        {
+          "mapa": "grande",
+          "pecas": {
+            "barrel": "barrel-660mm-vmw",
+            "underbarrel": "underbarrel-slim-angled",
+            "ammo": "ammo-fmj",
+            "muzzle": "muzzle-lightened-suppressor",
+            "magazine": "magazine-50rnd-belt-pouch",
+            "rightRail": "rightRail-50-mw-violet",
+            "sight": "sight-mini-flex-1-00x"
+          },
+          "fora": []
+        },
+        {
+          "mapa": "pequeno",
+          "pecas": {
+            "barrel": "barrel-660mm-vmw",
+            "underbarrel": "underbarrel-slim-angled",
+            "ammo": "ammo-fmj",
+            "muzzle": "muzzle-lightened-suppressor",
+            "magazine": "magazine-50rnd-belt-pouch",
+            "rightRail": "rightRail-50-mw-violet",
+            "sight": "sight-mini-flex-1-00x"
+          },
+          "fora": []
+        }
+      ],
+      "lidaEm": "2026-12-29"
+    },
+    "m123k": {
+      "url": "https://wzstats.gg/battlefield-6/best-loadouts/m123k",
+      "nome": "wzstats.gg — montagens da M123K",
+      "opcoes": [
+        {
+          "mapa": "grande",
+          "pecas": {
+            "barrel": "barrel-612mm-vmw",
+            "underbarrel": "underbarrel-full-angled",
+            "ammo": "ammo-fmj",
+            "muzzle": "muzzle-hybrid-suppressor-s",
+            "magazine": "magazine-100rnd-belt-pouch",
+            "sight": "sight-ro-m-1-75x"
+          },
+          "fora": []
+        },
+        {
+          "mapa": "pequeno",
+          "pecas": {
+            "barrel": "barrel-612mm-vmw",
+            "underbarrel": "underbarrel-full-angled",
+            "ammo": "ammo-fmj",
+            "muzzle": "muzzle-hybrid-suppressor-s",
+            "magazine": "magazine-100rnd-belt-pouch",
+            "sight": "sight-ro-m-1-75x"
+          },
+          "fora": []
+        }
+      ],
+      "lidaEm": "2026-12-29"
+    },
+    "m16a4": {
+      "url": "https://wzstats.gg/battlefield-6/best-loadouts/m16a4",
+      "nome": "wzstats.gg — montagens da M16A4",
+      "opcoes": [
+        {
+          "mapa": "grande",
+          "pecas": {
+            "barrel": "barrel-20-hbar",
+            "underbarrel": "underbarrel-slim-handstop",
+            "ammo": "ammo-fmj",
+            "muzzle": "muzzle-lightened-suppressor",
+            "ergonomics": "ergonomics-a3-receiver",
+            "magazine": "magazine-30rnd-magazine",
+            "sight": "sight-ro-m-1-75x"
+          },
+          "fora": []
+        },
+        {
+          "mapa": "pequeno",
+          "pecas": {
+            "barrel": "barrel-20-hbar",
+            "underbarrel": "underbarrel-slim-handstop",
+            "ammo": "ammo-fmj",
+            "muzzle": "muzzle-lightened-suppressor",
+            "ergonomics": "ergonomics-a3-receiver",
+            "magazine": "magazine-30rnd-magazine",
+            "sight": "sight-mini-flex-1-00x"
+          },
+          "fora": []
+        }
+      ],
+      "lidaEm": "2026-12-29"
+    },
+    "m2010-esr": {
+      "url": "https://wzstats.gg/battlefield-6/best-loadouts/m2010-esr",
+      "nome": "wzstats.gg — montagens da M2010 ESR",
+      "opcoes": [
+        {
+          "mapa": "grande",
+          "pecas": {
+            "barrel": "barrel-26-carbon",
+            "underbarrel": "underbarrel-full-angled-m2010-esr",
+            "ammo": "ammo-match-grade",
+            "muzzle": "muzzle-standard-suppressor",
+            "leftRail": "rightRail-range-finder",
+            "opticAccessory": "opticAccessory-anti-glare-coating",
+            "magazine": "magazine-8rnd-magazine",
+            "sight": "sight-lert-8-00x"
+          },
+          "fora": []
+        },
+        {
+          "mapa": "pequeno",
+          "pecas": {
+            "barrel": "barrel-26-carbon",
+            "underbarrel": "underbarrel-full-angled-m2010-esr",
+            "ammo": "ammo-match-grade",
+            "muzzle": "muzzle-standard-suppressor",
+            "leftRail": "rightRail-range-finder",
+            "opticAccessory": "opticAccessory-anti-glare-coating",
+            "magazine": "magazine-8rnd-magazine",
+            "sight": "sight-lert-8-00x"
+          },
+          "fora": []
+        }
+      ],
+      "lidaEm": "2026-12-29"
+    },
+    "m240l": {
+      "url": "https://wzstats.gg/battlefield-6/best-loadouts/m240l",
+      "nome": "wzstats.gg — montagens da M240L",
+      "opcoes": [
+        {
+          "mapa": "grande",
+          "pecas": {
+            "barrel": "barrel-24-bravo",
+            "underbarrel": "underbarrel-low-profile-stubby",
+            "ammo": "ammo-fmj",
+            "muzzle": "muzzle-compensated-brake",
+            "magazine": "magazine-75rnd-belt-box",
+            "sight": "sight-ro-m-1-75x"
+          },
+          "fora": []
+        },
+        {
+          "mapa": "pequeno",
+          "pecas": {
+            "barrel": "barrel-24-bravo",
+            "underbarrel": "underbarrel-low-profile-stubby",
+            "ammo": "ammo-fmj",
+            "muzzle": "muzzle-compensated-brake",
+            "magazine": "magazine-75rnd-belt-box",
+            "sight": "sight-ro-m-1-75x"
+          },
+          "fora": []
+        }
+      ],
+      "lidaEm": "2026-12-29"
+    },
+    "m250": {
+      "url": "https://wzstats.gg/battlefield-6/best-loadouts/m250",
+      "nome": "wzstats.gg — montagens da M250",
+      "opcoes": [
+        {
+          "mapa": "grande",
+          "pecas": {
+            "barrel": "barrel-556mm-prototype",
+            "underbarrel": "underbarrel-full-angled",
+            "ammo": "ammo-fmj",
+            "muzzle": "muzzle-hybrid-suppressor-s",
+            "magazine": "magazine-50rnd-belt-pouch",
+            "sight": "sight-ro-m-1-75x"
+          },
+          "fora": []
+        },
+        {
+          "mapa": "pequeno",
+          "pecas": {
+            "barrel": "barrel-556mm-prototype",
+            "underbarrel": "underbarrel-full-angled",
+            "ammo": "ammo-fmj",
+            "muzzle": "muzzle-hybrid-suppressor-s",
+            "magazine": "magazine-50rnd-belt-pouch",
+            "sight": "sight-ro-m-1-75x"
+          },
+          "fora": []
+        }
+      ],
+      "lidaEm": "2026-12-29"
+    },
+    "m277": {
+      "url": "https://wzstats.gg/battlefield-6/best-loadouts/m277",
+      "nome": "wzstats.gg — montagens da M277",
+      "opcoes": [
+        {
+          "mapa": "grande",
+          "pecas": {
+            "barrel": "barrel-cryogenic",
+            "underbarrel": "underbarrel-stippled-stubby",
+            "ammo": "ammo-fmj",
+            "muzzle": "muzzle-linear-comp",
+            "magazine": "magazine-25rnd-magazine",
+            "sight": "sight-ro-m-1-75x"
+          },
+          "fora": []
+        },
+        {
+          "mapa": "pequeno",
+          "pecas": {
+            "barrel": "barrel-cryogenic",
+            "underbarrel": "underbarrel-stippled-stubby",
+            "ammo": "ammo-fmj",
+            "muzzle": "muzzle-linear-comp",
+            "magazine": "magazine-25rnd-magazine",
+            "sight": "sight-ro-m-1-75x"
+          },
+          "fora": []
+        }
+      ],
+      "lidaEm": "2026-12-29"
+    },
+    "m357-trait": {
+      "url": "https://wzstats.gg/battlefield-6/best-loadouts/m357-trait",
+      "nome": "wzstats.gg — montagens da M357 Trait",
+      "opcoes": [
+        {
+          "mapa": "grande",
+          "pecas": {
+            "barrel": "barrel-5-factory",
+            "rightRail": "rightRail-5-mw-green",
+            "ammo": "ammo-hollow-point-m357-trait",
+            "magazine": "magazine-8rnd-speedloader",
+            "sight": "sight-mini-flex-1-00x"
+          },
+          "fora": []
+        },
+        {
+          "mapa": "pequeno",
+          "pecas": {
+            "barrel": "barrel-5-factory",
+            "rightRail": "rightRail-5-mw-green",
+            "ammo": "ammo-hollow-point-m357-trait",
+            "magazine": "magazine-8rnd-speedloader",
+            "sight": "sight-mini-flex-1-00x"
+          },
+          "fora": []
+        }
+      ],
+      "lidaEm": "2026-12-29"
+    },
+    "m39-emr": {
+      "url": "https://wzstats.gg/battlefield-6/best-loadouts/m39-emr",
+      "nome": "wzstats.gg — montagens da M39 EMR",
+      "opcoes": [
+        {
+          "mapa": "grande",
+          "pecas": {
+            "barrel": "barrel-m39-emr-extended",
+            "underbarrel": "underbarrel-classic-vertical",
+            "ammo": "ammo-fmj",
+            "muzzle": "muzzle-hybrid-suppressor-s",
+            "magazine": "magazine-20rnd-magazine",
+            "sight": "sight-baker-3-00x"
+          },
+          "fora": []
+        },
+        {
+          "mapa": "pequeno",
+          "pecas": {
+            "barrel": "barrel-m39-emr-extended",
+            "underbarrel": "underbarrel-classic-vertical",
+            "ammo": "ammo-fmj",
+            "muzzle": "muzzle-hybrid-suppressor-s",
+            "magazine": "magazine-20rnd-magazine",
+            "sight": "sight-baker-3-00x"
+          },
+          "fora": []
+        }
+      ],
+      "lidaEm": "2026-12-29"
+    },
+    "m417-a2": {
+      "url": "https://wzstats.gg/battlefield-6/best-loadouts/m417-a2",
+      "nome": "wzstats.gg — montagens da M417 A2",
+      "opcoes": [
+        {
+          "mapa": "grande",
+          "pecas": {
+            "barrel": "barrel-cryogenic",
+            "underbarrel": "underbarrel-slim-angled",
+            "ammo": "ammo-polymer-case",
+            "muzzle": "muzzle-linear-comp",
+            "magazine": "magazine-25rnd-magazine",
+            "rightRail": "rightRail-50-mw-violet",
+            "sight": "sight-ro-m-1-75x"
+          },
+          "fora": []
+        },
+        {
+          "mapa": "pequeno",
+          "pecas": {
+            "barrel": "barrel-cryogenic",
+            "underbarrel": "underbarrel-slim-angled",
+            "ammo": "ammo-polymer-case",
+            "muzzle": "muzzle-linear-comp",
+            "magazine": "magazine-25rnd-magazine",
+            "rightRail": "rightRail-50-mw-violet",
+            "sight": "sight-ro-m-1-75x"
+          },
+          "fora": []
+        }
+      ],
+      "lidaEm": "2026-12-29"
+    },
+    "m433": {
+      "url": "https://wzstats.gg/battlefield-6/best-loadouts/m433",
+      "nome": "wzstats.gg — montagens da M433",
+      "opcoes": [
+        {
+          "mapa": "grande",
+          "pecas": {
+            "barrel": "barrel-18-9-prototype",
+            "underbarrel": "underbarrel-low-profile-stubby",
+            "ammo": "ammo-fmj",
+            "muzzle": "muzzle-flash-comp",
+            "magazine": "magazine-36rnd-magazine",
+            "sight": "sight-ro-s-1-25x"
+          },
+          "fora": []
+        },
+        {
+          "mapa": "pequeno",
+          "pecas": {
+            "barrel": "barrel-18-9-prototype",
+            "underbarrel": "underbarrel-low-profile-stubby",
+            "ammo": "ammo-fmj",
+            "muzzle": "muzzle-flash-comp",
+            "magazine": "magazine-36rnd-magazine",
+            "sight": "sight-ro-s-1-25x"
+          },
+          "fora": []
+        }
+      ],
+      "lidaEm": "2026-12-29"
+    },
+    "m44": {
+      "url": "https://wzstats.gg/battlefield-6/best-loadouts/m44",
+      "nome": "wzstats.gg — montagens da M44",
+      "opcoes": [
+        {
+          "mapa": "grande",
+          "pecas": {
+            "barrel": "barrel-8-37-long",
+            "ammo": "ammo-hollow-point-m44",
+            "magazine": "magazine-6rnd-speedloader",
+            "sight": "sight-iron-sights"
+          },
+          "fora": []
+        },
+        {
+          "mapa": "pequeno",
+          "pecas": {
+            "barrel": "barrel-8-37-long",
+            "ammo": "ammo-hollow-point-m44",
+            "magazine": "magazine-6rnd-speedloader",
+            "sight": "sight-iron-sights"
+          },
+          "fora": []
+        }
+      ],
+      "lidaEm": "2026-12-29"
+    },
+    "m45a1": {
+      "url": "https://wzstats.gg/battlefield-6/best-loadouts/m45a1",
+      "nome": "wzstats.gg — montagens da M45A1",
+      "opcoes": [
+        {
+          "mapa": "grande",
+          "pecas": {
+            "barrel": "barrel-5-factory",
+            "rightRail": "rightRail-5-mw-green",
+            "ammo": "ammo-fmj",
+            "ergonomics": "ergonomics-improved-mag-catch",
+            "magazine": "magazine-11rnd-magazine",
+            "sight": "sight-iron-sights"
+          },
+          "fora": []
+        },
+        {
+          "mapa": "pequeno",
+          "pecas": {
+            "barrel": "barrel-5-factory",
+            "rightRail": "rightRail-5-mw-green",
+            "ammo": "ammo-fmj",
+            "ergonomics": "ergonomics-improved-mag-catch",
+            "magazine": "magazine-11rnd-magazine",
+            "sight": "sight-iron-sights"
+          },
+          "fora": []
+        }
+      ],
+      "lidaEm": "2026-12-29"
+    },
+    "m4a1": {
+      "url": "https://wzstats.gg/battlefield-6/best-loadouts/m4a1",
+      "nome": "wzstats.gg — montagens da M4A1",
+      "opcoes": [
+        {
+          "mapa": "grande",
+          "pecas": {
+            "barrel": "barrel-14-5-carbine",
+            "underbarrel": "underbarrel-classic-vertical",
+            "ammo": "ammo-fmj",
+            "muzzle": "muzzle-hybrid-suppressor-s",
+            "magazine": "magazine-30rnd-magazine",
+            "sight": "sight-mini-flex-1-00x"
+          },
+          "fora": []
+        },
+        {
+          "mapa": "pequeno",
+          "pecas": {
+            "barrel": "barrel-14-5-carbine",
+            "underbarrel": "underbarrel-low-profile-stubby",
+            "ammo": "ammo-fmj",
+            "muzzle": "muzzle-flash-comp",
+            "magazine": "magazine-36rnd-magazine",
+            "sight": "sight-ro-m-1-75x"
+          },
+          "fora": []
+        }
+      ],
+      "lidaEm": "2026-12-29"
+    },
+    "m60": {
+      "url": "https://wzstats.gg/battlefield-6/best-loadouts/m60",
+      "nome": "wzstats.gg — montagens da M/60",
+      "opcoes": [
+        {
+          "mapa": "grande",
+          "pecas": {
+            "barrel": "barrel-22-e3-long",
+            "underbarrel": "underbarrel-full-angled",
+            "ammo": "ammo-fmj",
+            "muzzle": "muzzle-hybrid-suppressor-s",
+            "magazine": "magazine-50rnd-loose-belt",
+            "sight": "sight-ro-m-1-75x"
+          },
+          "fora": []
+        },
+        {
+          "mapa": "pequeno",
+          "pecas": {
+            "barrel": "barrel-22-e3-long",
+            "underbarrel": "underbarrel-full-angled",
+            "ammo": "ammo-fmj",
+            "muzzle": "muzzle-hybrid-suppressor-s",
+            "magazine": "magazine-50rnd-loose-belt",
+            "sight": "sight-ro-m-1-75x"
+          },
+          "fora": []
+        }
+      ],
+      "lidaEm": "2026-12-29"
+    },
+    "m87a1": {
+      "url": "https://wzstats.gg/battlefield-6/best-loadouts/m87a1",
+      "nome": "wzstats.gg — montagens da M87A1",
+      "opcoes": [
+        {
+          "mapa": "grande",
+          "pecas": {
+            "barrel": "barrel-20-factory",
+            "underbarrel": "underbarrel-slim-handstop",
+            "ammo": "ammo-buckshot",
+            "muzzle": "muzzle-cqb-suppressor",
+            "magazine": "magazine-7-shell-tube",
+            "rightRail": "rightRail-50-mw-green",
+            "sight": "sight-iron-sights"
+          },
+          "fora": []
+        },
+        {
+          "mapa": "pequeno",
+          "pecas": {
+            "barrel": "barrel-20-factory",
+            "underbarrel": "underbarrel-slim-handstop",
+            "ammo": "ammo-buckshot",
+            "muzzle": "muzzle-cqb-suppressor",
+            "magazine": "magazine-7-shell-tube",
+            "rightRail": "rightRail-50-mw-green",
+            "sight": "sight-iron-sights"
+          },
+          "fora": []
+        }
+      ],
+      "lidaEm": "2026-12-29"
+    },
+    "mini-scout": {
+      "url": "https://wzstats.gg/battlefield-6/best-loadouts/mini-scout",
+      "nome": "wzstats.gg — montagens da Mini Scout",
+      "opcoes": [
+        {
+          "mapa": "grande",
+          "pecas": {
+            "barrel": "barrel-18-extended-mini-scout",
+            "ammo": "ammo-fmj",
+            "muzzle": "muzzle-standard-suppressor",
+            "opticAccessory": "opticAccessory-anti-glare-coating",
+            "leftRail": "rightRail-range-finder",
+            "magazine": "magazine-15rnd-fast-mag-mini-scout",
+            "sight": "sight-ssds-6-00x"
+          },
+          "fora": []
+        },
+        {
+          "mapa": "pequeno",
+          "pecas": {
+            "barrel": "barrel-18-extended-mini-scout",
+            "ammo": "ammo-fmj",
+            "muzzle": "muzzle-standard-suppressor",
+            "opticAccessory": "opticAccessory-anti-glare-coating",
+            "leftRail": "rightRail-range-finder",
+            "magazine": "magazine-15rnd-fast-mag-mini-scout",
+            "sight": "sight-ssds-6-00x"
+          },
+          "fora": []
+        }
+      ],
+      "lidaEm": "2026-12-29"
+    },
+    "mk-24": {
+      "url": "https://wzstats.gg/battlefield-6/best-loadouts/mk-24",
+      "nome": "wzstats.gg — montagens da Mk 24",
+      "opcoes": [
+        {
+          "mapa": "grande",
+          "pecas": {
+            "barrel": "barrel-18-gbr-mk-24",
+            "ammo": "ammo-fmj",
+            "muzzle": "muzzle-lightened-suppressor",
+            "magazine": "magazine-30rnd-magazine-mk-24",
+            "rightRail": "rightRail-50-mw-violet",
+            "sight": "sight-ro-m-1-75x"
+          },
+          "fora": []
+        },
+        {
+          "mapa": "pequeno",
+          "pecas": {
+            "barrel": "barrel-18-gbr-mk-24",
+            "ammo": "ammo-fmj",
+            "muzzle": "muzzle-lightened-suppressor",
+            "magazine": "magazine-30rnd-magazine-mk-24",
+            "rightRail": "rightRail-50-mw-violet",
+            "sight": "sight-mini-flex-1-00x"
+          },
+          "fora": []
+        }
+      ],
+      "lidaEm": "2026-12-29"
+    },
+    "nvo-228e": {
+      "url": "https://wzstats.gg/battlefield-6/best-loadouts/nvo-228e",
+      "nome": "wzstats.gg — montagens da NVO-228E",
+      "opcoes": [
+        {
+          "mapa": "grande",
+          "pecas": {
+            "barrel": "barrel-cryogenic",
+            "underbarrel": "underbarrel-classic-vertical",
+            "ammo": "ammo-polymer-case",
+            "muzzle": "muzzle-flash-comp",
+            "magazine": "magazine-30rnd-magazine",
+            "sight": "sight-ro-m-1-75x"
+          },
+          "fora": []
+        },
+        {
+          "mapa": "pequeno",
+          "pecas": {
+            "barrel": "barrel-cryogenic",
+            "underbarrel": "underbarrel-classic-vertical",
+            "ammo": "ammo-polymer-case",
+            "muzzle": "muzzle-flash-comp",
+            "magazine": "magazine-30rnd-magazine",
+            "sight": "sight-ro-m-1-75x"
+          },
+          "fora": []
+        }
+      ],
+      "lidaEm": "2026-12-29"
+    },
+    "p18": {
+      "url": "https://wzstats.gg/battlefield-6/best-loadouts/p18",
+      "nome": "wzstats.gg — montagens da P18",
+      "opcoes": [
+        {
+          "mapa": "grande",
+          "pecas": {
+            "barrel": "barrel-3-9-factory",
+            "ammo": "ammo-fmj",
+            "muzzle": "muzzle-standard-suppressor",
+            "magazine": "magazine-21rnd-magazine",
+            "ergonomics": "ergonomics-improved-mag-catch",
+            "sight": "sight-iron-sights"
+          },
+          "fora": []
+        },
+        {
+          "mapa": "pequeno",
+          "pecas": {
+            "barrel": "barrel-3-9-factory",
+            "ammo": "ammo-fmj",
+            "muzzle": "muzzle-standard-suppressor",
+            "magazine": "magazine-21rnd-magazine",
+            "ergonomics": "ergonomics-improved-mag-catch",
+            "sight": "sight-iron-sights"
+          },
+          "fora": []
+        }
+      ],
+      "lidaEm": "2026-12-29"
+    },
+    "pp-19": {
+      "url": "https://wzstats.gg/battlefield-6/best-loadouts/pp-19",
+      "nome": "wzstats.gg — montagens da PP-19",
+      "opcoes": [
+        {
+          "mapa": "grande",
+          "pecas": {
+            "barrel": "barrel-367mm-civ-pp-19",
+            "underbarrel": "underbarrel-slim-angled-pp-19",
+            "ammo": "ammo-fmj",
+            "muzzle": "muzzle-cqb-suppressor",
+            "ergonomics": "ergonomics-aftermarket-buffer",
+            "rightRail": "rightRail-50-mw-violet",
+            "magazine": "magazine-30rnd-fast-mag",
+            "sight": "sight-mini-flex-1-00x"
+          },
+          "fora": []
+        },
+        {
+          "mapa": "pequeno",
+          "pecas": {
+            "barrel": "barrel-367mm-civ-pp-19",
+            "underbarrel": "underbarrel-slim-angled-pp-19",
+            "ammo": "ammo-fmj",
+            "muzzle": "muzzle-cqb-suppressor",
+            "ergonomics": "ergonomics-improved-mag-catch",
+            "rightRail": "rightRail-50-mw-blue",
+            "magazine": "magazine-30rnd-magazine",
+            "sight": "sight-mini-flex-1-00x"
+          },
+          "fora": []
+        }
+      ],
+      "lidaEm": "2026-12-29"
+    },
+    "psr": {
+      "url": "https://wzstats.gg/battlefield-6/best-loadouts/psr",
+      "nome": "wzstats.gg — montagens da PSR",
+      "opcoes": [
+        {
+          "mapa": "grande",
+          "pecas": {
+            "barrel": "barrel-27-mk22",
+            "underbarrel": "underbarrel-full-angled-psr",
+            "ammo": "ammo-match-grade",
+            "ergonomics": "ergonomics-dlc-bolt",
+            "opticAccessory": "opticAccessory-anti-glare-coating",
+            "leftRail": "rightRail-range-finder",
+            "rightRail": "rightRail-5-mw-green",
+            "magazine": "magazine-7rnd-magazine",
+            "sight": "sight-ssds-6-00x"
+          },
+          "fora": []
+        },
+        {
+          "mapa": "pequeno",
+          "pecas": {
+            "barrel": "barrel-27-mk22",
+            "underbarrel": "underbarrel-full-angled-psr",
+            "ammo": "ammo-match-grade",
+            "ergonomics": "ergonomics-dlc-bolt",
+            "opticAccessory": "opticAccessory-anti-glare-coating",
+            "leftRail": "rightRail-range-finder",
+            "rightRail": "rightRail-5-mw-green",
+            "magazine": "magazine-7rnd-magazine",
+            "sight": "sight-ssds-6-00x"
+          },
+          "fora": []
+        }
+      ],
+      "lidaEm": "2026-12-29"
+    },
+    "pw5a3": {
+      "url": "https://wzstats.gg/battlefield-6/best-loadouts/pw5a3",
+      "nome": "wzstats.gg — montagens da PW5A3",
+      "opcoes": [
+        {
+          "mapa": "grande",
+          "pecas": {
+            "barrel": "barrel-245mm-custom",
+            "underbarrel": "underbarrel-classic-vertical",
+            "ammo": "ammo-fmj",
+            "muzzle": "muzzle-standard-suppressor",
+            "magazine": "magazine-40rnd-magazine",
+            "ergonomics": "ergonomics-improved-mag-catch",
+            "sight": "sight-iron-sights"
+          },
+          "fora": []
+        },
+        {
+          "mapa": "pequeno",
+          "pecas": {
+            "barrel": "barrel-245mm-custom",
+            "underbarrel": "underbarrel-slim-angled-pw5a3",
+            "ammo": "ammo-fmj",
+            "muzzle": "muzzle-flash-comp",
+            "magazine": "magazine-40rnd-magazine",
+            "rightRail": "rightRail-50-mw-blue",
+            "sight": "sight-iron-sights"
+          },
+          "fora": []
+        }
+      ],
+      "lidaEm": "2026-12-29"
+    },
+    "pw7a2": {
+      "url": "https://wzstats.gg/battlefield-6/best-loadouts/pw7a2",
+      "nome": "wzstats.gg — montagens da PW7A2",
+      "opcoes": [
+        {
+          "mapa": "grande",
+          "pecas": {
+            "barrel": "barrel-180mm-prototype-pw7a2",
+            "underbarrel": "underbarrel-alloy-vertical",
+            "ammo": "ammo-fmj",
+            "muzzle": "muzzle-lightened-suppressor",
+            "magazine": "magazine-40rnd-magazine",
+            "sight": "sight-mini-flex-1-00x"
+          },
+          "fora": []
+        },
+        {
+          "mapa": "pequeno",
+          "pecas": {
+            "barrel": "barrel-180mm-prototype-pw7a2",
+            "underbarrel": "underbarrel-alloy-vertical",
+            "ammo": "ammo-fmj",
+            "muzzle": "muzzle-lightened-suppressor",
+            "magazine": "magazine-40rnd-magazine",
+            "sight": "sight-mini-flex-1-00x"
+          },
+          "fora": []
+        }
+      ],
+      "lidaEm": "2026-12-29"
+    },
+    "qbz-192": {
+      "url": "https://wzstats.gg/battlefield-6/best-loadouts/qbz-192",
+      "nome": "wzstats.gg — montagens da QBZ-192",
+      "opcoes": [
+        {
+          "mapa": "grande",
+          "pecas": {
+            "barrel": "barrel-14-5-common",
+            "underbarrel": "underbarrel-6h64-vertical",
+            "ammo": "ammo-fmj",
+            "muzzle": "muzzle-hybrid-suppressor-s",
+            "magazine": "magazine-36rnd-magazine",
+            "sight": "sight-ro-m-1-75x"
+          },
+          "fora": []
+        },
+        {
+          "mapa": "pequeno",
+          "pecas": {
+            "barrel": "barrel-cryogenic",
+            "underbarrel": "underbarrel-stippled-stubby",
+            "ammo": "ammo-fmj",
+            "muzzle": "muzzle-linear-comp",
+            "ergonomics": "ergonomics-rail-cover",
+            "magazine": "magazine-36rnd-magazine",
+            "sight": "sight-ro-m-1-75x"
+          },
+          "fora": []
+        }
+      ],
+      "lidaEm": "2026-12-29"
+    },
+    "rpk-74m": {
+      "url": "https://wzstats.gg/battlefield-6/best-loadouts/rpk-74m",
+      "nome": "wzstats.gg — montagens da RPK-74M",
+      "opcoes": [
+        {
+          "mapa": "grande",
+          "pecas": {
+            "barrel": "barrel-590mm-factory-rpk-74m",
+            "underbarrel": "underbarrel-slim-angled",
+            "ammo": "ammo-fmj",
+            "muzzle": "muzzle-lightened-suppressor",
+            "ergonomics": "ergonomics-aftermarket-buffer",
+            "magazine": "magazine-45rnd-magazine-rpk-74m",
+            "rightRail": "rightRail-50-mw-violet",
+            "sight": "sight-ro-m-1-75x"
+          },
+          "fora": []
+        },
+        {
+          "mapa": "pequeno",
+          "pecas": {
+            "underbarrel": "underbarrel-slim-angled",
+            "ammo": "ammo-fmj",
+            "muzzle": "muzzle-hybrid-suppressor-l",
+            "magazine": "magazine-45rnd-magazine-rpk-74m",
+            "rightRail": "rightRail-5-mw-green",
+            "sight": "sight-mini-flex-1-00x"
+          },
+          "fora": [
+            "EXTENDED (Cano)"
+          ]
+        }
+      ],
+      "lidaEm": "2026-12-29"
+    },
+    "rpkm": {
+      "url": "https://wzstats.gg/battlefield-6/best-loadouts/rpkm",
+      "nome": "wzstats.gg — montagens da RPKM",
+      "opcoes": [
+        {
+          "mapa": "grande",
+          "pecas": {
+            "barrel": "barrel-600mm-tabuk",
+            "underbarrel": "underbarrel-full-angled",
+            "ammo": "ammo-synthetic-tip-rpkm",
+            "muzzle": "muzzle-long-suppressor",
+            "magazine": "magazine-40rnd-magazine-rpkm",
+            "sight": "sight-ro-m-1-75x"
+          },
+          "fora": []
+        },
+        {
+          "mapa": "pequeno",
+          "pecas": {
+            "barrel": "barrel-600mm-tabuk",
+            "underbarrel": "underbarrel-full-angled",
+            "ammo": "ammo-synthetic-tip-rpkm",
+            "muzzle": "muzzle-long-suppressor",
+            "magazine": "magazine-40rnd-magazine-rpkm",
+            "sight": "sight-ro-m-1-75x"
+          },
+          "fora": []
+        }
+      ],
+      "lidaEm": "2026-12-29"
+    },
+    "rspr": {
+      "url": "https://wzstats.gg/battlefield-6/best-loadouts/rspr",
+      "nome": "wzstats.gg — montagens da RSPR",
+      "opcoes": [
+        {
+          "mapa": "grande",
+          "pecas": {
+            "barrel": "barrel-11-rifle-rspr",
+            "underbarrel": "underbarrel-slim-angled-rspr",
+            "ammo": "ammo-fmj",
+            "muzzle": "muzzle-long-suppressor",
+            "magazine": "magazine-28rnd-magazine",
+            "sight": "sight-mini-flex-1-00x"
+          },
+          "fora": []
+        },
+        {
+          "mapa": "pequeno",
+          "pecas": {
+            "barrel": "barrel-11-rifle-rspr",
+            "underbarrel": "underbarrel-slim-angled-rspr",
+            "ammo": "ammo-fmj",
+            "muzzle": "muzzle-long-suppressor",
+            "magazine": "magazine-28rnd-magazine",
+            "sight": "sight-mini-flex-1-00x"
+          },
+          "fora": []
+        }
+      ],
+      "lidaEm": "2026-12-29"
+    },
+    "scw-10": {
+      "url": "https://wzstats.gg/battlefield-6/best-loadouts/scw-10",
+      "nome": "wzstats.gg — montagens da SCW-10",
+      "opcoes": [
+        {
+          "mapa": "grande",
+          "pecas": {
+            "barrel": "barrel-extended-barrel-scw-10",
+            "underbarrel": "underbarrel-slim-angled-scw-10",
+            "ammo": "ammo-fmj",
+            "muzzle": "muzzle-lightened-suppressor",
+            "magazine": "magazine-20rnd-magazine-scw-10",
+            "rightRail": "rightRail-5-mw-green",
+            "sight": "sight-mini-flex-1-00x"
+          },
+          "fora": []
+        },
+        {
+          "mapa": "pequeno",
+          "pecas": {
+            "barrel": "barrel-extended-barrel-scw-10",
+            "underbarrel": "underbarrel-slim-angled-scw-10",
+            "ammo": "ammo-fmj",
+            "muzzle": "muzzle-linear-comp",
+            "magazine": "magazine-25rnd-magazine-scw-10",
+            "ergonomics": "ergonomics-improved-mag-catch",
+            "sight": "sight-mini-flex-1-00x"
+          },
+          "fora": []
+        }
+      ],
+      "lidaEm": "2026-12-29"
+    },
+    "sg-553r": {
+      "url": "https://wzstats.gg/battlefield-6/best-loadouts/sg-553r",
+      "nome": "wzstats.gg — montagens da SG 553R",
+      "opcoes": [
+        {
+          "mapa": "grande",
+          "pecas": {
+            "barrel": "barrel-303mm-lb",
+            "underbarrel": "underbarrel-low-profile-stubby",
+            "ammo": "ammo-fmj",
+            "muzzle": "muzzle-hybrid-suppressor-l",
+            "magazine": "magazine-30rnd-magazine",
+            "sight": "sight-bf-2m-2-50x"
+          },
+          "fora": []
+        },
+        {
+          "mapa": "pequeno",
+          "pecas": {
+            "barrel": "barrel-303mm-lb",
+            "underbarrel": "underbarrel-low-profile-stubby",
+            "ammo": "ammo-fmj",
+            "muzzle": "muzzle-hybrid-suppressor-l",
+            "magazine": "magazine-30rnd-magazine",
+            "sight": "sight-bf-2m-2-50x"
+          },
+          "fora": []
+        }
+      ],
+      "lidaEm": "2026-12-29"
+    },
+    "sgx": {
+      "url": "https://wzstats.gg/battlefield-6/best-loadouts/sgx",
+      "nome": "wzstats.gg — montagens da SGX",
+      "opcoes": [
+        {
+          "mapa": "grande",
+          "pecas": {
+            "barrel": "barrel-8-extended",
+            "underbarrel": "underbarrel-classic-vertical",
+            "ammo": "ammo-fmj",
+            "muzzle": "muzzle-lightened-suppressor",
+            "magazine": "magazine-36rnd-magazine",
+            "sight": "sight-mini-flex-1-00x"
+          },
+          "fora": []
+        },
+        {
+          "mapa": "pequeno",
+          "pecas": {
+            "barrel": "barrel-8-extended",
+            "underbarrel": "underbarrel-low-profile-stubby",
+            "ammo": "ammo-fmj",
+            "muzzle": "muzzle-compensated-brake",
+            "magazine": "magazine-36rnd-magazine",
+            "sight": "sight-ro-s-1-25x"
+          },
+          "fora": []
+        }
+      ],
+      "lidaEm": "2026-12-29"
+    },
+    "sl9": {
+      "url": "https://wzstats.gg/battlefield-6/best-loadouts/sl9",
+      "nome": "wzstats.gg — montagens da SL9",
+      "opcoes": [
+        {
+          "mapa": "grande",
+          "pecas": {
+            "barrel": "barrel-11-extended",
+            "underbarrel": "underbarrel-factory-angled-sl9",
+            "ammo": "ammo-synthetic-tip",
+            "muzzle": "muzzle-lightened-suppressor",
+            "rightRail": "rightRail-5-mw-green",
+            "magazine": "magazine-30rnd-magazine",
+            "sight": "sight-ro-m-1-75x"
+          },
+          "fora": []
+        },
+        {
+          "mapa": "pequeno",
+          "pecas": {
+            "barrel": "barrel-11-extended",
+            "underbarrel": "underbarrel-factory-angled-sl9",
+            "ammo": "ammo-synthetic-tip",
+            "muzzle": "muzzle-lightened-suppressor",
+            "rightRail": "rightRail-5-mw-green",
+            "magazine": "magazine-30rnd-magazine",
+            "sight": "sight-ro-m-1-75x"
+          },
+          "fora": []
+        }
+      ],
+      "lidaEm": "2026-12-29"
+    },
+    "sor-300sc": {
+      "url": "https://wzstats.gg/battlefield-6/best-loadouts/sor-300sc",
+      "nome": "wzstats.gg — montagens da SOR-300SC",
+      "opcoes": [
+        {
+          "mapa": "grande",
+          "pecas": {
+            "barrel": "barrel-10-5-custom-sor-300sc",
+            "underbarrel": "underbarrel-ribbed-stubby",
+            "ammo": "ammo-fmj",
+            "muzzle": "muzzle-standard-suppressor",
+            "magazine": "magazine-36rnd-magazine",
+            "ergonomics": "ergonomics-rail-cover",
+            "rightRail": "rightRail-50-mw-violet",
+            "sight": "sight-ro-m-1-75x"
+          },
+          "fora": []
+        },
+        {
+          "mapa": "pequeno",
+          "pecas": {
+            "barrel": "barrel-10-5-custom-sor-300sc",
+            "underbarrel": "underbarrel-6h64-vertical",
+            "ammo": "ammo-fmj",
+            "muzzle": "muzzle-hybrid-suppressor-s",
+            "magazine": "magazine-36rnd-magazine",
+            "sight": "sight-ro-m-1-75x"
+          },
+          "fora": []
+        }
+      ],
+      "lidaEm": "2026-12-29"
+    },
+    "sor-556-mk2": {
+      "url": "https://wzstats.gg/battlefield-6/best-loadouts/sor-556-mk2",
+      "nome": "wzstats.gg — montagens da SOR-556 Mk2",
+      "opcoes": [
+        {
+          "mapa": "grande",
+          "pecas": {
+            "barrel": "barrel-cryogenic",
+            "underbarrel": "underbarrel-full-angled",
+            "ammo": "ammo-hollow-point",
+            "muzzle": "muzzle-long-suppressor",
+            "magazine": "magazine-30rnd-magazine",
+            "sight": "sight-ro-s-1-25x"
+          },
+          "fora": []
+        },
+        {
+          "mapa": "pequeno",
+          "pecas": {
+            "barrel": "barrel-cryogenic",
+            "underbarrel": "underbarrel-full-angled",
+            "ammo": "ammo-hollow-point",
+            "muzzle": "muzzle-long-suppressor",
+            "magazine": "magazine-30rnd-magazine",
+            "sight": "sight-ro-s-1-25x"
+          },
+          "fora": []
+        }
+      ],
+      "lidaEm": "2026-12-29"
+    },
+    "sv-98": {
+      "url": "https://wzstats.gg/battlefield-6/best-loadouts/sv-98",
+      "nome": "wzstats.gg — montagens da SV-98",
+      "opcoes": [
+        {
+          "mapa": "grande",
+          "pecas": {
+            "barrel": "barrel-730mm-3lr",
+            "underbarrel": "underbarrel-full-angled-sv-98",
+            "ammo": "ammo-match-grade",
+            "opticAccessory": "opticAccessory-anti-glare-coating",
+            "leftRail": "rightRail-range-finder",
+            "ergonomics": "ergonomics-dlc-bolt",
+            "rightRail": "rightRail-5-mw-green",
+            "magazine": "magazine-10rnd-magazine",
+            "sight": "sight-ssds-6-00x"
+          },
+          "fora": []
+        },
+        {
+          "mapa": "pequeno",
+          "pecas": {
+            "barrel": "barrel-730mm-3lr",
+            "underbarrel": "underbarrel-full-angled-sv-98",
+            "ammo": "ammo-match-grade",
+            "opticAccessory": "opticAccessory-anti-glare-coating",
+            "leftRail": "rightRail-range-finder",
+            "ergonomics": "ergonomics-dlc-bolt",
+            "rightRail": "rightRail-5-mw-green",
+            "magazine": "magazine-10rnd-magazine",
+            "sight": "sight-ssds-6-00x"
+          },
+          "fora": []
+        }
+      ],
+      "lidaEm": "2026-12-29"
+    },
+    "svdm": {
+      "url": "https://wzstats.gg/battlefield-6/best-loadouts/svdm",
+      "nome": "wzstats.gg — montagens da SVDM",
+      "opcoes": [
+        {
+          "mapa": "grande",
+          "pecas": {
+            "barrel": "barrel-620mm-classic",
+            "underbarrel": "underbarrel-low-profile-stubby",
+            "ammo": "ammo-hollow-point-svdm",
+            "muzzle": "muzzle-linear-comp",
+            "ergonomics": "ergonomics-improved-mag-catch",
+            "magazine": "magazine-10rnd-magazine",
+            "sight": "sight-baker-3-00x"
+          },
+          "fora": []
+        },
+        {
+          "mapa": "pequeno",
+          "pecas": {
+            "barrel": "barrel-620mm-classic",
+            "underbarrel": "underbarrel-low-profile-stubby",
+            "ammo": "ammo-hollow-point-svdm",
+            "muzzle": "muzzle-linear-comp",
+            "ergonomics": "ergonomics-improved-mag-catch",
+            "magazine": "magazine-10rnd-magazine",
+            "sight": "sight-baker-3-00x"
+          },
+          "fora": []
+        }
+      ],
+      "lidaEm": "2026-12-29"
+    },
+    "svk-86": {
+      "url": "https://wzstats.gg/battlefield-6/best-loadouts/svk-86",
+      "nome": "wzstats.gg — montagens da SVK-8.6",
+      "opcoes": [
+        {
+          "mapa": "grande",
+          "pecas": {
+            "barrel": "barrel-svk-86-extended",
+            "underbarrel": "underbarrel-full-angled",
+            "ammo": "ammo-fmj",
+            "muzzle": "muzzle-hybrid-suppressor-s",
+            "opticAccessory": "opticAccessory-canted-reflex",
+            "magazine": "magazine-10rnd-magazine",
+            "sight": "sight-st-prism-5-00x"
+          },
+          "fora": []
+        },
+        {
+          "mapa": "pequeno",
+          "pecas": {
+            "barrel": "barrel-svk-86-extended",
+            "underbarrel": "underbarrel-full-angled",
+            "ammo": "ammo-fmj",
+            "muzzle": "muzzle-hybrid-suppressor-s",
+            "opticAccessory": "opticAccessory-canted-reflex",
+            "magazine": "magazine-10rnd-magazine",
+            "sight": "sight-st-prism-5-00x"
+          },
+          "fora": []
+        }
+      ],
+      "lidaEm": "2026-12-29"
+    },
+    "tr-7": {
+      "url": "https://wzstats.gg/battlefield-6/best-loadouts/tr-7",
+      "nome": "wzstats.gg — montagens da TR-7",
+      "opcoes": [
+        {
+          "mapa": "grande",
+          "pecas": {
+            "barrel": "barrel-17-factory",
+            "underbarrel": "underbarrel-6h64-vertical",
+            "ammo": "ammo-fmj",
+            "muzzle": "muzzle-hybrid-suppressor-s",
+            "magazine": "magazine-20rnd-fast-mag-tr-7",
+            "sight": "sight-mini-flex-1-00x"
+          },
+          "fora": []
+        },
+        {
+          "mapa": "pequeno",
+          "pecas": {
+            "barrel": "barrel-20-long",
+            "underbarrel": "underbarrel-low-profile-stubby",
+            "ammo": "ammo-polymer-case",
+            "muzzle": "muzzle-flash-comp",
+            "ergonomics": "ergonomics-improved-mag-catch",
+            "magazine": "magazine-20rnd-magazine",
+            "sight": "sight-ro-s-1-25x"
+          },
+          "fora": []
+        }
+      ],
+      "lidaEm": "2026-12-29"
+    },
+    "umg-40": {
+      "url": "https://wzstats.gg/battlefield-6/best-loadouts/umg-40",
+      "nome": "wzstats.gg — montagens da UMG-40",
+      "opcoes": [
+        {
+          "mapa": "grande",
+          "pecas": {
+            "barrel": "barrel-305mm-custom",
+            "underbarrel": "underbarrel-slim-angled-umg-40",
+            "ammo": "ammo-synthetic-tip-umg-40",
+            "muzzle": "muzzle-lightened-suppressor",
+            "magazine": "magazine-30rnd-magazine",
+            "sight": "sight-ro-m-1-75x"
+          },
+          "fora": []
+        },
+        {
+          "mapa": "pequeno",
+          "pecas": {
+            "barrel": "barrel-305mm-custom",
+            "underbarrel": "underbarrel-slim-angled-umg-40",
+            "ammo": "ammo-synthetic-tip-umg-40",
+            "muzzle": "muzzle-lightened-suppressor",
+            "magazine": "magazine-30rnd-magazine",
+            "sight": "sight-ro-m-1-75x"
+          },
+          "fora": []
+        }
+      ],
+      "lidaEm": "2026-12-29"
+    },
+    "usg-90": {
+      "url": "https://wzstats.gg/battlefield-6/best-loadouts/usg-90",
+      "nome": "wzstats.gg — montagens da USG-90",
+      "opcoes": [
+        {
+          "mapa": "grande",
+          "pecas": {
+            "barrel": "barrel-cryogenic",
+            "ammo": "ammo-fmj",
+            "muzzle": "muzzle-hybrid-suppressor-s",
+            "magazine": "magazine-50rnd-magazine",
+            "rightRail": "rightRail-50-mw-blue",
+            "sight": "sight-mini-flex-1-00x"
+          },
+          "fora": []
+        },
+        {
+          "mapa": "pequeno",
+          "pecas": {
+            "barrel": "barrel-cryogenic",
+            "ammo": "ammo-fmj",
+            "muzzle": "muzzle-hybrid-suppressor-s",
+            "magazine": "magazine-50rnd-magazine",
+            "rightRail": "rightRail-50-mw-blue",
+            "sight": "sight-mini-flex-1-00x"
+          },
+          "fora": []
+        }
+      ],
+      "lidaEm": "2026-12-29"
+    },
+    "vcr-2": {
+      "url": "https://wzstats.gg/battlefield-6/best-loadouts/vcr-2",
+      "nome": "wzstats.gg — montagens da VCR-2",
+      "opcoes": [
+        {
+          "mapa": "grande",
+          "pecas": {
+            "barrel": "barrel-20-marksman",
+            "underbarrel": "underbarrel-classic-vertical",
+            "ammo": "ammo-fmj",
+            "muzzle": "muzzle-hybrid-suppressor-s",
+            "magazine": "magazine-30rnd-magazine",
+            "sight": "sight-mini-flex-1-00x"
+          },
+          "fora": []
+        },
+        {
+          "mapa": "pequeno",
+          "pecas": {
+            "barrel": "barrel-20-marksman",
+            "underbarrel": "underbarrel-classic-vertical",
+            "ammo": "ammo-fmj",
+            "muzzle": "muzzle-hybrid-suppressor-s",
+            "magazine": "magazine-30rnd-magazine",
+            "sight": "sight-mini-flex-1-00x"
+          },
+          "fora": []
+        }
+      ],
+      "lidaEm": "2026-12-29"
+    },
+    "vssm": {
+      "url": "https://wzstats.gg/battlefield-6/best-loadouts/vssm",
+      "nome": "wzstats.gg — montagens da VSSM",
+      "opcoes": [
+        {
+          "mapa": "grande",
+          "pecas": {
+            "underbarrel": "underbarrel-folding-stubby",
+            "ammo": "ammo-tungsten-core",
+            "ergonomics": "ergonomics-folding-stock",
+            "magazine": "magazine-20rnd-magazine",
+            "sight": "sight-mini-flex-1-00x"
+          },
+          "fora": [
+            "200MM ASM (Cano)"
+          ]
+        },
+        {
+          "mapa": "pequeno",
+          "pecas": {
+            "underbarrel": "underbarrel-folding-stubby",
+            "ammo": "ammo-tungsten-core",
+            "ergonomics": "ergonomics-folding-stock",
+            "magazine": "magazine-20rnd-magazine",
+            "sight": "sight-mini-flex-1-00x"
+          },
+          "fora": [
+            "200MM ASM (Cano)"
+          ]
+        }
+      ],
+      "lidaEm": "2026-12-29"
+    },
+    "vz-61": {
+      "url": "https://wzstats.gg/battlefield-6/best-loadouts/vz-61",
+      "nome": "wzstats.gg — montagens da vz. 61",
+      "opcoes": [
+        {
+          "mapa": "grande",
+          "pecas": {
+            "barrel": "barrel-115mm-factory-vz-61",
+            "ammo": "ammo-fmj",
+            "magazine": "magazine-20rnd-magazine-vz-61",
+            "sight": "sight-iron-sights"
+          },
+          "fora": []
+        },
+        {
+          "mapa": "pequeno",
+          "pecas": {
+            "barrel": "barrel-115mm-factory-vz-61",
+            "ammo": "ammo-fmj",
+            "magazine": "magazine-20rnd-magazine-vz-61",
+            "sight": "sight-iron-sights"
+          },
+          "fora": []
+        }
+      ],
+      "lidaEm": "2026-12-29"
+    },
+    "z84m": {
+      "url": "https://wzstats.gg/battlefield-6/best-loadouts/z84m",
+      "nome": "wzstats.gg — montagens da Z84M",
+      "opcoes": [
+        {
+          "mapa": "grande",
+          "pecas": {
+            "barrel": "barrel-603mm-factory-z84m",
+            "underbarrel": "underbarrel-full-angled",
+            "ammo": "ammo-fmj",
+            "muzzle": "muzzle-hybrid-suppressor-s",
+            "magazine": "magazine-100rnd-agil-z84m",
+            "sight": "sight-ro-m-1-75x"
+          },
+          "fora": []
+        },
+        {
+          "mapa": "pequeno",
+          "pecas": {
+            "barrel": "barrel-603mm-factory-z84m",
+            "underbarrel": "underbarrel-full-angled",
+            "ammo": "ammo-fmj",
+            "muzzle": "muzzle-hybrid-suppressor-s",
+            "magazine": "magazine-100rnd-agil-z84m",
+            "sight": "sight-ro-m-1-75x"
+          },
+          "fora": []
+        }
+      ],
+      "lidaEm": "2026-12-29"
+    }
+  }
 }

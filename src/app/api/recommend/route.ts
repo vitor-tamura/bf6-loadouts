@@ -20,12 +20,17 @@ import {
   type LoadoutAdvice,
   type RawAdvice,
 } from '@/lib/recommend';
+import { sugestaoDaComunidade, type MontagensDaArma } from '@/lib/montagens-da-comunidade';
 import { chat, modelsFrom, openRouterKey, type OpenRouterError } from '@/lib/openrouter';
 import { safeErrorMessage } from '@/lib/safe-error';
 import { dedupeCitations, type CitedSource } from '@/lib/sources';
 
 /**
- * O loadout recomendado de uma arma, escolhido por um modelo com busca na web.
+ * O loadout recomendado de uma arma.
+ *
+ * Primeiro a montagem que a comunidade publica, lida peça por peça pelo workflow
+ * do meta (ver `src/lib/montagens-da-comunidade.ts`). Só a arma que ainda não
+ * tem página cai no que segue: um modelo escolhendo as peças.
  *
  * A rota recebe a arma e o alcance de combate (`curta`, `media` ou `longa`) e
  * pergunta ao modelo o que a comunidade — Reddit e guias recentes — está
@@ -380,6 +385,8 @@ interface BuildsFile {
   builds: { weapon: string; advice: string; source: string | null }[];
   sources: { name: string; url: string; date: string | null }[];
   withoutEvidence: string[];
+  /** As montagens lidas peça por peça, por arma. */
+  montagens?: Record<string, MontagensDaArma>;
 }
 
 const builds = buildsFile as BuildsFile;
@@ -412,15 +419,17 @@ function communityRead(weapon: Weapon): { text: string; sources: CitedSource[] }
    */
   const build = builds.builds.find((entry) => entry.weapon === weapon.id);
   if (build) {
-    const cited = builds.sources
-      .filter((source) => !build.source || source.url === build.source)
-      .map((source) => ({ name: source.name, url: source.url }));
-
+    /*
+     * A fonte é a página desta arma, ou nenhuma.
+     *
+     * A lista de fontes do arquivo guarda só doze, e a arma que ficava fora dela
+     * recebia as duas primeiras: a sugestão da PP-19 citava as páginas da AK4D e
+     * da TR-7.
+     */
+    const nome = builds.sources.find((source) => source.url === build.source)?.name;
     return {
       text: build.advice,
-      sources: cited.length
-        ? cited
-        : builds.sources.slice(0, 2).map((source) => ({ name: source.name, url: source.url })),
+      sources: build.source ? [{ name: nome ?? new URL(build.source).hostname, url: build.source }] : [],
     };
   }
 
@@ -452,6 +461,9 @@ function communityRead(weapon: Weapon): { text: string; sources: CitedSource[] }
 
 /** Sete dias na borda, um mês servindo o antigo enquanto revalida. */
 const CACHE = 'public, s-maxage=604800, stale-while-revalidate=2592000';
+
+/** A leitura do disco muda a cada publicação, e refazê-la é de graça. */
+const CACHE_DA_LEITURA = 'public, s-maxage=3600, stale-while-revalidate=86400';
 
 /**
  * A montagem que o modelo entrega tem de ser montável no jogo, inteira.
@@ -563,6 +575,20 @@ export async function GET(request: Request) {
   if (!weapon || !weapon.slots.length) {
     return Response.json({ error: 'arma desconhecida' }, { status: 404 });
   }
+
+  /*
+   * A montagem que a página da arma traz, sem passar por modelo nenhum.
+   *
+   * Vem antes da chave, do ambiente e do limite diário porque não gasta nada:
+   * é leitura do disco. O modelo fica para a arma que ainda não tem página.
+   */
+  const lida = sugestaoDaComunidade(
+    weapon,
+    range,
+    builds.montagens?.[weapon.id],
+    builds.builds.find((entry) => entry.weapon === weapon.id)?.advice ?? null,
+  );
+  if (lida) return Response.json(lida, { headers: { 'cache-control': CACHE_DA_LEITURA } });
 
   /*
    * Onde a rota funciona, e por quê ela dizia que não.
@@ -689,7 +715,14 @@ Regras:
        * quiser conferir a montagem tem por onde começar.
        */
       // Cada combinação paga uma busca por semana, não por visitante.
-      return Response.json(advice, { headers: { 'cache-control': CACHE } });
+      return Response.json(
+        {
+          ...advice,
+          reason: 'A comunidade ainda não publicou a montagem desta arma peça por peça. Esta foi escolhida por um modelo a partir do que já se escreveu sobre ela.',
+          consensus: advice.consensus ?? community?.text ?? null,
+        },
+        { headers: { 'cache-control': CACHE } },
+      );
     } catch (error) {
       lastError = error;
       console.warn('[recommend] modelo recusado, tentando o próximo', {

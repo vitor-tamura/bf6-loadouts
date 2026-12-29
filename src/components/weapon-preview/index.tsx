@@ -23,12 +23,14 @@ interface Props {
   weapon: Weapon;
   withLabel?: boolean;
   className?: string;
+  /** `auto` quando quem usa já define a altura do quadro. */
+  proporcao?: string;
 }
 
 /** Proporção do quadro, igual à esperada das imagens. */
 const ASPECT_RATIO = '8 / 3';
 
-export function WeaponPreview({ weapon, withLabel = false, className }: Props) {
+export function WeaponPreview({ weapon, withLabel = false, className, proporcao = ASPECT_RATIO }: Props) {
   /*
    * As duas falhas guardam de qual arma são, em vez de sim/não.
    *
@@ -57,7 +59,7 @@ export function WeaponPreview({ weapon, withLabel = false, className }: Props) {
   if (noOwnImage) {
     if (!photoFailed && hasPhoto(weapon)) {
       return (
-        <div className={className} style={{ position: 'relative', aspectRatio: ASPECT_RATIO }}>
+        <div className={className} style={{ position: 'relative', aspectRatio: proporcao }}>
           <WeaponPhoto weapon={weapon} onUnavailable={() => setSemFoto(weapon.id)} />
           {withLabel && <Label weapon={weapon} />}
         </div>
@@ -67,7 +69,7 @@ export function WeaponPreview({ weapon, withLabel = false, className }: Props) {
   }
 
   return (
-    <div className={className} style={{ position: 'relative', aspectRatio: ASPECT_RATIO }}>
+    <div className={className} style={{ position: 'relative', aspectRatio: proporcao }}>
       <img
         ref={imgRef}
         src={weaponImagePath(weapon.id)}

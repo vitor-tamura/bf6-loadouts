@@ -1104,3 +1104,111 @@ a > .card img,
   position: absolute;
   inset: 0;
 }
+
+/*
+ * As chamadas da montagem (`src/components/palco-da-arma.tsx`).
+ *
+ * Caixa, linha e ponto mudam juntos: o estado chega pelo mesmo `data-estado`.
+ */
+.chamada {
+  background: color-mix(in oklab, var(--surface-raised) 88%, transparent);
+  border: 1px solid var(--border);
+  transition:
+    background-color 180ms var(--ease-out),
+    border-color 180ms var(--ease-out),
+    scale 160ms var(--ease-snap);
+}
+
+.chamada[data-estado='cheio'] {
+  border-color: color-mix(in oklab, var(--accent) 45%, var(--border));
+}
+
+.chamada[data-estado='apontado'] {
+  border-color: var(--accent);
+  background: color-mix(in oklab, var(--accent) 10%, var(--surface-raised));
+}
+
+.chamada[data-estado='aberto'] {
+  border-color: var(--accent);
+  background: color-mix(in oklab, var(--accent) 22%, var(--surface-raised));
+}
+
+.chamada:active {
+  scale: 0.97;
+}
+
+.chamada-linha path {
+  stroke-dasharray: 1;
+  stroke-linejoin: round;
+  animation: chamada-desenha 520ms var(--ease-out) both;
+}
+
+.chamada-linha__fundo {
+  stroke: var(--bg);
+  stroke-width: 4;
+  opacity: 0.55;
+}
+
+.chamada-linha__traco {
+  stroke: var(--text-dim);
+  stroke-width: 1.25;
+  transition:
+    stroke 180ms var(--ease-out),
+    stroke-width 180ms var(--ease-out);
+}
+
+.chamada-linha[data-estado='cheio'] .chamada-linha__traco {
+  stroke: color-mix(in oklab, var(--accent) 70%, var(--text-dim));
+}
+
+.chamada-linha:is([data-estado='apontado'], [data-estado='aberto']) .chamada-linha__traco {
+  stroke: var(--accent);
+  stroke-width: 2.5;
+}
+
+@keyframes chamada-desenha {
+  from {
+    stroke-dashoffset: 1;
+  }
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+
+.chamada-ponto {
+  position: absolute;
+  width: 22px;
+  height: 22px;
+  translate: -50% -50%;
+  display: grid;
+  place-items: center;
+  cursor: pointer;
+}
+
+.chamada-ponto::before {
+  content: '';
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background: var(--bg);
+  border: 2px solid var(--text-soft);
+  box-shadow: 0 0 0 2px color-mix(in oklab, var(--bg) 60%, transparent);
+  transition:
+    scale 180ms var(--ease-snap),
+    background-color 180ms var(--ease-out),
+    border-color 180ms var(--ease-out);
+}
+
+.chamada-ponto[data-estado='cheio']::before {
+  border-color: var(--accent);
+}
+
+.chamada-ponto:is([data-estado='apontado'], [data-estado='aberto']) {
+  z-index: 1;
+}
+
+.chamada-ponto:is([data-estado='apontado'], [data-estado='aberto'])::before {
+  background: var(--accent);
+  border-color: var(--accent);
+  scale: 1.35;
+}
