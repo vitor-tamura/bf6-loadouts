@@ -131,6 +131,9 @@ export function defaultSight(weapon: Weapon): string | null {
  */
 const CUSTO_DO_CANO: Record<string, number> = {
   'Cano Estendido': 5,
+  // Os da VSSM, que já nascem com supressor: o de fábrica é o mais caro.
+  'Cano com Supressor': 30,
+  'Cano com Supressor ASM': 20,
   'Cano Básico': 10,
   'Cano Pesado': 10,
   'Cano Ext. Pesado': 10,
@@ -168,8 +171,9 @@ export function attachmentCost(attachment: Attachment, weapon: Weapon | null): n
 export function defaultBarrel(weapon: Weapon): string | null {
   if (!weapon.slots.includes('barrel')) return null;
 
-  const basicos = (attachmentsForWeapon(weapon).get('barrel') ?? []).filter(
-    (cano) => attachmentName(cano, weapon) === 'Cano Básico',
+  // A VSSM não tem Básico: o de fábrica dela é o de supressor embutido.
+  const basicos = (attachmentsForWeapon(weapon).get('barrel') ?? []).filter((cano) =>
+    ['Cano Básico', 'Cano com Supressor'].includes(attachmentName(cano, weapon)),
   );
   if (basicos.length === 0) return null;
 

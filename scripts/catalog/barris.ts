@@ -90,11 +90,11 @@ const ARQUETIPOS: Record<string, { pts: number; perfil: string; efeitos: string[
     perfil: 'curto e aliviado',
     efeitos: ['+precisão em movimento', '+mira', '+quadril', '−velocidade'],
   },
-  vssm_suppressed: { pts: 20, perfil: 'supressão integral', efeitos: ['esconde no mapa'] },
+  vssm_suppressed: { pts: 30, perfil: 'supressão integral', efeitos: ['esconde no mapa'] },
   vssm_suppressed_asm: {
-    pts: 30,
-    perfil: 'supressão integral reforçada',
-    efeitos: ['esconde no mapa, mais forte'],
+    pts: 20,
+    perfil: 'supressão integral, mais barata',
+    efeitos: ['esconde no mapa, menos'],
   },
 };
 

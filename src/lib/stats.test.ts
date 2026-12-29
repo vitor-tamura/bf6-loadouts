@@ -338,6 +338,8 @@ describe('nome do cano', () => {
     const oficiais = new Set([
       'Cano Curto', 'Cano Básico', 'Cano Estendido', 'Cano Curto Leve', 'Cano Leve',
       'Cano Estendido Leve', 'Cano Pesado', 'Cano Ext. Pesado', 'Cano Crio',
+      // Só da VSSM.
+      'Cano com Supressor', 'Cano com Supressor ASM',
     ]);
     const fora = new Set<string>();
     for (const w of comCano) for (const c of canosDe(w)) {
@@ -353,6 +355,7 @@ describe('nome do cano', () => {
       'Cano Estendido': 5, 'Cano Básico': 10, 'Cano Pesado': 10, 'Cano Ext. Pesado': 10,
       'Cano Curto': 15, 'Cano Leve': 20, 'Cano Crio': 20,
       'Cano Curto Leve': 25, 'Cano Estendido Leve': 25,
+      'Cano com Supressor': 30, 'Cano com Supressor ASM': 20,
     };
     for (const c of canos) expect(tabela[c.name]).toBe(c.cost);
   });
@@ -372,7 +375,7 @@ describe('nome do cano', () => {
   it('monta sempre o Cano Básico como peça de fábrica', () => {
     for (const w of comCano) {
       const cano = ATTACHMENTS_BY_ID.get(factoryAttachments(w).barrel!)!;
-      expect([w.name, attachmentName(cano, w)]).toEqual([w.name, 'Cano Básico']);
+      expect([w.name, attachmentName(cano, w)]).toEqual([w.name, w.id === 'vssm' ? 'Cano com Supressor' : 'Cano Básico']);
     }
   });
 
@@ -382,8 +385,10 @@ describe('nome do cano', () => {
    * papel de Básico nelas cumpre outro papel na maioria e o preço vinha de um
    * campo só por peça. Agora o preço sai da categoria, que é por arma.
    */
-  it('mantém o cano de fábrica em dez pontos, em toda arma', () => {
+  it('mantém o cano de fábrica em dez pontos, em toda arma menos a VSSM', () => {
+    // O dela é um supressor embutido e custa trinta, como a tela do jogo mostra.
     const fora = comCano
+      .filter((w) => w.id !== 'vssm')
       .filter((w) => attachmentCost(ATTACHMENTS_BY_ID.get(factoryAttachments(w).barrel!)!, w) !== 10)
       .map((w) => w.name);
     expect(fora).toEqual([]);

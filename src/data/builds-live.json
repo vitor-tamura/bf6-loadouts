@@ -2475,28 +2475,26 @@
         {
           "mapa": "grande",
           "pecas": {
+            "barrel": "barrel-200mm-asm-vssm",
             "underbarrel": "underbarrel-folding-stubby",
             "ammo": "ammo-tungsten-core",
             "ergonomics": "ergonomics-folding-stock",
             "magazine": "magazine-20rnd-magazine",
             "sight": "sight-mini-flex-1-00x"
           },
-          "fora": [
-            "200MM ASM (Cano)"
-          ]
+          "fora": []
         },
         {
           "mapa": "pequeno",
           "pecas": {
+            "barrel": "barrel-200mm-asm-vssm",
             "underbarrel": "underbarrel-folding-stubby",
             "ammo": "ammo-tungsten-core",
             "ergonomics": "ergonomics-folding-stock",
             "magazine": "magazine-20rnd-magazine",
             "sight": "sight-mini-flex-1-00x"
           },
-          "fora": [
-            "200MM ASM (Cano)"
-          ]
+          "fora": []
         }
       ],
       "lidaEm": "2026-12-29"

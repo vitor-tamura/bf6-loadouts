@@ -260,7 +260,7 @@ export function itensDaArma(arma: Weapon, fora: string, d: Cru): { pares: Map<st
       let achado: { slot: string; item: string } | null = null;
       if (slot === 'barrel') {
         const papel = papeis?.get(peca.namePerWeapon?.[arma.id] ?? peca.name) ?? (slots?.barrel?.includes(origem.get(peca.id)!) ? origem.get(peca.id) : undefined);
-        // Papel sem nome na tela (os canos supressos da VSSM): resta o de fábrica.
+        // Papel sem nome na tela: resta o de fábrica.
         const item = papel ?? (!papeis && (peca.namePerWeapon?.[arma.id] ?? peca.name) === 'Cano Básico' ? slots?.barrelDef : undefined);
         if (item) achado = { slot, item };
       } else if (slot === 'magazine') {

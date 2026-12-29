@@ -1471,6 +1471,12 @@ function criarCarregador(
  * Canos
  * ========================================================================== */
 
+/** Canos de uma arma só, que guardam o nome mesmo quando são os de fábrica: os da VSSM. */
+const PAPEL_PROPRIO: Record<string, string> = {
+  vssm_suppressed: 'Cano com Supressor',
+  vssm_suppressed_asm: 'Cano com Supressor ASM',
+};
+
 /** O papel do cano no Analyzer e o nome que a tela do jogo dá a ele. */
 export const PAPEL_DO_CANO: Record<string, string> = {
   basic: 'Cano Básico',
@@ -1482,10 +1488,13 @@ export const PAPEL_DO_CANO: Record<string, string> = {
   cryo: 'Cano Crio',
   ext_light: 'Cano Estendido Leve',
   short_light: 'Cano Curto Leve',
+  ...PAPEL_PROPRIO,
 };
 
 /** A mesma tabela de `loadout.ts`, para dizer onde o custo do jogo difere. */
 export const CUSTO_DO_CANO_NO_SITE: Record<string, number> = {
+  'Cano com Supressor': 30,
+  'Cano com Supressor ASM': 20,
   'Cano Estendido': 5,
   'Cano Básico': 10,
   'Cano Pesado': 10,
@@ -1503,12 +1512,12 @@ export const CUSTO_DO_CANO_NO_SITE: Record<string, number> = {
  * O cano que vem montado é sempre o Básico na tela (ver `defaultBarrel`). Nas
  * metralhadoras de fita o Analyzer diz que ele é o `heavy` (`barrelDef`), e
  * a M240L, a L110 e a Z84M do cadastro já o mostram como Básico — o custo é o
- * mesmo, dez. Papel sem nome na tela (os dois supressos da VSSM) volta nulo.
+ * mesmo, dez. Os da VSSM têm nome próprio. Papel sem nome na tela volta nulo.
  */
 export function papeisNaTela(papeis: string[], padrao: string | undefined): Map<string, string> | null {
   const nomes = new Map<string, string>();
   for (const papel of papeis) {
-    const nome = papel === padrao ? 'Cano Básico' : PAPEL_DO_CANO[papel];
+    const nome = PAPEL_PROPRIO[papel] ?? (papel === padrao ? 'Cano Básico' : PAPEL_DO_CANO[papel]);
     if (!nome || nomes.has(nome)) return null;
     nomes.set(nome, papel);
   }
@@ -1545,7 +1554,7 @@ function canosPeloNome(
   const papelDe = (papel: string) => (papel === 'basic' && !papeisDoJogo.includes('basic') && padrao ? padrao : papel);
   if (!lista.every((c) => papeisDoJogo.includes(papelDe(c.papel)))) return null;
 
-  const naTela = (papel: string) => (papel === padrao ? 'Cano Básico' : PAPEL_DO_CANO[papel]);
+  const naTela = (papel: string) => (PAPEL_PROPRIO[papel] ?? (papel === padrao ? 'Cano Básico' : PAPEL_DO_CANO[papel]));
   const fonteDoNome = `${fonte} + data/sources/battlefieldmeta-canos.json`;
   const resultado: { peca: Attachment; papel: string }[] = [];
   const usados = new Set<string>();

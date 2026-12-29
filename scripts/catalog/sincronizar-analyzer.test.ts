@@ -333,7 +333,14 @@ describe('papeisNaTela', () => {
   });
 
   it('recusa papel que a tela não nomeia', () => {
-    expect(papeisNaTela(['vssm_suppressed', 'vssm_suppressed_asm'], 'vssm_suppressed')).toBeNull();
+    expect(papeisNaTela(['basic', 'papel_novo'], 'basic')).toBeNull();
+  });
+
+  it('os canos da VSSM guardam o nome próprio, inclusive o de fábrica', () => {
+    expect(Object.fromEntries(papeisNaTela(['vssm_suppressed', 'vssm_suppressed_asm'], 'vssm_suppressed')!)).toEqual({
+      'Cano com Supressor': 'vssm_suppressed',
+      'Cano com Supressor ASM': 'vssm_suppressed_asm',
+    });
   });
 });
 

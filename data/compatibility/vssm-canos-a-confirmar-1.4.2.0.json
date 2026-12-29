@@ -24,8 +24,11 @@
     "A arma aceita boca separada? Hoje o dataset oferece oito, e arma de supressor integral costuma não aceitar",
     "Os custos batem com 10, 20 e 5, ou com os 20 e 30 da matriz?"
   ],
-  "canosNoJogo": [],
-  "conclusao": null,
+  "canosNoJogo": [
+    { "nome": "200mm Factory", "custo": 30, "efeito": "de fábrica; não marca no mundo ao atirar, e no minimapa só até 9 m" },
+    { "nome": "200mm ASM", "custo": 20, "efeito": "não marca no mundo ao atirar, e no minimapa até 21 m" }
+  ],
+  "conclusao": "Capturas da tela do jogo de 22/09/2026: são dois canos, os dois com supressor embutido e sem outro efeito. Os três que o cadastro tinha eram da LMR27 e saíram da VSSM em 29/12/2026.",
   "hipoteses": [
     "dataset incompleto — falta cano, e os que existem estão certos",
     "dataset com modelo antigo — a VSSM foi cadastrada como fuzil comum e nunca revista",
