@@ -24,7 +24,7 @@ import { htmlToText } from '../catalog/lib/http.ts';
 import { chave } from './leitura.mjs';
 
 const USER_AGENT =
-  'bf6-loadouts-catalog/1.0 (+https://github.com/vitortamura/bf6-loadouts) leitura diária das montagens';
+  'bf6-loadouts-catalog/1.0 (+https://github.com/vitor-tamura/bf6-loadouts) leitura diária das montagens';
 
 /** A página que lista todas as armas do multiplayer, com o link de montagem de cada uma. */
 export const PAGINA_DO_META = 'https://wzstats.gg/battlefield-6/multiplayer/meta';

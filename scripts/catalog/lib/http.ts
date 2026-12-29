@@ -21,7 +21,7 @@ import { setTimeout as sleep } from 'node:timers/promises';
  * reclamação.
  */
 const USER_AGENT =
-  'bf6-loadouts-catalog/1.0 (+https://github.com/vitortamura/bf6-loadouts) atualizador de catálogo';
+  'bf6-loadouts-catalog/1.0 (+https://github.com/vitor-tamura/bf6-loadouts) atualizador de catálogo';
 
 const TIMEOUT_MS = Number(process.env.CATALOG_HTTP_TIMEOUT_MS ?? 30_000);
 const RETRIES = Number(process.env.CATALOG_HTTP_RETRIES ?? 3);

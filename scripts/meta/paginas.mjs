@@ -28,7 +28,7 @@ import { chavePagina, confiabilidade, ehPaginaDeOutroModo } from './leitura.mjs'
 
 /** O mesmo agente do catálogo: robô que se identifica, com endereço para reclamação. */
 const USER_AGENT =
-  'bf6-loadouts-catalog/1.0 (+https://github.com/vitortamura/bf6-loadouts) leitura diária do meta';
+  'bf6-loadouts-catalog/1.0 (+https://github.com/vitor-tamura/bf6-loadouts) leitura diária do meta';
 
 /** Quanto de cada página de ranking vai para o prompt. Uma tabela de 63 armas cabe com folga. */
 const MAX_POR_PAGINA = 7000;
