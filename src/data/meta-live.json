@@ -1,6 +1,6 @@
 {
-  "readAt": "2026-12-30",
-  "model": "claude-haiku-5-5 + claude-haiku-5-5",
+  "readAt": "2027-01-01",
+  "model": "claude-haiku-5-5",
   "patch": {
     "name": "Atualização 2.1.3.0",
     "date": "2026-12-07"
@@ -8,142 +8,72 @@
   "picks": [
     {
       "weapon": "b36a4",
-      "reason": "Primeira no ranking de força geral e primeira entre os fuzis; nos números do jogo, 4 tiros em 250 ms a 10 m e 5 tiros em 333 ms a 30 m, com o vão de 4 tiros mantido até 21 m. O patch 2.1.3.0 não mexeu nela.",
-      "sources": [
-        0
-      ]
-    },
-    {
-      "weapon": "drs-iar",
-      "reason": "Segunda no ranking de força geral e primeira entre as metralhadoras; com 771 RPM, faz 4 tiros em 233 ms a 10 m e 5 tiros em 311 ms a 30 m, com carregador de 30. O patch 2.1.3.0 não alterou a arma.",
+      "reason": "1º no ranking de força, geral e entre os fuzis de assalto; nos números do jogo faz 4 tiros em 250 ms a 10 m e 5 em 333 ms a 50 m, mantém o tiro curto até 21 m e tem bala a 740 m/s, a mais rápida entre os fuzis listados.",
       "sources": [
         0
       ]
     },
     {
       "weapon": "m16a4",
-      "reason": "Terceira no ranking de força geral e segunda entre os fuzis; os números do jogo a colocam com os mesmos tempos do DRS-IAR (4 tiros em 233 ms a 10 m, 5 tiros em 311 ms a 30 m), e o patch só alinhou o ícone do acessório de ergonomia.",
+      "reason": "2º no ranking de força entre os fuzis e 3º geral; nos números do jogo é o fuzil de assalto com menor tempo a 10 m (4 tiros em 233 ms) e tem 5 tiros em 311 ms a 30 m, à frente do B36A4 nessa distância. As notas do patch só alinharam o ícone de um acessório.",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "weapon": "drs-iar",
+      "reason": "1º entre as metralhadoras no ranking de força e 2º geral; nos números do jogo faz 4 tiros em 233 ms a 10 m, o mesmo tempo do M16A4, com cadência de 771 RPM e carregador de 30.",
       "sources": [
         0
       ]
     },
     {
       "weapon": "pw5a3",
-      "reason": "Quarta no ranking de força geral e primeira entre as submetralhadoras; nos números do jogo, 5 tiros em 311 ms a 10 m, contra 333 ms da PP-19 na mesma distância, e 467 ms a 50 m contra 500 ms da PP-19.",
-      "sources": [
-        0
-      ]
-    },
-    {
-      "weapon": "mk-24",
-      "reason": "Quinta no ranking de força geral e terceira entre os fuzis; faz 4 tiros em 283 ms a 10, 30 e 50 m, com o vão curto de 4 tiros até 75 m, alcance que nenhum outro fuzil dos números do jogo iguala. O patch 2.1.3.0 reduziu o ganho de recuo dos pés de empunhadura Adjustable Angled, Full Angled e QD, mas restaurou o modificador de balanço do bipé.",
+      "reason": "1º entre as submetralhadoras e 4º geral no ranking de força; nos números do jogo faz 5 tiros em 311 ms a 10 m, mais rápido que os 333 ms do PP-19 na mesma distância, e mantém o tiro curto até 9 m.",
       "sources": [
         0
       ]
     },
     {
       "weapon": "kord-6p67",
-      "reason": "Sexta no ranking de força geral e quarta entre os fuzis; a cadência de 900 RPM é a maior entre os fuzis dos números do jogo, mas a 30 m leva 333 ms para 6 tiros, o mesmo tempo que o B36A4 gasta com um tiro a menos.",
-      "sources": [
-        0
-      ]
-    },
-    {
-      "weapon": "ef88",
-      "reason": "Quinta entre os fuzis no ranking de força e com o balanço do bipé restaurado pelo patch 2.1.3.0; nos números do jogo, 4 tiros em 267 ms a 10 m e 5 tiros em 356 ms a 30 m, com vão curto de 21 m.",
-      "sources": [
-        0
-      ]
-    },
-    {
-      "weapon": "elr-40",
-      "reason": "Rifle de precisão novo da temporada, ainda sem posição no ranking de força; pelos números do jogo, mantém 2 tiros até 180 m, contra 100 m do M2010 ESR, com bala a 789 m/s. A leitura vem dos números, não de medição de ranking.",
+      "reason": "4º no ranking de força entre os fuzis de assalto; nos números do jogo tem 900 RPM, a maior cadência da lista de fuzis, com 5 tiros em 267 ms a 10 m e tiro curto mantido até 21 m.",
       "sources": [
         1
       ]
-    }
-  ],
-  "trending": [
+    },
     {
-      "weapon": "mk-1-mod-0",
-      "reason": "Tracker citado em análise pós-2.1.3.0 registra 8,8% de pick rate quatro dias após o lançamento, com amostra e modos cobertos pouco claros.",
+      "weapon": "vssm",
+      "reason": "1º entre os fuzis de precisão DMR no ranking de força, 24º geral; as notas do patch 2.1.3.0 restauraram os modificadores de balanço com bipé no VSSM, correção que ajuda a estabilidade da arma.",
       "sources": [
-        5
-      ],
-      "trend": "estreia com uso alto"
+        0
+      ]
+    },
+    {
+      "weapon": "m87a1",
+      "reason": "1º entre as escopetas no ranking de força e 13º geral; nos números do jogo faz 1 tiro a 10 m e 2 tiros em 632 ms a 30 m, com tiro curto mantido até 15 m e carregador de 7.",
+      "sources": [
+        0
+      ]
     }
   ],
+  "trending": [],
   "sources": [
     {
       "name": "wzstats.gg — ranking do multiplayer",
       "url": "https://wzstats.gg/battlefield-6/multiplayer/meta",
-      "date": "2026-12-29",
+      "date": "2027-01-01",
       "country": "INT",
       "mode": "multiplayer",
       "scope": "Tem página só de multiplayer, separada das de REDSEC e de REDSEC Ranqueado, e ordena arma por arma dentro de cada classe.",
       "timeframe": "season-5"
     },
     {
-      "name": "Arsenal BF6 — números do catálogo",
-      "url": "https://bf6-loadouts.vercel.app/armas",
-      "date": "2026-12-30",
+      "name": "wzstats.gg — fuzis de assalto no multiplayer",
+      "url": "https://wzstats.gg/battlefield-6/multiplayer/best-gun/best-assault-rifles-in-battlefield",
+      "date": "2027-01-01",
       "country": "INT",
       "mode": "multiplayer",
-      "scope": "Números do próprio site, dos arquivos do jogo e da curadoria: dano por distância, cadência, tiros e tempo para eliminar. Medição, não opinião.",
-      "timeframe": "season-5"
-    },
-    {
-      "name": "Battlefield 6",
-      "url": "https://en.wikipedia.org/wiki/Battlefield_6",
-      "date": "2026-12-30",
-      "country": "INT",
-      "mode": "multiplayer",
-      "scope": "Página aberta pela busca que montou esta lista.",
-      "timeframe": "season-5"
-    },
-    {
-      "name": "Ultimate Battlefield 6 Weapon Tier List Ranked",
-      "url": "https://games.gg/battlefield-6/guides/ultimate-battlefield-6-weapon-tier-list/",
-      "date": "2026-12-30",
-      "country": "INT",
-      "mode": "multiplayer",
-      "scope": "Página aberta pela busca que montou esta lista.",
-      "timeframe": "season-5"
-    },
-    {
-      "name": "Battlefield 6 Best Sniper Rifles After 2.1.3.0: All 7 Ranked, Sweet Spots and Bu",
-      "url": "https://timesaver.gg/blog/battlefield-6-best-sniper-rifles-sweet-spots-velocity",
-      "date": "2026-12-15",
-      "country": "INT",
-      "mode": "multiplayer",
-      "scope": "Análise pós-2.1.3.0 de snipers do multiplayer da Temporada 5, com faixas de alcance",
-      "timeframe": "season-5"
-    },
-    {
-      "name": "Battlefield 6 Best DMR After Update 2.1.3.0: SVDM vs Mk 1 Mod 0 and All 7 DMRs R",
-      "url": "https://timesaver.gg/blog/battlefield-6-best-dmr-loadout-svdm",
-      "date": "2026-12-12",
-      "country": "INT",
-      "mode": "multiplayer",
-      "scope": "Análise pós-2.1.3.0 do multiplayer, com números de dano e tabela de DMRs",
-      "timeframe": "season-5"
-    },
-    {
-      "name": "Battlefield 6 Weapon Tier List: Best Guns for Season 5",
-      "url": "https://epiccarry.com/blogs/battlefield-6-weapon-tier-list/",
-      "date": "2026-12-30",
-      "country": "INT",
-      "mode": "multiplayer",
-      "scope": "Página aberta pela busca que montou esta lista.",
-      "timeframe": "season-5"
-    },
-    {
-      "name": "BF6 Weapon Type Tier List for MP and BR",
-      "url": "https://expcarry.com/battlefield-6-weapon-type-tier-list",
-      "date": "2026-12-30",
-      "country": "INT",
-      "mode": "multiplayer",
-      "scope": "Página aberta pela busca que montou esta lista.",
+      "scope": "Página de classe do mesmo rastreador, também só de multiplayer: publica a ordem completa dos onze fuzis, que a página de resumo corta no quinto.",
       "timeframe": "season-5"
     },
     {
@@ -169,7 +99,7 @@
     "multiplayer": {
       "name": "wzstats.gg — ranking do multiplayer",
       "url": "https://wzstats.gg/battlefield-6/multiplayer/meta",
-      "date": "2026-12-30",
+      "date": "2027-01-01",
       "entries": [
         {
           "weapon": "b36a4",
@@ -578,7 +508,7 @@
     "redsec": {
       "name": "wzstats.gg — ranking do REDSEC",
       "url": "https://wzstats.gg/battlefield-6/meta",
-      "date": "2026-12-30",
+      "date": "2027-01-01",
       "entries": [
         {
           "weapon": "kts100-mk8",
